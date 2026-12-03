@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "last_successful_cutoff": "2026-12-03T14:23:51+08:00",
-  "last_verified_data_commit": "b287affef755e7e7ca2f7b7831b2c175ddd2424a",
-  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/47050369997",
+  "last_successful_cutoff": "2026-12-03T18:02:25.444+08:00",
+  "last_verified_data_commit": "44b563603fd1d9db9314e3d28b410b4cf7ab9a2e",
+  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/47082579180",
   "verified_image_count": 1234,
   "retry_topics": [
     {
@@ -9908,6 +9908,19 @@
         }
       ],
       "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "836ee3044c7d16a8a828e7ee5fb576b9",
+      "createTime": 1796290358000,
+      "img": "https://xstatic.pictureknow.com/snake/712217f89c9349e297aab72dfc4ad3d2.png",
+      "snakeId": "754cd6ec0ad845718dec8fe2020d47c4",
+      "sciName": "Naja atra",
+      "cnName": "舟山眼镜蛇",
+      "download_url": "https://xstatic.pictureknow.com/snake/712217f89c9349e297aab72dfc4ad3d2.png",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/4c80bf46b7f4a1359edb160887fddd200e9bc3cb935217117235ec582cdc3334.jpg",
+      "saved_sha256": "4c80bf46b7f4a1359edb160887fddd200e9bc3cb935217117235ec582cdc3334",
+      "last_attempt_at": "2026-12-03"
     }
   ],
   "excluded_topic_ids": [
@@ -9933,34 +9946,35 @@
     "a77455e580ef6c20f2b0d4eb68ba6e5b",
     "ffae5cc3b7b803ea1fd649d566a16c94"
   ],
-  "coverage_note": "One ordered page of 50 crosses the previous cutoff. All 39 new records attempted: nine readable originals visually contain snakes, no global SHA duplicates, saved pending species review; 30 original/fullsize download failures retained. All 304 historical unsaved URLs retried, none recovered. Five new failed images checked on webpage and not loaded; remaining failed images not certified browser-visible, no screenshot claim. Existing 83 pending files retained. Local mirror verification and publication evidence recorded separately. Pages deployed successfully, nine online hashes verified, browser displayed 92 pending images. Local mirror verified 1321 usable files; five known problematic paths could not be rechecked due GitHub public API rate limit and remain local-sync failures; no user files removed.",
+  "coverage_note": "Complete ordered unique page of 50 crosses old cutoff. One window original downloaded, visually contains snake, no global SHA duplicate, saved pending species review. All 334 unsaved retry IDs matched today's completed failed download batches, reused without duplicate requests; 92 saved pending items retained. Matching Pages deployment succeeded, new online file SHA-256 verified, browser rendered 93 images. Local mirror verified 1322 usable files plus five pre-existing unreadable repository originals, no download failures.",
   "last_completed_window": {
-    "window_start": "2026-11-27T17:56:12.005+08:00",
-    "window_end": "2026-12-03T14:23:51+08:00",
+    "window_start": "2026-12-03T14:23:51+08:00",
+    "window_end": "2026-12-03T18:02:25.444+08:00",
     "scanned": 50,
-    "new_topics": 39,
-    "historical_retried": 304,
-    "historical_saved_review": 83,
-    "download_success": 9,
-    "pending_photos_saved": 9,
+    "new_topics": 1,
+    "historical_retried": 0,
+    "historical_same_day_results_reused": 334,
+    "historical_saved_review": 92,
+    "download_success": 1,
+    "pending_photos_saved": 1,
     "added": 0,
     "new_species": 0,
     "duplicates": 0,
     "excluded": 0,
     "total_species": 152,
     "total_images": 1234,
-    "total_saved_with_pending": 1326,
-    "deferred": 426,
+    "total_saved_with_pending": 1327,
+    "deferred": 427,
     "unavailable": 334
   },
   "last_followup_check": {
-    "checked_until": "2026-12-03T14:23:51+08:00",
-    "source_total": 23481,
+    "checked_until": "2026-12-03T18:02:25.444+08:00",
+    "source_total": 23482,
     "scanned": 50,
-    "window_topics": 39
+    "window_topics": 1
   },
   "online_index_sha256": "74be3430f0edd3db308a8afcba083ed9392b282d74d4b75f9f5cf198084805c9",
-  "last_completed_at": "2026-12-03T06:32:03Z",
+  "last_completed_at": "2026-12-03T10:08:01Z",
   "last_full_review_window": {
     "source": "https://snake.pictureknow.com/topics",
     "coverage": "full-window-browser-api",
@@ -9979,7 +9993,7 @@
     "time": "10:00",
     "local_mirror": "E:\\肥猫识蛇图库照片"
   },
-  "verified_pending_review_image_count": 92,
+  "verified_pending_review_image_count": 93,
   "review_saved_index": "docs/topic_review_saved_index.json",
   "review_gallery": "https://weijintao123.github.io/snake-library/review.html",
   "last_partial_visible_import": {
@@ -10004,22 +10018,20 @@
   },
   "last_complete_scan": {
     "fetched": 50,
-    "oldest": 1795675929000,
-    "source_total": 23481,
+    "oldest": 1795682715000,
+    "source_total": 23482,
+    "unique": 50,
     "ordered": true,
-    "window_topics": 39,
-    "new_downloaded": 9,
-    "new_review": 9,
-    "new_unavailable": 30,
-    "historical_download_retries": 304,
-    "historical_recovered": 0,
+    "window_topics": 1,
+    "new_downloaded": 1,
+    "new_review": 1,
+    "new_unavailable": 0,
+    "historical_same_day_results_reused": 334,
     "login_verified": true,
     "screenshot_saved": 0,
-    "browser_failed_images_checked": 5,
-    "browser_failed_images_loaded": 0,
-    "online_hashes_verified": 9,
-    "browser_review_count": 92,
-    "review_index_sha256": "f4be4c3758a3467c8b69faf1862ffeba37332b97c4d0687c05f0eccc597a23a5"
+    "online_hashes_verified": 1,
+    "browser_review_count": 93,
+    "review_index_sha256": "c546692a213bd9a37d65ba1d7c8195f10a4f75cbcf9f69f7e67c3ebaff182006"
   },
   "excluded_topic_reasons": {
     "a77455e580ef6c20f2b0d4eb68ba6e5b": "visually_confirmed_skin_wound_only_no_snake",

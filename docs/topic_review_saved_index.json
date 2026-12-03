@@ -1607,6 +1607,24 @@
       "capture_type": "downloaded_source_file",
       "snake_content_verified": true,
       "review_reason": "species_identity_not_reliably_confirmed"
+    },
+    {
+      "uniqueId": "836ee3044c7d16a8a828e7ee5fb576b9",
+      "createTime": 1796290358000,
+      "url": "https://xstatic.pictureknow.com/snake/712217f89c9349e297aab72dfc4ad3d2.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/712217f89c9349e297aab72dfc4ad3d2.png",
+      "sha256": "4c80bf46b7f4a1359edb160887fddd200e9bc3cb935217117235ec582cdc3334",
+      "path": "review_photos/4c80bf46b7f4a1359edb160887fddd200e9bc3cb935217117235ec582cdc3334.jpg",
+      "bytes": 171140,
+      "source_label": {
+        "site_id": "754cd6ec0ad845718dec8fe2020d47c4",
+        "scientific_name": "Naja atra",
+        "chinese_name": "舟山眼镜蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true,
+      "review_reason": "species_identity_not_reliably_confirmed"
     }
   ],
   "integrated_photos": [

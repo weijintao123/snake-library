@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "last_successful_cutoff": "2026-12-03T18:02:25.444+08:00",
-  "last_verified_data_commit": "ded6d9f3e080e390c84e80e60369b7c2dfaac697",
-  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/47848973845",
+  "last_successful_cutoff": "2026-12-07T22:56:23+08:00",
+  "last_verified_data_commit": "2e499faa23576ecf959f772e0dcda2c8009b33fe",
+  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/47850534858",
   "verified_image_count": 1234,
   "retry_topics": [
     {
@@ -14,7 +14,7 @@
       "cnName": "白唇竹叶青蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/fbba2e17ed5d4404bf2dab53f0fc9204.png",
       "retry_reason": "same_photo_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/fbba2e17ed5d4404bf2dab53f0fc9204.png",
@@ -41,7 +41,7 @@
       "cnName": "黑网乌梢蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/aa8c18ad57ca4a8dbd6d1d51dd47dcb3.png",
       "retry_reason": "same_photo_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/aa8c18ad57ca4a8dbd6d1d51dd47dcb3.png",
@@ -68,7 +68,7 @@
       "cnName": "银环蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/67ba24db2aa94089837b974ef2932606.png",
       "retry_reason": "source_label_inconsistent_with_visible_anatomy",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/67ba24db2aa94089837b974ef2932606.png",
@@ -95,7 +95,7 @@
       "cnName": "眼镜王蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/db608243e3844d35993fcc6579155745.png",
       "retry_reason": "source_label_inconsistent_with_visible_anatomy",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/db608243e3844d35993fcc6579155745.png",
@@ -122,7 +122,7 @@
       "cnName": "黑眉锦蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/296e35e4b7c143a99a325ebe29b72e3a.png",
       "retry_reason": "species_and_photo_authenticity_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/296e35e4b7c143a99a325ebe29b72e3a.png",
@@ -149,7 +149,7 @@
       "cnName": "原矛头蝮",
       "download_url": "https://xstatic.pictureknow.com/snake/870c4124a7a74c3680e8c6a6315320b1.png",
       "retry_reason": "same_photo_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/870c4124a7a74c3680e8c6a6315320b1.png",
@@ -176,7 +176,7 @@
       "cnName": "眼镜王蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/1bd66c926d494bd69b8fb9abacf862f3.png",
       "retry_reason": "source_label_inconsistent_with_visible_pattern",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/1bd66c926d494bd69b8fb9abacf862f3.png",
@@ -203,7 +203,7 @@
       "cnName": "繁花林蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/11d0e15d630f4910a430f842de171692.png",
       "retry_reason": "same_photo_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/11d0e15d630f4910a430f842de171692.png",
@@ -230,7 +230,7 @@
       "cnName": "眼镜王蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/3a36fa0df95440cf84d01dc03491cc7f.png",
       "retry_reason": "source_label_inconsistent_with_visible_anatomy",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/3a36fa0df95440cf84d01dc03491cc7f.png",
@@ -257,7 +257,7 @@
       "cnName": "中国水蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/4b7531256c3047fd8cf9406162253aaa.png",
       "retry_reason": "insufficient_visible_species_features",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/4b7531256c3047fd8cf9406162253aaa.png",
@@ -284,7 +284,7 @@
       "cnName": "眼镜王蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/26e09da19758479aa92da6e818178044.png",
       "retry_reason": "source_label_inconsistent_with_visible_anatomy",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/26e09da19758479aa92da6e818178044.png",
@@ -311,7 +311,7 @@
       "cnName": "白唇竹叶青蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/d1993cda5b744f56a75c70ef2fd1559b.png",
       "retry_reason": "same_photo_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/d1993cda5b744f56a75c70ef2fd1559b.png",
@@ -338,7 +338,7 @@
       "cnName": "绿瘦蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/425280a0d00a4f3fbe8790f70a3a19f5.png",
       "retry_reason": "same_photo_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/425280a0d00a4f3fbe8790f70a3a19f5.png",
@@ -365,7 +365,7 @@
       "cnName": "眼镜王蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/73ee7edfb77640f7a368716d0a7676c8.png",
       "retry_reason": "insufficient_visible_species_features",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/73ee7edfb77640f7a368716d0a7676c8.png",
@@ -392,7 +392,7 @@
       "cnName": "山烙铁头蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/0300cdadd77f40e7b5395925da63e12a.png",
       "retry_reason": "species_label_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/0300cdadd77f40e7b5395925da63e12a.png",
@@ -419,7 +419,7 @@
       "cnName": "虎斑颈槽蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/ed6078c468c1403ba5b30f2c8f8336b8.png",
       "retry_reason": "species_label_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/ed6078c468c1403ba5b30f2c8f8336b8.png",
@@ -446,7 +446,7 @@
       "cnName": "繁花林蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/e623ac2a1c95402f98a1288a89508da8.png",
       "retry_reason": "source_label_inconsistent_with_visible_anatomy",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e623ac2a1c95402f98a1288a89508da8.png",
@@ -472,7 +472,7 @@
       "sciName": "Protobothrops mucrosquamatus",
       "cnName": "原矛头蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e2b6d05722364aa49bf7880558d55e59.png",
@@ -498,7 +498,7 @@
       "sciName": "Protobothrops mucrosquamatus",
       "cnName": "原矛头蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/9262008d90f740debfd5593fc911a4df.png",
@@ -524,7 +524,7 @@
       "sciName": "Plagiopholis nuchalis",
       "cnName": "缅甸颈斑蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/6e8265be75a5475d88d7609702955474.png",
@@ -550,7 +550,7 @@
       "sciName": "Pareas margaritophorus",
       "cnName": "横纹钝头蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/d9ea19c82bce49b29bed5f489760753e.png",
@@ -576,7 +576,7 @@
       "sciName": "Oligodon formosanus",
       "cnName": "台湾小头蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/1d869b0596c047e88b7af04d23c92d61.png",
@@ -602,7 +602,7 @@
       "sciName": "Trimeresurus albolabris",
       "cnName": "白唇竹叶青蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/db12b9550f7140b9999747b8fff78d2e.png",
@@ -628,7 +628,7 @@
       "sciName": "",
       "cnName": "草原松鸡",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/47675e274fe74a808d1a161eca405de3.png",
@@ -654,7 +654,7 @@
       "sciName": "Gloydius brevicauda",
       "cnName": "短尾蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/0be9b6228c89456883db729875e45c93.png",
@@ -680,7 +680,7 @@
       "sciName": "Dendrelaphis pictus",
       "cnName": "过树蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/91985987868041659492270a1e59b868.png",
@@ -706,7 +706,7 @@
       "sciName": "",
       "cnName": "CRT显示器",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e02105026ae0489486ff711e67cbbea8.png",
@@ -732,7 +732,7 @@
       "sciName": "Python bivittatus",
       "cnName": "缅甸蟒",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/78719de0115b4c1991b48e93321aa5e4.png",
@@ -758,7 +758,7 @@
       "sciName": "Trimerodytes percarinatus",
       "cnName": "乌华游蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/b9f42461826e4de3af3eb343591c6fae.png",
@@ -784,7 +784,7 @@
       "sciName": "Elaphe moellendorffi",
       "cnName": "百花锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/abbe69cc206e452fa269f3508e6defd9.png",
@@ -810,7 +810,7 @@
       "sciName": "Elaphe moellendorffi",
       "cnName": "百花锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/6f705900d1bb41cda08270c59a87c762.png",
@@ -836,7 +836,7 @@
       "sciName": "Hypsiscopus plumbea",
       "cnName": "铅色水蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e0c8a8fe435d4f669f745c9de15a2309.png",
@@ -862,7 +862,7 @@
       "sciName": "Lycodon capucinus",
       "cnName": "白枕白环蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/615710f88b4a4e1797d5fb9382a6fafc.png",
@@ -888,7 +888,7 @@
       "sciName": "Naja kaouthia",
       "cnName": "孟加拉眼镜蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/13975d8cc455477182b6caf60132968e.png",
@@ -914,7 +914,7 @@
       "sciName": "Ptyas major",
       "cnName": "翠青蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/cf16f94e1d5c40c89431f736dbbe3c12.png",
@@ -940,7 +940,7 @@
       "sciName": "Chrysopelea ornata",
       "cnName": "金花蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/8aafe92dd58d4c7ca3bdd826c51b69f8.png",
@@ -966,7 +966,7 @@
       "sciName": "Rhabdophis tigrinus",
       "cnName": "虎斑颈槽蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/3f852fb945974f7586537876072e55d2.png",
@@ -992,7 +992,7 @@
       "sciName": "Coelognathus radiatus",
       "cnName": "三索锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/a44dd6457db54a72b875d299d5526155.png",
@@ -1018,7 +1018,7 @@
       "sciName": "Naja atra",
       "cnName": "舟山眼镜蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/7539a0e1b9a8487aada416fbadcee08c.png",
@@ -1044,7 +1044,7 @@
       "sciName": "Boiga multomaculata",
       "cnName": "繁花林蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/fa38775e1d3649918e92b5b184d5786b.png",
@@ -1070,7 +1070,7 @@
       "sciName": "Rhabdophis tigrinus",
       "cnName": "虎斑颈槽蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/4f2d9f55b80c499c8718e1b0760cfe2d.png",
@@ -1096,7 +1096,7 @@
       "sciName": "Protobothrops jerdonii",
       "cnName": "菜花原矛头蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/3ec096a437da4cb5b6fd47f9f9eb5eaa.png",
@@ -1122,7 +1122,7 @@
       "sciName": "Protobothrops jerdonii",
       "cnName": "菜花原矛头蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/ea4dac6ba25a43a59132a7f1f05c0284.png",
@@ -1148,7 +1148,7 @@
       "sciName": "Coelognathus radiatus",
       "cnName": "三索锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/dede9925c0db4bb7aabd73450aaa4849.png",
@@ -1174,7 +1174,7 @@
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/264b3a3b3a804b6685b01afdb64c62e0.png",
@@ -1200,7 +1200,7 @@
       "sciName": "Fowlea flavipunctatus",
       "cnName": "黄斑渔游蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/afb58af538f5436fb78195abe507253e.png",
@@ -1226,7 +1226,7 @@
       "sciName": "Trimeresurus albolabris",
       "cnName": "白唇竹叶青蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e1bcbe1f29fd4299a2834d69956521dc.png",
@@ -1252,7 +1252,7 @@
       "sciName": "Laticauda colubrina",
       "cnName": "蓝灰扁尾海蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/f56a9367e05c4b628361433f28d76193.png",
@@ -1278,7 +1278,7 @@
       "sciName": "Ovophis makazayazaya",
       "cnName": "台湾烙铁头蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/5abdc8cfe4cf44d79ee97254ff8830de.png",
@@ -1304,7 +1304,7 @@
       "sciName": "",
       "cnName": "导弹",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/85676c1c9b16439b83ac62012ce8d518.png",
@@ -1330,7 +1330,7 @@
       "sciName": "",
       "cnName": "火柴",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/078dcdf9a10648e68b43d5858a56d863.png",
@@ -1356,7 +1356,7 @@
       "sciName": "",
       "cnName": "浴帽",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e7a250ca93f64510bf5188fe9bead48a.png",
@@ -1382,7 +1382,7 @@
       "sciName": "",
       "cnName": "颈托",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/08a9d4e50c324649b9db3e652d9743d2.png",
@@ -1408,7 +1408,7 @@
       "sciName": "Bungarus candidus",
       "cnName": "马来环蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/93e6f94263ad4c9b8e6afc9a7bcff6bc.png",
@@ -1434,7 +1434,7 @@
       "sciName": "Bungarus fasciatus",
       "cnName": "金环蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/8fef8f061e4849cdb45ab68a1c6e3e0f.png",
@@ -1460,7 +1460,7 @@
       "sciName": "Boiga kraepelini",
       "cnName": "绞花林蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/6a2077d408f04ebf80d98858d03f76f3.png",
@@ -1486,7 +1486,7 @@
       "sciName": "Boiga kraepelini",
       "cnName": "绞花林蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/5ae9c721b05d4bfb885e87e7b42916a3.png",
@@ -1512,7 +1512,7 @@
       "sciName": "Protobothrops mucrosquamatus",
       "cnName": "原矛头蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/09c27bfad7104effad65c8b584cf9a9f.png",
@@ -1538,7 +1538,7 @@
       "sciName": "Protobothrops mucrosquamatus",
       "cnName": "原矛头蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/d38e1172f67340e7a13acb94e4070163.png",
@@ -1564,7 +1564,7 @@
       "sciName": "Pseudoxenodon bambusicola",
       "cnName": "横纹斜鳞蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/053e27bb279d48caba7621022bcae831.png",
@@ -1590,7 +1590,7 @@
       "sciName": "Elaphe carinata",
       "cnName": "王锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/ca213cf354fe487d956761dff053238b.png",
@@ -1616,7 +1616,7 @@
       "sciName": "Oligodon cinereus",
       "cnName": "紫棕小头蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/33c4345b75f94fa28ec2aa70e96504ff.png",
@@ -1642,7 +1642,7 @@
       "sciName": "Ahaetulla prasina",
       "cnName": "绿瘦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e2aa52d75e384106bb06844cae3bbce3.png",
@@ -1668,7 +1668,7 @@
       "sciName": "Trimeresurus albolabris",
       "cnName": "白唇竹叶青蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/f303b930a89045a5967932e10c9a6701.png",
@@ -1694,7 +1694,7 @@
       "sciName": "Gloydius cognatus",
       "cnName": "阿拉善蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e8305c7bf2ee417c8219a91c4d30c5ad.png",
@@ -1720,7 +1720,7 @@
       "sciName": "Gloydius ussuriensis",
       "cnName": "乌苏里蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/ac3a8021482c4d9cbee720e419397f6b.png",
@@ -1746,7 +1746,7 @@
       "sciName": "Fowlea flavipunctatus",
       "cnName": "黄斑渔游蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e0f92bae88844446b5f928ae644d5d11.png",
@@ -1772,7 +1772,7 @@
       "sciName": "Pseudagkistrodon rudis",
       "cnName": "颈棱蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/1106cac2faa7494ba1901808218f34c5.png",
@@ -1798,7 +1798,7 @@
       "sciName": "Pseudagkistrodon rudis",
       "cnName": "颈棱蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/3a2b8efe828f4ea4bea2aa8f598c8985.png",
@@ -1824,7 +1824,7 @@
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/231d6cc0724149d09a5b36d81059ca27.png",
@@ -1850,7 +1850,7 @@
       "sciName": "Fowlea flavipunctatus",
       "cnName": "黄斑渔游蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/1fb8f1eaa0df4b73b63fa405b1d9dd1e.png",
@@ -1876,7 +1876,7 @@
       "sciName": "Ptyas korros",
       "cnName": "灰鼠蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/9378ef98593f45619d28f03aed5a70ce.png",
@@ -1902,7 +1902,7 @@
       "sciName": "",
       "cnName": "喜鹊",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/8479552bc6e94c31abb8ab7f981b887a.png",
@@ -1928,7 +1928,7 @@
       "sciName": "",
       "cnName": "黑琴鸡",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/1532748e350c46cbbe65d005419f122a.png",
@@ -1954,7 +1954,7 @@
       "sciName": "Pseudagkistrodon rudis",
       "cnName": "颈棱蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e1a06120ac9f4c7f9c70b7a08a2764e2.png",
@@ -1980,7 +1980,7 @@
       "sciName": "Pseudagkistrodon rudis",
       "cnName": "颈棱蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/18703814ba86437ea634c0c6386cc596.png",
@@ -2006,7 +2006,7 @@
       "sciName": "Pareas carinatus",
       "cnName": "棱鳞钝头蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/5a5ddc645c864d95a6831f56191c3c59.png",
@@ -2032,7 +2032,7 @@
       "sciName": "Gloydius halys",
       "cnName": "西伯利亚蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/3f17889f3aaa49ac97a0352fbd6e449f.png",
@@ -2058,7 +2058,7 @@
       "sciName": "Rhabdophis tigrinus",
       "cnName": "虎斑颈槽蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/1540c5a011a449eb86b49ac8b3520d44.png",
@@ -2084,7 +2084,7 @@
       "sciName": "Rhabdophis tigrinus",
       "cnName": "虎斑颈槽蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/5b6884067cc34ed79056991d348e4a05.png",
@@ -2110,7 +2110,7 @@
       "sciName": "Naja kaouthia",
       "cnName": "孟加拉眼镜蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/4ddc78e5de0b4c2ca886004db24b10fd.png",
@@ -2136,7 +2136,7 @@
       "sciName": "Azemiops kharini",
       "cnName": "白头蝰",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/8ed1a88bd83c441f81510be819c6e5e8.png",
@@ -2162,7 +2162,7 @@
       "sciName": "Pseudoxenodon bambusicola",
       "cnName": "横纹斜鳞蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/f0dd00cbdb254ee2a0e794d1f0f5ba71.png",
@@ -2188,7 +2188,7 @@
       "sciName": "Protobothrops mucrosquamatus",
       "cnName": "原矛头蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/b499e2c3b9f4470683f77eed898c63e6.png",
@@ -2214,7 +2214,7 @@
       "sciName": "Rhabdophis tigrinus",
       "cnName": "虎斑颈槽蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/5c122228c94c4111b993081c291e00df.png",
@@ -2240,7 +2240,7 @@
       "sciName": "Amphiesma stolatum",
       "cnName": "草腹链蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/b067882ee36346e7ba3472ffdeaaff9b.png",
@@ -2266,7 +2266,7 @@
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/4c92eebd2e764c128207f1c3429e2871.png",
@@ -2292,7 +2292,7 @@
       "sciName": "Myrrophis chinensis",
       "cnName": "中国水蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/69920b521a304247b2c9c21ffadfc63a.png",
@@ -2318,7 +2318,7 @@
       "sciName": "Myrrophis chinensis",
       "cnName": "中国水蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/df2c7fae8e7f41278f63fca96aa10718.png",
@@ -2344,7 +2344,7 @@
       "sciName": "Naja atra",
       "cnName": "舟山眼镜蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/57892c2245da4df9bb4b5d6f14245a61.png",
@@ -2370,7 +2370,7 @@
       "sciName": "Pseudagkistrodon rudis",
       "cnName": "颈棱蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/378158a81f2e4f9dae3352514a00ba32.png",
@@ -2396,7 +2396,7 @@
       "sciName": "Elaphe taeniura",
       "cnName": "黑眉锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/3e677c4b95b043e7b5dd0a97545eb54f.png",
@@ -2422,7 +2422,7 @@
       "sciName": "Fowlea flavipunctatus",
       "cnName": "黄斑渔游蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/4fa50ded23824c9dafa7a226bc5cf5da.png",
@@ -2448,7 +2448,7 @@
       "sciName": "Fowlea flavipunctatus",
       "cnName": "黄斑渔游蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/16848bf84cf04f629630d422964b11a2.png",
@@ -2474,7 +2474,7 @@
       "sciName": "Naja atra",
       "cnName": "舟山眼镜蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/bf96151e60344919980fdb7b9354afba.png",
@@ -2500,7 +2500,7 @@
       "sciName": "Naja atra",
       "cnName": "舟山眼镜蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/9ce604b778ad42bd800b29471bea0bc4.png",
@@ -2526,7 +2526,7 @@
       "sciName": "Fowlea flavipunctatus",
       "cnName": "黄斑渔游蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/d6855f57527b40bcadbb15cffebb41b6.png",
@@ -2552,7 +2552,7 @@
       "sciName": "Oreocryptophis porphyraceus",
       "cnName": "紫灰锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/4b8481659b1e4ba3b3152fb19d2012e3.png",
@@ -2578,7 +2578,7 @@
       "sciName": "Naja atra",
       "cnName": "舟山眼镜蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/895b90832edb4cf3a20be954d7349faf.png",
@@ -2604,7 +2604,7 @@
       "sciName": "Naja atra",
       "cnName": "舟山眼镜蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/97e843f7253c499293ad6c60eeff1903.png",
@@ -2630,7 +2630,7 @@
       "sciName": "Oocatochus rufodorsatus",
       "cnName": "红纹滞卵蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/a3cf8758f4de4816989b6cc284504bd5.png",
@@ -2656,7 +2656,7 @@
       "sciName": "Oocatochus rufodorsatus",
       "cnName": "红纹滞卵蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/5a22aba75de147cd85bd49fff715c97f.png",
@@ -2682,7 +2682,7 @@
       "sciName": "Myrrophis chinensis",
       "cnName": "中国水蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/512f438322c5401e8358d59a76987000.png",
@@ -2708,7 +2708,7 @@
       "sciName": "Boiga multomaculata",
       "cnName": "繁花林蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/539099248cc943b9a5a6829315deeecc.png",
@@ -2734,7 +2734,7 @@
       "sciName": "Boiga multomaculata",
       "cnName": "繁花林蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/a50d0cea5e034fa78db01c1a9a836d47.png",
@@ -2760,7 +2760,7 @@
       "sciName": "Dendrelaphis pictus",
       "cnName": "过树蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/2098b953cd9549de84e7f47d0e61ddca.png",
@@ -2786,7 +2786,7 @@
       "sciName": "Oligodon chinensis",
       "cnName": "中国小头蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/3bf3893ba698435f96be8145f5875d9c.png",
@@ -2812,7 +2812,7 @@
       "sciName": "Protobothrops mucrosquamatus",
       "cnName": "原矛头蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/63aeee7e8d594281832a3d3f83003d4f.png",
@@ -2838,7 +2838,7 @@
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/2aaf2fbe24504e76a188720c8b81acbb.png",
@@ -2864,7 +2864,7 @@
       "sciName": "Vipera renardi",
       "cnName": "东方蝰",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/c9da490281824e5fb4f925b5ef4020d9.png",
@@ -2890,7 +2890,7 @@
       "sciName": "Naja atra",
       "cnName": "舟山眼镜蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/8e801bebe2384cf58571077da9912785.png",
@@ -2916,7 +2916,7 @@
       "sciName": "Elaphe taeniura",
       "cnName": "黑眉锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/9de252425bc44b50a028b948fd6d3043.png",
@@ -2942,7 +2942,7 @@
       "sciName": "Boiga cyanea",
       "cnName": "绿林蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/29cb35522ede45609b6b66d005fcd827.png",
@@ -2968,7 +2968,7 @@
       "sciName": "Naja atra",
       "cnName": "舟山眼镜蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/7b7ff1aab32942ed9a4762207169e4fc.png",
@@ -2994,7 +2994,7 @@
       "sciName": "Lycodon rufozonatus",
       "cnName": "赤链蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/50bf8e334a0c46e1ae7e476de6f0312d.png",
@@ -3020,7 +3020,7 @@
       "sciName": "Ovophis makazayazaya",
       "cnName": "台湾烙铁头蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e335ace9677a41b79f6f67ac8d65977f.png",
@@ -3046,7 +3046,7 @@
       "sciName": "Ptyas korros",
       "cnName": "灰鼠蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/c977ae15097b47c394f790dffa2e674e.png",
@@ -3072,7 +3072,7 @@
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/c58922012e394ed59155c8ddfa116bac.png",
@@ -3098,7 +3098,7 @@
       "sciName": "Oligodon formosanus",
       "cnName": "台湾小头蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/2a2ce60522594876991e4c827a3beb47.png",
@@ -3124,7 +3124,7 @@
       "sciName": "Fowlea flavipunctatus",
       "cnName": "黄斑渔游蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/4c555c5762a94b0ba966d34652581ea6.png",
@@ -3150,7 +3150,7 @@
       "sciName": "Elaphe taeniura",
       "cnName": "黑眉锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/468e75fb566b4a12b63153fc8e5226c8.png",
@@ -3176,7 +3176,7 @@
       "sciName": "Elaphe taeniura",
       "cnName": "黑眉锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/cee21a930cb246179395e21accd814f1.png",
@@ -3202,7 +3202,7 @@
       "sciName": "Pareas margaritophorus",
       "cnName": "横纹钝头蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/2f9f0e2a158c4ffe9a2edc4f4859fe3b.png",
@@ -3228,7 +3228,7 @@
       "sciName": "Elaphe taeniura",
       "cnName": "黑眉锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/165c9507b1c04bb28c7c21a89ead1499.png",
@@ -3254,7 +3254,7 @@
       "sciName": "",
       "cnName": "纱窗",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/2f3d1ed86d5b4cdf896140f4fa3023fa.png",
@@ -3280,7 +3280,7 @@
       "sciName": "Elaphe schrenckii",
       "cnName": "棕黑锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/9a5f2f1b0c78427bbadc5f49d3e85edc.png",
@@ -3306,7 +3306,7 @@
       "sciName": "Fowlea flavipunctatus",
       "cnName": "黄斑渔游蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/ebc69440d0c8411b93dad697e0807b4d.png",
@@ -3332,7 +3332,7 @@
       "sciName": "Oligodon formosanus",
       "cnName": "台湾小头蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/ca3de50b02bf4e3d8029757314b1ffd1.png",
@@ -3358,7 +3358,7 @@
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/fe9a3edc975a4503b8d250b96a49354a.png",
@@ -3384,7 +3384,7 @@
       "sciName": "Oligodon cinereus",
       "cnName": "紫棕小头蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/20b46f1759594f4e830419c490891a7d.png",
@@ -3410,7 +3410,7 @@
       "sciName": "Daboia siamensis",
       "cnName": "泰国圆斑蝰",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e803f16e057f440d940949c0512def66.png",
@@ -3436,7 +3436,7 @@
       "sciName": "Protobothrops cornutus",
       "cnName": "角原矛头蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/3c453142d9854ebdb6dd00139bb68cd5.png",
@@ -3462,7 +3462,7 @@
       "sciName": "Protobothrops mangshanensis",
       "cnName": "莽山原矛头蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/858128207dfc49c785a7b030b869cd1e.png",
@@ -3488,7 +3488,7 @@
       "sciName": "Protobothrops cornutus",
       "cnName": "角原矛头蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/eba3e80798474909b98323ece7a8e61d.png",
@@ -3514,7 +3514,7 @@
       "sciName": "Ovophis makazayazaya",
       "cnName": "台湾烙铁头蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/f9bc7aac2233463a99532a6743aecef6.png",
@@ -3540,7 +3540,7 @@
       "sciName": "Protobothrops mangshanensis",
       "cnName": "莽山原矛头蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/530772954d87434aa74343f4a7f33a50.png",
@@ -3566,7 +3566,7 @@
       "sciName": "Protobothrops mangshanensis",
       "cnName": "莽山原矛头蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/268c2cfb65ec4f7981c74a816807ca06.png",
@@ -3592,7 +3592,7 @@
       "sciName": "Archelaphe bella",
       "cnName": "方花蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/250b13bb1a914f3fb4120fa028155427.png",
@@ -3618,7 +3618,7 @@
       "sciName": "Trimeresurus albolabris",
       "cnName": "白唇竹叶青蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/ad91a72f3020415ea7a4a6446756053c.png",
@@ -3644,7 +3644,7 @@
       "sciName": "Naja atra",
       "cnName": "舟山眼镜蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/42d174f1eefc4fbb82db2a69483fc922.png",
@@ -3670,7 +3670,7 @@
       "sciName": "Coelognathus radiatus",
       "cnName": "三索锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/06723cdee44744478f26c2410445a041.png",
@@ -3696,7 +3696,7 @@
       "sciName": "Elaphe dione",
       "cnName": "白条锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/c7cd3416e3604b69aaa5cf9daebdca9e.png",
@@ -3722,7 +3722,7 @@
       "sciName": "Opisthotropis kuatunensis",
       "cnName": "挂墩后棱蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/5aba6266dc6f40868c2ed7ee02257137.png",
@@ -3748,7 +3748,7 @@
       "sciName": "Oligodon formosanus",
       "cnName": "台湾小头蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/0d2998942b834459a3c7d6e7a9e3143b.png",
@@ -3774,7 +3774,7 @@
       "sciName": "Ptyas dhumnades",
       "cnName": "乌梢蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/105f88b1d5c14cc0a8de389265095dca.png",
@@ -3800,7 +3800,7 @@
       "sciName": "Trimeresurus albolabris",
       "cnName": "白唇竹叶青蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/a1fd5e57a7704983b1b739c56fd1014b.png",
@@ -3826,7 +3826,7 @@
       "sciName": "Laticauda laticaudata",
       "cnName": "扁尾海蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/03986f299c7c4bea8664bf8cb4048049.png",
@@ -3852,7 +3852,7 @@
       "sciName": "Deinagkistrodon acutus",
       "cnName": "尖吻蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/70f254deefab4bd3bc2e71ef41d05eaf.png",
@@ -3878,7 +3878,7 @@
       "sciName": "Bungarus multicinctus",
       "cnName": "银环蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/cccba786922f4c549782547a5ef13ff1.png",
@@ -3905,7 +3905,7 @@
       "cnName": "棘鳞海蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/fbd6676d71a248fe86c2a7f14d61bd39.png",
       "retry_reason": "source_label_inconsistent_with_visible_anatomy",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/fbd6676d71a248fe86c2a7f14d61bd39.png",
@@ -3932,7 +3932,7 @@
       "cnName": "棘鳞海蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/370e72edc4ac49579f65c05503032307.png",
       "retry_reason": "source_label_inconsistent_with_visible_anatomy",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/370e72edc4ac49579f65c05503032307.png",
@@ -3959,7 +3959,7 @@
       "cnName": "白枕白环蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/926169c4c74847499cfe63583b517409.png",
       "retry_reason": "source_label_inconsistent_with_visible_pattern",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/926169c4c74847499cfe63583b517409.png",
@@ -3986,7 +3986,7 @@
       "cnName": "虎斑颈槽蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/1576207f1b044c389b4b6817c0e2c813.png",
       "retry_reason": "same_photo_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/1576207f1b044c389b4b6817c0e2c813.png",
@@ -4013,7 +4013,7 @@
       "cnName": "滑鼠蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/0ed3d1ed69bb4ee4aebed92c3552dd3b.png",
       "retry_reason": "same_photo_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/0ed3d1ed69bb4ee4aebed92c3552dd3b.png",
@@ -4040,7 +4040,7 @@
       "cnName": "白条锦蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/b5c7ae57e06344bab70e2cf2c5bbb1de.png",
       "retry_reason": "source_label_inconsistent_with_visible_anatomy",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/b5c7ae57e06344bab70e2cf2c5bbb1de.png",
@@ -4067,7 +4067,7 @@
       "cnName": "黄斑渔游蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/90d46ccdb2b74c3d8314fd4a0997bf61.png",
       "retry_reason": "same_photo_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/90d46ccdb2b74c3d8314fd4a0997bf61.png",
@@ -4094,7 +4094,7 @@
       "cnName": "虎斑颈槽蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/ea895910cc7648bcb93dd3ce0460d0b5.png",
       "retry_reason": "same_photo_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/ea895910cc7648bcb93dd3ce0460d0b5.png",
@@ -4121,7 +4121,7 @@
       "cnName": "滑鼠蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/d713bd8207204eed849fe294d91014e3.png",
       "retry_reason": "same_photo_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/d713bd8207204eed849fe294d91014e3.png",
@@ -4148,7 +4148,7 @@
       "cnName": "白条锦蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/8558fe9c5fdc411fb0070df5eb2350db.png",
       "retry_reason": "species_label_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/8558fe9c5fdc411fb0070df5eb2350db.png",
@@ -4175,7 +4175,7 @@
       "cnName": "孟加拉眼镜蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/04259068e97e414f9e51958c64f2b238.png",
       "retry_reason": "species_and_photo_authenticity_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/04259068e97e414f9e51958c64f2b238.png",
@@ -4202,7 +4202,7 @@
       "cnName": "台湾烙铁头蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/d2133f401eb0470780324d0e2dcc329e.png",
       "retry_reason": "species_label_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/d2133f401eb0470780324d0e2dcc329e.png",
@@ -4229,7 +4229,7 @@
       "cnName": "台湾烙铁头蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/0d20212fa2c04d91ae7372a5c512cf92.png",
       "retry_reason": "species_label_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/0d20212fa2c04d91ae7372a5c512cf92.png",
@@ -4256,7 +4256,7 @@
       "cnName": "台湾小头蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/6b3eb3b9f77b4666a6a3df1598583eb9.png",
       "retry_reason": "species_label_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/6b3eb3b9f77b4666a6a3df1598583eb9.png",
@@ -4283,7 +4283,7 @@
       "cnName": "眼镜王蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/dbd83a34c1be4adcb71c951edf2b1b27.png",
       "retry_reason": "species_label_uncertain_low_detail",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/dbd83a34c1be4adcb71c951edf2b1b27.png",
@@ -4311,7 +4311,7 @@
       "download_url": "https://xstatic.pictureknow.com/snake/f6d6990f1c314630ab8d34c9f3625a19.png?x-oss-process=image/format,webp",
       "original_unavailable": "source original unavailable; webpage full-size WebP used",
       "retry_reason": "species_label_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/f6d6990f1c314630ab8d34c9f3625a19.png",
@@ -4339,7 +4339,7 @@
       "download_url": "https://xstatic.pictureknow.com/snake/e5c5b8d7b73a4d4ea4d55fab7b54cade.png?x-oss-process=image/format,webp",
       "original_unavailable": "source original unavailable; webpage full-size WebP used",
       "retry_reason": "snake_content_and_species_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e5c5b8d7b73a4d4ea4d55fab7b54cade.png",
@@ -4366,7 +4366,7 @@
       "cnName": "黑背白环蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/5cfcb72264db4171a1bb22beb0ccaafb.png",
       "retry_reason": "species_label_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/5cfcb72264db4171a1bb22beb0ccaafb.png",
@@ -4392,7 +4392,7 @@
       "sciName": "Ovophis monticola",
       "cnName": "山烙铁头蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/b62c4204c6dc49cab31fe60e89a216d0.png",
@@ -4418,7 +4418,7 @@
       "sciName": "Naja kaouthia",
       "cnName": "孟加拉眼镜蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/fb114a50e93e4c129404764495b19aa8.png",
@@ -4444,7 +4444,7 @@
       "sciName": "Python bivittatus",
       "cnName": "缅甸蟒",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/34483bc22bf44984af9ca6e6da553c45.png",
@@ -4470,7 +4470,7 @@
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/ef522a24191245a6a825587e99a79c4d.png",
@@ -4496,7 +4496,7 @@
       "sciName": "Vipera berus",
       "cnName": "极北蝰",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/06078126d3244db38aadc1e7e5084a57.png",
@@ -4522,7 +4522,7 @@
       "sciName": "Lycodon ruhstrati",
       "cnName": "黑背白环蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e2b38197901a46fa9ea8f6a4dcca60c4.png",
@@ -4548,7 +4548,7 @@
       "sciName": "",
       "cnName": "睡袋",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/f2919c43575a4c83bf12f39ffc1b71ca.png",
@@ -4574,7 +4574,7 @@
       "sciName": "Elaphe carinata",
       "cnName": "王锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/1702c47a095740d294f7cdad73b2b04c.png",
@@ -4600,7 +4600,7 @@
       "sciName": "Oreocryptophis porphyraceus",
       "cnName": "紫灰锦蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/b814b8c0da9243fba216fe40bd81ad75.png",
@@ -4626,7 +4626,7 @@
       "sciName": "Gloydius brevicauda",
       "cnName": "短尾蝮",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e4d20f2c8bf4470d84b3e4f082caf7cc.png",
@@ -4652,7 +4652,7 @@
       "sciName": "Trimerodytes balteatus",
       "cnName": "横纹华游蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/939b60dde33840e0a2f2c589c5df0fd1.png",
@@ -4678,7 +4678,7 @@
       "sciName": "Calamaria septentrionalis",
       "cnName": "钝尾两头蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/32480afa13d949f28f814c32bb6bc2cf.png",
@@ -4705,7 +4705,7 @@
       "cnName": "棕黑锦蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/8f6017315d0947ec9c6e8b87a4526678.png",
       "retry_reason": "species_label_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/8f6017315d0947ec9c6e8b87a4526678.png",
@@ -4732,7 +4732,7 @@
       "cnName": "银环蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/01e5ef77044d428c8d4a15aeb446d459.png",
       "retry_reason": "same_image_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/01e5ef77044d428c8d4a15aeb446d459.png",
@@ -4759,7 +4759,7 @@
       "cnName": "金花蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/c1c690aa9d9d4680956f8b3a9faa36cf.png",
       "retry_reason": "same_image_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/c1c690aa9d9d4680956f8b3a9faa36cf.png",
@@ -4786,7 +4786,7 @@
       "cnName": "银环蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/ced922c619db48ebbd48bf712da08f87.png",
       "retry_reason": "same_image_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/ced922c619db48ebbd48bf712da08f87.png",
@@ -4813,7 +4813,7 @@
       "cnName": "福清白环蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/1c87927a147046eeb8a84fccf3e58d2d.png",
       "retry_reason": "same_image_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/1c87927a147046eeb8a84fccf3e58d2d.png",
@@ -4840,7 +4840,7 @@
       "cnName": "银环蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/4f168ce859f94bbbbd1caed4674c2ad6.png",
       "retry_reason": "same_image_conflicting_species_labels",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/4f168ce859f94bbbbd1caed4674c2ad6.png",
@@ -4867,7 +4867,7 @@
       "cnName": "台湾小头蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/3eb13231d5d8417dbba137e749082d9e.png",
       "retry_reason": "species_label_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/3eb13231d5d8417dbba137e749082d9e.png",
@@ -4894,7 +4894,7 @@
       "cnName": "中国小头蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/366e6bc9b378437e85b79927e24fde86.png",
       "retry_reason": "species_labels_conflict_and_image_authenticity_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/366e6bc9b378437e85b79927e24fde86.png",
@@ -4921,7 +4921,7 @@
       "cnName": "中国小头蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/ad9ffae984b9429d9d8eefc0117e821d.png",
       "retry_reason": "species_labels_conflict_and_image_authenticity_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/ad9ffae984b9429d9d8eefc0117e821d.png",
@@ -4948,7 +4948,7 @@
       "cnName": "台湾小头蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/c0cc4fac59fd4f0b875800e01ade907b.png",
       "retry_reason": "species_labels_conflict_and_image_authenticity_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/c0cc4fac59fd4f0b875800e01ade907b.png",
@@ -4974,7 +4974,7 @@
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
       "retry_reason": "species_label_conflict",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e873cb94a0314201bcfedfa941a58221.png",
@@ -5000,7 +5000,7 @@
       "sciName": "Ophiophagus hannah",
       "cnName": "眼镜王蛇",
       "retry_reason": "species_label_conflict",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/5086d3617a544bbaa412489c68b7df11.png",
@@ -5028,7 +5028,7 @@
       "download_url": "https://xstatic.pictureknow.com/snake/e2d3763304644d2393f3e6e3d288ed16.png?x-oss-process=image/format,webp",
       "original_unavailable": "OSS InvalidObjectState",
       "retry_reason": "species_label_conflict",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e2d3763304644d2393f3e6e3d288ed16.png",
@@ -5056,7 +5056,7 @@
       "download_url": "https://xstatic.pictureknow.com/snake/926746633b674fb183d90ef110e3f365.png?x-oss-process=image/format,webp",
       "original_unavailable": "OSS InvalidObjectState",
       "retry_reason": "snake_content_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/926746633b674fb183d90ef110e3f365.png",
@@ -5084,7 +5084,7 @@
       "download_url": "https://xstatic.pictureknow.com/snake/38ac0a4839274a2fae9e1f8ba57bc12a.png?x-oss-process=image/format,webp",
       "original_unavailable": "OSS InvalidObjectState",
       "retry_reason": "snake_content_uncertain",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/38ac0a4839274a2fae9e1f8ba57bc12a.png",
@@ -5112,7 +5112,7 @@
       "download_url": "https://xstatic.pictureknow.com/snake/d47fbcde47404e4fbab6aec36b17ca9e.png?x-oss-process=image/format,webp",
       "original_unavailable": "OSS InvalidObjectState",
       "retry_reason": "species_label_conflict",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/d47fbcde47404e4fbab6aec36b17ca9e.png",
@@ -5138,7 +5138,7 @@
       "sciName": "Bungarus multicinctus",
       "cnName": "银环蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e038b69e08cd43bb8b1d0c1ddbbb84dd.png",
@@ -5164,7 +5164,7 @@
       "sciName": "Fowlea flavipunctatus",
       "cnName": "黄斑渔游蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/c62faaac94944280a977c466807b8e15.png",
@@ -5190,7 +5190,7 @@
       "sciName": "Lycodon futsingensis",
       "cnName": "福清白环蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/5c1d48eb0eab4bb0927772d3b87c7502.png",
@@ -5216,7 +5216,7 @@
       "sciName": "Lycodon futsingensis",
       "cnName": "福清白环蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/5ac76d8501904cdd953e4f03c9a40b03.png",
@@ -5242,7 +5242,7 @@
       "sciName": "Ptyas major",
       "cnName": "翠青蛇",
       "retry_reason": "original_and_webp_unavailable",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/16d862c5ec834f28b689842682be13ad.png",
@@ -5268,7 +5268,7 @@
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/608b6f43ef5c430b88ed75e9e3633f64.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/608b6f43ef5c430b88ed75e9e3633f64.png",
         "https://xstatic.pictureknow.com/snake/608b6f43ef5c430b88ed75e9e3633f64.png?x-oss-process=image/format,webp"
@@ -5295,7 +5295,7 @@
       "sciName": "Dendrelaphis pictus",
       "cnName": "过树蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/e39bfb160d884d449afe793a8ae2f3e3.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e39bfb160d884d449afe793a8ae2f3e3.png",
         "https://xstatic.pictureknow.com/snake/e39bfb160d884d449afe793a8ae2f3e3.png?x-oss-process=image/format,webp"
@@ -5322,7 +5322,7 @@
       "sciName": "Pseudagkistrodon rudis",
       "cnName": "颈棱蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/991d5524144f4ff6a6b92fc63ebc12d8.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/991d5524144f4ff6a6b92fc63ebc12d8.png",
         "https://xstatic.pictureknow.com/snake/991d5524144f4ff6a6b92fc63ebc12d8.png?x-oss-process=image/format,webp"
@@ -5349,7 +5349,7 @@
       "sciName": "Oligodon chinensis",
       "cnName": "中国小头蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/9c8f23c839b747a7bc4be018e45b7e17.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/9c8f23c839b747a7bc4be018e45b7e17.png",
         "https://xstatic.pictureknow.com/snake/9c8f23c839b747a7bc4be018e45b7e17.png?x-oss-process=image/format,webp"
@@ -5376,7 +5376,7 @@
       "sciName": "Elaphe dione",
       "cnName": "白条锦蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/df99c86a75c84eb1beb97a269dd26db4.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/df99c86a75c84eb1beb97a269dd26db4.png",
         "https://xstatic.pictureknow.com/snake/df99c86a75c84eb1beb97a269dd26db4.png?x-oss-process=image/format,webp"
@@ -5403,7 +5403,7 @@
       "sciName": "Elaphe carinata",
       "cnName": "王锦蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/4fdbcd0fd4564945a5f1780b624637da.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/4fdbcd0fd4564945a5f1780b624637da.png",
         "https://xstatic.pictureknow.com/snake/4fdbcd0fd4564945a5f1780b624637da.png?x-oss-process=image/format,webp"
@@ -5430,7 +5430,7 @@
       "sciName": "Elaphe carinata",
       "cnName": "王锦蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/e2c5b2d8142d4067aeb8afb6bdebcc63.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/e2c5b2d8142d4067aeb8afb6bdebcc63.png",
         "https://xstatic.pictureknow.com/snake/e2c5b2d8142d4067aeb8afb6bdebcc63.png?x-oss-process=image/format,webp"
@@ -5457,7 +5457,7 @@
       "sciName": "Trimeresurus albolabris",
       "cnName": "白唇竹叶青蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/9e08dd3a1dda48e98ebaafb6cd4c238a.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/9e08dd3a1dda48e98ebaafb6cd4c238a.png",
         "https://xstatic.pictureknow.com/snake/9e08dd3a1dda48e98ebaafb6cd4c238a.png?x-oss-process=image/format,webp"
@@ -5484,7 +5484,7 @@
       "sciName": "Pareas formosensis",
       "cnName": "台湾钝头蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/162a75166aef4f73b4c946606eddffff.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/162a75166aef4f73b4c946606eddffff.png",
         "https://xstatic.pictureknow.com/snake/162a75166aef4f73b4c946606eddffff.png?x-oss-process=image/format,webp"
@@ -5511,7 +5511,7 @@
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/3800f9df3349494995022d5884b92e57.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/3800f9df3349494995022d5884b92e57.png",
         "https://xstatic.pictureknow.com/snake/3800f9df3349494995022d5884b92e57.png?x-oss-process=image/format,webp"
@@ -5537,7 +5537,7 @@
       "snakeId": "6716b1c52eba4824b799a8380dc2c514",
       "sciName": "Gloydius cognatus",
       "cnName": "阿拉善蝮",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/8a0fce3bd1184d1ab03ccd2f526d3db2.png",
         "https://xstatic.pictureknow.com/snake/8a0fce3bd1184d1ab03ccd2f526d3db2.png?x-oss-process=image/format,webp"
@@ -5564,7 +5564,7 @@
       "sciName": "Pseudoxenodon macrops",
       "cnName": "大眼斜鳞蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/b975af08bb6642f28a922932ac81113d.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/b975af08bb6642f28a922932ac81113d.png",
         "https://xstatic.pictureknow.com/snake/b975af08bb6642f28a922932ac81113d.png?x-oss-process=image/format,webp"
@@ -5591,7 +5591,7 @@
       "sciName": "Psammodynastes pulverulentus",
       "cnName": "紫沙蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/00321ee7dd6740ea8ed1f778a7f67c5b.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/00321ee7dd6740ea8ed1f778a7f67c5b.png",
         "https://xstatic.pictureknow.com/snake/00321ee7dd6740ea8ed1f778a7f67c5b.png?x-oss-process=image/format,webp"
@@ -5618,7 +5618,7 @@
       "sciName": "Psammodynastes pulverulentus",
       "cnName": "紫沙蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/2eba65da3950412cb070c93fdba1f8d7.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/2eba65da3950412cb070c93fdba1f8d7.png",
         "https://xstatic.pictureknow.com/snake/2eba65da3950412cb070c93fdba1f8d7.png?x-oss-process=image/format,webp"
@@ -5645,7 +5645,7 @@
       "sciName": "Ptyas korros",
       "cnName": "灰鼠蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/f78e327dd3ce41b783c7d12a1abf19fc.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/f78e327dd3ce41b783c7d12a1abf19fc.png",
         "https://xstatic.pictureknow.com/snake/f78e327dd3ce41b783c7d12a1abf19fc.png?x-oss-process=image/format,webp"
@@ -5672,7 +5672,7 @@
       "sciName": "Coelognathus radiatus",
       "cnName": "三索锦蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/fc2932e1bb0c44e2828e4f1fe81f6286.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/fc2932e1bb0c44e2828e4f1fe81f6286.png",
         "https://xstatic.pictureknow.com/snake/fc2932e1bb0c44e2828e4f1fe81f6286.png?x-oss-process=image/format,webp"
@@ -5699,7 +5699,7 @@
       "sciName": "Coelognathus radiatus",
       "cnName": "三索锦蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/0a1558eeb50e42278f4aca8201a7860e.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/0a1558eeb50e42278f4aca8201a7860e.png",
         "https://xstatic.pictureknow.com/snake/0a1558eeb50e42278f4aca8201a7860e.png?x-oss-process=image/format,webp"
@@ -5726,7 +5726,7 @@
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/7b5592542e4f4ecb9b4d2fb82d2af48b.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/7b5592542e4f4ecb9b4d2fb82d2af48b.png",
         "https://xstatic.pictureknow.com/snake/7b5592542e4f4ecb9b4d2fb82d2af48b.png?x-oss-process=image/format,webp"
@@ -5753,7 +5753,7 @@
       "sciName": "Elaphe dione",
       "cnName": "白条锦蛇",
       "download_url": "https://xstatic.pictureknow.com/snake/aa9b8c90fe374770aa02eaea31bbeb66.png",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "attempted_urls": [
         "https://xstatic.pictureknow.com/snake/aa9b8c90fe374770aa02eaea31bbeb66.png",
         "https://xstatic.pictureknow.com/snake/aa9b8c90fe374770aa02eaea31bbeb66.png?x-oss-process=image/format,webp"
@@ -5954,7 +5954,7 @@
         "https://xstatic.pictureknow.com/snake/cc9e2605323845e2bbf909101fa756cd.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -5980,7 +5980,7 @@
         "https://xstatic.pictureknow.com/snake/8e05705d8642425c8ef09be4a900768f.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6006,7 +6006,7 @@
         "https://xstatic.pictureknow.com/snake/415f6b562f9d48779bfa05816d96261e.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6045,7 +6045,7 @@
         "https://xstatic.pictureknow.com/snake/3f5991b47b934ad9a3f5fa92fbc0e57e.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6071,7 +6071,7 @@
         "https://xstatic.pictureknow.com/snake/0de8f003c2204b3aa9234ebcc9af2bb7.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6097,7 +6097,7 @@
         "https://xstatic.pictureknow.com/snake/fa553c3d37664bef93d3d453f39528d2.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6123,7 +6123,7 @@
         "https://xstatic.pictureknow.com/snake/aa4608609759481fb5dabecdd072e39c.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6149,7 +6149,7 @@
         "https://xstatic.pictureknow.com/snake/576e42996a88471087d42dbcfe40af8e.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6175,7 +6175,7 @@
         "https://xstatic.pictureknow.com/snake/b5b030f9ce1547f8bf1efbc85d7be75d.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6201,7 +6201,7 @@
         "https://xstatic.pictureknow.com/snake/915b972af09841658c8ac2fccbadfc71.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6227,7 +6227,7 @@
         "https://xstatic.pictureknow.com/snake/47ee075e9eaa4a8b9d79510a63837dd5.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6266,7 +6266,7 @@
         "https://xstatic.pictureknow.com/snake/6909e6f4149e455e81f3e5db32204d71.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6292,7 +6292,7 @@
         "https://xstatic.pictureknow.com/snake/a3cafda58e0d4663ad6d758429b740e6.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6318,7 +6318,7 @@
         "https://xstatic.pictureknow.com/snake/1bed38702bc1401ab5c3257b1ec90c84.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6344,7 +6344,7 @@
         "https://xstatic.pictureknow.com/snake/b4f2a24527fc4667b34c2e1d955c68ff.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6370,7 +6370,7 @@
         "https://xstatic.pictureknow.com/snake/2a294f82e84c4ab2919f90fbe88e20d4.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6396,7 +6396,7 @@
         "https://xstatic.pictureknow.com/snake/0bbd4c9409fc4329a05da011609faed6.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6422,7 +6422,7 @@
         "https://xstatic.pictureknow.com/snake/3cbb9f5563c348e7b37f05631473d871.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6448,7 +6448,7 @@
         "https://xstatic.pictureknow.com/snake/8219151d740342db97e5e5bd612e6830.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6474,7 +6474,7 @@
         "https://xstatic.pictureknow.com/snake/afc16392df704569ad55e3e96d1885db.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6500,7 +6500,7 @@
         "https://xstatic.pictureknow.com/snake/e73913ff2c634eadab5ce30a30314278.png?x-oss-process=image/format,webp"
       ],
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_download_attempts": [
         {
@@ -6655,7 +6655,7 @@
         "https://xstatic.pictureknow.com/snake/d34851b515674c4496d154afc3fc405b.png",
         "https://xstatic.pictureknow.com/snake/d34851b515674c4496d154afc3fc405b.png?x-oss-process=image/format,webp"
       ],
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
       "last_download_attempts": [
@@ -6681,7 +6681,7 @@
         "https://xstatic.pictureknow.com/snake/bc8190cb02cf4f8f870ca17f57711a41.png",
         "https://xstatic.pictureknow.com/snake/bc8190cb02cf4f8f870ca17f57711a41.png?x-oss-process=image/format,webp"
       ],
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
       "last_download_attempts": [
@@ -6707,7 +6707,7 @@
         "https://xstatic.pictureknow.com/snake/f712a1bff3f24657af13a75f3767e1fb.png",
         "https://xstatic.pictureknow.com/snake/f712a1bff3f24657af13a75f3767e1fb.png?x-oss-process=image/format,webp"
       ],
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "last_error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
       "last_download_attempts": [
@@ -6803,7 +6803,7 @@
       "snakeId": "754cd6ec0ad845718dec8fe2020d47c4",
       "sciName": "Naja atra",
       "cnName": "舟山眼镜蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -6829,7 +6829,7 @@
       "snakeId": "ea20f2a33ff94d5ab89d988289847fc8",
       "sciName": "Lycodon rufozonatus",
       "cnName": "赤链蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -6855,7 +6855,7 @@
       "snakeId": "8264c64646c24a08a8e2cb60209c2641",
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -6881,7 +6881,7 @@
       "snakeId": "8264c64646c24a08a8e2cb60209c2641",
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -6907,7 +6907,7 @@
       "snakeId": "",
       "sciName": "",
       "cnName": "电钻",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -6933,7 +6933,7 @@
       "snakeId": "",
       "sciName": "",
       "cnName": "熨斗",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -6959,7 +6959,7 @@
       "snakeId": "",
       "sciName": "",
       "cnName": "步枪",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -6985,7 +6985,7 @@
       "snakeId": "",
       "sciName": "",
       "cnName": "祭坛",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7011,7 +7011,7 @@
       "snakeId": "754cd6ec0ad845718dec8fe2020d47c4",
       "sciName": "Naja atra",
       "cnName": "舟山眼镜蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7037,7 +7037,7 @@
       "snakeId": "177e11fb1b2345a986e5e0efd2878fd1",
       "sciName": "Protobothrops mucrosquamatus",
       "cnName": "原矛头蝮",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7063,7 +7063,7 @@
       "snakeId": "74b046ff50044584b80a5e19c612308f",
       "sciName": "Bungarus multicinctus",
       "cnName": "银环蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7089,7 +7089,7 @@
       "snakeId": "411de3e2897a4e298c1c655857ab167c",
       "sciName": "Oligodon cinereus",
       "cnName": "紫棕小头蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7115,7 +7115,7 @@
       "snakeId": "ee3e7d89f26e4c7c97db034cd44df358",
       "sciName": "Oligodon formosanus",
       "cnName": "台湾小头蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7141,7 +7141,7 @@
       "snakeId": "49c6623a62e24a8eb37b11fb473e04ff",
       "sciName": "Amphiesma stolatum",
       "cnName": "草腹链蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7167,7 +7167,7 @@
       "snakeId": "c224536986324f64abaaf096781d9393",
       "sciName": "Ovophis makazayazaya",
       "cnName": "台湾烙铁头蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7193,7 +7193,7 @@
       "snakeId": "9d984d7bed484e1e814449f03ef2d9ba",
       "sciName": "Trimerodytes percarinatus",
       "cnName": "乌华游蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7219,7 +7219,7 @@
       "snakeId": "ea20f2a33ff94d5ab89d988289847fc8",
       "sciName": "Lycodon rufozonatus",
       "cnName": "赤链蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7245,7 +7245,7 @@
       "snakeId": "3b8b110410b74eeab07c56a3d8c0a1dc",
       "sciName": "Hypsiscopus plumbea",
       "cnName": "铅色水蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7271,7 +7271,7 @@
       "snakeId": "7006f0e7bee74033aa680d413cd63e8e",
       "sciName": "Gloydius brevicauda",
       "cnName": "短尾蝮",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7297,7 +7297,7 @@
       "snakeId": "8264c64646c24a08a8e2cb60209c2641",
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7323,7 +7323,7 @@
       "snakeId": "3032d2777a4742af8c3da0f2b25d6bc8",
       "sciName": "Ptyas korros",
       "cnName": "灰鼠蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7349,7 +7349,7 @@
       "snakeId": "f75d122546494092a6a2f67279972d82",
       "sciName": "Fowlea flavipunctatus",
       "cnName": "黄斑渔游蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7375,7 +7375,7 @@
       "snakeId": "3032d2777a4742af8c3da0f2b25d6bc8",
       "sciName": "Ptyas korros",
       "cnName": "灰鼠蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7401,7 +7401,7 @@
       "snakeId": "b75cdc3b222c43a2a19690ef7261c6f8",
       "sciName": "Calamaria septentrionalis",
       "cnName": "钝尾两头蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7427,7 +7427,7 @@
       "snakeId": "23e609ee68f349fea1cf2346a7826c88",
       "sciName": "Lycodon subcinctus",
       "cnName": "细白环蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7453,7 +7453,7 @@
       "snakeId": "558b9336629a4da6b23b22a9ba5a2293",
       "sciName": "Sibynophis chinensis",
       "cnName": "黑头剑蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7479,7 +7479,7 @@
       "snakeId": "0a449ff24dda4db39bb5e43e7bd38469",
       "sciName": "Naja kaouthia",
       "cnName": "孟加拉眼镜蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7505,7 +7505,7 @@
       "snakeId": "4328ff2e7a344e98b17adc055a7a1060",
       "sciName": "Rhabdophis tigrinus",
       "cnName": "虎斑颈槽蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7531,7 +7531,7 @@
       "snakeId": "",
       "sciName": "",
       "cnName": "萨摩耶犬",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7557,7 +7557,7 @@
       "snakeId": "ee3e7d89f26e4c7c97db034cd44df358",
       "sciName": "Oligodon formosanus",
       "cnName": "台湾小头蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7583,7 +7583,7 @@
       "snakeId": "177e11fb1b2345a986e5e0efd2878fd1",
       "sciName": "Protobothrops mucrosquamatus",
       "cnName": "原矛头蝮",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7609,7 +7609,7 @@
       "snakeId": "754cd6ec0ad845718dec8fe2020d47c4",
       "sciName": "Naja atra",
       "cnName": "舟山眼镜蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7635,7 +7635,7 @@
       "snakeId": "d33886d2cdb04b5dbf0f81853aafc16d",
       "sciName": "Python bivittatus",
       "cnName": "缅甸蟒",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7661,7 +7661,7 @@
       "snakeId": "d33886d2cdb04b5dbf0f81853aafc16d",
       "sciName": "Python bivittatus",
       "cnName": "缅甸蟒",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7687,7 +7687,7 @@
       "snakeId": "ed94f2c43f754395bcb7e95cc17c6b7a",
       "sciName": "Elaphe schrenckii",
       "cnName": "棕黑锦蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7713,7 +7713,7 @@
       "snakeId": "122d2a1998b847af83f0e9d6fdfa1985",
       "sciName": "Platyceps rhodorachis",
       "cnName": "红脊扁头蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7739,7 +7739,7 @@
       "snakeId": "177e11fb1b2345a986e5e0efd2878fd1",
       "sciName": "Protobothrops mucrosquamatus",
       "cnName": "原矛头蝮",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7765,7 +7765,7 @@
       "snakeId": "177e11fb1b2345a986e5e0efd2878fd1",
       "sciName": "Protobothrops mucrosquamatus",
       "cnName": "原矛头蝮",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7791,7 +7791,7 @@
       "snakeId": "3b8b110410b74eeab07c56a3d8c0a1dc",
       "sciName": "Hypsiscopus plumbea",
       "cnName": "铅色水蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7817,7 +7817,7 @@
       "snakeId": "3b8b110410b74eeab07c56a3d8c0a1dc",
       "sciName": "Hypsiscopus plumbea",
       "cnName": "铅色水蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7843,7 +7843,7 @@
       "snakeId": "8d4ae8da936b419098cae8a5ff539d01",
       "sciName": "Coelognathus radiatus",
       "cnName": "三索锦蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7869,7 +7869,7 @@
       "snakeId": "ab139189433b407e9ca3189b72a9b103",
       "sciName": "Trimeresurus albolabris",
       "cnName": "白唇竹叶青蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7895,7 +7895,7 @@
       "snakeId": "ea20f2a33ff94d5ab89d988289847fc8",
       "sciName": "Lycodon rufozonatus",
       "cnName": "赤链蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7921,7 +7921,7 @@
       "snakeId": "8e9d43644fe243ffb0a72a558b6590b0",
       "sciName": "Psammodynastes pulverulentus",
       "cnName": "紫沙蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7947,7 +7947,7 @@
       "snakeId": "8e9d43644fe243ffb0a72a558b6590b0",
       "sciName": "Psammodynastes pulverulentus",
       "cnName": "紫沙蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7973,7 +7973,7 @@
       "snakeId": "74b046ff50044584b80a5e19c612308f",
       "sciName": "Bungarus multicinctus",
       "cnName": "银环蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -7999,7 +7999,7 @@
       "snakeId": "3dfae54be1c44000b09db84c2074bb62",
       "sciName": "Dendrelaphis subocularis",
       "cnName": "八莫过树蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -8025,7 +8025,7 @@
       "snakeId": "8264c64646c24a08a8e2cb60209c2641",
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -8051,7 +8051,7 @@
       "snakeId": "23e609ee68f349fea1cf2346a7826c88",
       "sciName": "Lycodon subcinctus",
       "cnName": "细白环蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -8077,7 +8077,7 @@
       "snakeId": "8c5e30ad53434489bb608a01bf51b495",
       "sciName": "Pseudoxenodon bambusicola",
       "cnName": "横纹斜鳞蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -8103,7 +8103,7 @@
       "snakeId": "7006f0e7bee74033aa680d413cd63e8e",
       "sciName": "Gloydius brevicauda",
       "cnName": "短尾蝮",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -8129,7 +8129,7 @@
       "snakeId": "4ca82904e79f4ec0b234e052d8a23fa1",
       "sciName": "Ophiophagus hannah",
       "cnName": "眼镜王蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -8155,7 +8155,7 @@
       "snakeId": "74b046ff50044584b80a5e19c612308f",
       "sciName": "Bungarus multicinctus",
       "cnName": "银环蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -8181,7 +8181,7 @@
       "snakeId": "9d984d7bed484e1e814449f03ef2d9ba",
       "sciName": "Trimerodytes percarinatus",
       "cnName": "乌华游蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -8488,7 +8488,7 @@
       "snakeId": "",
       "sciName": "",
       "cnName": "蜜蜂",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -8543,7 +8543,7 @@
       "snakeId": "f75d122546494092a6a2f67279972d82",
       "sciName": "Fowlea flavipunctatus",
       "cnName": "黄斑渔游蛇",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "retry_reason": "original_and_fullsize_unavailable",
       "last_attempt_result": "original_and_fullsize_unavailable",
       "attempted_urls": [
@@ -8889,7 +8889,7 @@
       "sciName": "Pareas boulengeri",
       "cnName": "平鳞钝头蛇",
       "snakeId": "0e8cc0c7585841c4ae83c4b1d8417191",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/ac599eb540ca4fb2991b2fb7ac44133d.png",
@@ -8910,7 +8910,7 @@
       "sciName": "Elaphe taeniura",
       "cnName": "黑眉锦蛇",
       "snakeId": "e9037e2e73d74304adb76b9d7eeab2f7",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/1ea27d18f38a40029b168cfa363c270f.png",
@@ -8931,7 +8931,7 @@
       "sciName": "Ovophis makazayazaya",
       "cnName": "台湾烙铁头蛇",
       "snakeId": "c224536986324f64abaaf096781d9393",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/7c69a50e09ec40379c68eb5524faf7ad.png",
@@ -9106,7 +9106,7 @@
       "sciName": "Ophiophagus hannah",
       "cnName": "眼镜王蛇",
       "snakeId": "4ca82904e79f4ec0b234e052d8a23fa1",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/ee2c0aeb78f44ff08133cd6fb7d4063e.png",
@@ -9128,7 +9128,7 @@
       "sciName": "Coelognathus radiatus",
       "cnName": "三索锦蛇",
       "snakeId": "8d4ae8da936b419098cae8a5ff539d01",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/32b9f151e8b34cf1aecf126d66dbb164.png",
@@ -9240,7 +9240,7 @@
       "sciName": "Pseudoxenodon bambusicola",
       "cnName": "横纹斜鳞蛇",
       "snakeId": "8c5e30ad53434489bb608a01bf51b495",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/53ec7e1a7d8e467e9f097ce1c55e8129.png",
@@ -9260,7 +9260,7 @@
       "sciName": "Trimerodytes percarinatus",
       "cnName": "乌华游蛇",
       "snakeId": "9d984d7bed484e1e814449f03ef2d9ba",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/3fa32639390a4165b1984071de60a8a3.png",
@@ -9280,7 +9280,7 @@
       "sciName": "Elaphe moellendorffi",
       "cnName": "百花锦蛇",
       "snakeId": "17a2657dec68432cbffabe36925f19fc",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/12d1fa5385714f4fb773bb23218349a4.png",
@@ -9300,7 +9300,7 @@
       "sciName": "Naja atra",
       "cnName": "舟山眼镜蛇",
       "snakeId": "754cd6ec0ad845718dec8fe2020d47c4",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/728a6c2579a9470dbd469ef1edde5e1f.png",
@@ -9320,7 +9320,7 @@
       "sciName": "Naja atra",
       "cnName": "舟山眼镜蛇",
       "snakeId": "754cd6ec0ad845718dec8fe2020d47c4",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/b21aad80276441fc966ea4c870e3200d.png",
@@ -9340,7 +9340,7 @@
       "sciName": "",
       "cnName": "鳄蜥",
       "snakeId": "",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/b41d5811123e46588f72f70c3e740112.png",
@@ -9360,7 +9360,7 @@
       "sciName": "Naja kaouthia",
       "cnName": "孟加拉眼镜蛇",
       "snakeId": "0a449ff24dda4db39bb5e43e7bd38469",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/a6177dd76a474cfa8dcc9d3a53fc1197.png",
@@ -9380,7 +9380,7 @@
       "sciName": "Calamaria pavimentata",
       "cnName": "尖尾两头蛇",
       "snakeId": "2fa5cfd9af1c47c394011d1b3a80b9ec",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/051a7096837c4b86a42bb09123984979.png",
@@ -9400,7 +9400,7 @@
       "sciName": "Protobothrops mucrosquamatus",
       "cnName": "原矛头蝮",
       "snakeId": "177e11fb1b2345a986e5e0efd2878fd1",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/387f0b857b3e457f96566867c23238dd.png",
@@ -9420,7 +9420,7 @@
       "sciName": "Boiga kraepelini",
       "cnName": "绞花林蛇",
       "snakeId": "02eefe73536247d7b837009a77f526bf",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/17b1ef1eb33e4a248d50ec89d57de69b.png",
@@ -9440,7 +9440,7 @@
       "sciName": "Protobothrops mucrosquamatus",
       "cnName": "原矛头蝮",
       "snakeId": "177e11fb1b2345a986e5e0efd2878fd1",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/7d355e09d4874c0dbe12dd23e967c5b2.png",
@@ -9460,7 +9460,7 @@
       "sciName": "Boiga kraepelini",
       "cnName": "绞花林蛇",
       "snakeId": "02eefe73536247d7b837009a77f526bf",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/45b32afd1cdb4e32bcf0c6edb4a58344.png",
@@ -9480,7 +9480,7 @@
       "sciName": "Protobothrops mucrosquamatus",
       "cnName": "原矛头蝮",
       "snakeId": "177e11fb1b2345a986e5e0efd2878fd1",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/b9efb81971cc48fbadbb57c7e16044a8.png",
@@ -9500,7 +9500,7 @@
       "sciName": "Protobothrops mucrosquamatus",
       "cnName": "原矛头蝮",
       "snakeId": "177e11fb1b2345a986e5e0efd2878fd1",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/c1a0db97fb0545e687461b328508d4a8.png",
@@ -9520,7 +9520,7 @@
       "sciName": "Dendrelaphis cyanochloris",
       "cnName": "蓝绿过树蛇",
       "snakeId": "4b76949c8b664e4ab6eaab5142a7bb77",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/ee7def47fab04930bbc4d80ce5294efc.png",
@@ -9540,7 +9540,7 @@
       "sciName": "Ovophis monticola",
       "cnName": "山烙铁头蛇",
       "snakeId": "bccaae38b7294442a78f7bea0ebb7e64",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/e034f6635e464ee4ae1a3f45ce02d08f.png",
@@ -9560,7 +9560,7 @@
       "sciName": "Ptyas nigromarginata",
       "cnName": "黑线乌梢蛇",
       "snakeId": "52ce1959566643668fd9588a52b54792",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/e5bf7b33d0b640529eb702429215325c.png",
@@ -9580,7 +9580,7 @@
       "sciName": "Fowlea flavipunctatus",
       "cnName": "黄斑渔游蛇",
       "snakeId": "f75d122546494092a6a2f67279972d82",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/cce80a11099349d89401a48719def193.png",
@@ -9600,7 +9600,7 @@
       "sciName": "Ophiophagus hannah",
       "cnName": "眼镜王蛇",
       "snakeId": "4ca82904e79f4ec0b234e052d8a23fa1",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/dbd92e62787e4f6a8cb49565353298c3.png",
@@ -9620,7 +9620,7 @@
       "sciName": "Ptyas mucosa",
       "cnName": "滑鼠蛇",
       "snakeId": "8264c64646c24a08a8e2cb60209c2641",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/d4e0bd5a152542f3ac3d54ef5f96ca9b.png",
@@ -9640,7 +9640,7 @@
       "sciName": "Azemiops kharini",
       "cnName": "白头蝰",
       "snakeId": "2c6716dfd16d49f08eb88f20bfda87dd",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/838b65e06e374cda8bfca52bdfdff0f6.png",
@@ -9736,7 +9736,7 @@
       "sciName": "Ovophis monticola",
       "cnName": "山烙铁头蛇",
       "snakeId": "bccaae38b7294442a78f7bea0ebb7e64",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/a988c60b87fb420098aca18e3e99d2bf.png",
@@ -9756,7 +9756,7 @@
       "sciName": "Lycodon rufozonatus",
       "cnName": "赤链蛇",
       "snakeId": "ea20f2a33ff94d5ab89d988289847fc8",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/12c25466a6c943ed85576ad24a4b26aa.png",
@@ -9776,7 +9776,7 @@
       "sciName": "Hypsiscopus plumbea",
       "cnName": "铅色水蛇",
       "snakeId": "3b8b110410b74eeab07c56a3d8c0a1dc",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/81d5a2b92a4e4337b6e8d2a9046ac0d6.png",
@@ -9796,7 +9796,7 @@
       "sciName": "Xenopeltis unicolor",
       "cnName": "闪鳞蛇",
       "snakeId": "d7d8171c9493475b88cfed720b5e4fe7",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/817ed3c889174c29938cb88dcf91b848.png",
@@ -9816,7 +9816,7 @@
       "sciName": "Achalinus rufescens",
       "cnName": "棕脊蛇",
       "snakeId": "ac7134736862487088d9a7fa3bdc6055",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/e06c304269f94605a924d753725c37fa.png",
@@ -9836,7 +9836,7 @@
       "sciName": "Elaphe taeniura",
       "cnName": "黑眉锦蛇",
       "snakeId": "e9037e2e73d74304adb76b9d7eeab2f7",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/459387ffb3b6482ab66d0a688e23fcf3.png",
@@ -9856,7 +9856,7 @@
       "sciName": "Hypsiscopus plumbea",
       "cnName": "铅色水蛇",
       "snakeId": "3b8b110410b74eeab07c56a3d8c0a1dc",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/f247c14a55b5494786d6bbf0de997dca.png",
@@ -9876,7 +9876,7 @@
       "sciName": "Naja atra",
       "cnName": "舟山眼镜蛇",
       "snakeId": "754cd6ec0ad845718dec8fe2020d47c4",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/130824025e1a4312a72c865e2996751e.png",
@@ -9896,7 +9896,7 @@
       "sciName": "Elaphe anomala",
       "cnName": "赤峰锦蛇",
       "snakeId": "7b46829464004f078cfe2ea1fb07b82f",
-      "last_attempt_at": "2026-12-03",
+      "last_attempt_at": "2026-12-07",
       "last_download_attempts": [
         {
           "url": "https://xstatic.pictureknow.com/snake/fa98d5faf43b43889481182a1433f341.png",
@@ -9986,6 +9986,1008 @@
       "download_url": "https://xstatic.pictureknow.com/snake/7023653147804f1bb4f69f7a6aee908e.png",
       "retry_reason": "species_review_required_image_saved",
       "last_attempt_at": "2026-12-07"
+    },
+    {
+      "uniqueId": "24fa7e74214ac90fccbab355d495485b",
+      "createTime": 1796556131000,
+      "img": "https://xstatic.pictureknow.com/snake/0445a877922d48b593e8f6aaa074b4f7.png",
+      "snakeId": "3b8b110410b74eeab07c56a3d8c0a1dc",
+      "sciName": "Hypsiscopus plumbea",
+      "cnName": "铅色水蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [],
+      "saved_path": "review_photos/32657c2526fca4b916e3a8c9848592a31f2a58ad01144dd8addff0582bcf31a7.jpg",
+      "saved_sha256": "32657c2526fca4b916e3a8c9848592a31f2a58ad01144dd8addff0582bcf31a7",
+      "download_url": "https://xstatic.pictureknow.com/snake/0445a877922d48b593e8f6aaa074b4f7.png",
+      "retry_reason": "species_review_required_image_saved"
+    },
+    {
+      "uniqueId": "3b90ef76d09e25736f46c3d1a99b01ed",
+      "createTime": 1796556099000,
+      "img": "https://xstatic.pictureknow.com/snake/e0933f15cf2f445eaf57c0f872ab83ac.png",
+      "snakeId": "3b8b110410b74eeab07c56a3d8c0a1dc",
+      "sciName": "Hypsiscopus plumbea",
+      "cnName": "铅色水蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [],
+      "saved_path": "review_photos/bd86e7d47d27d74218427cd587b04bf2185ec3d36c8cc7fd41e86fc94826e7bd.jpg",
+      "saved_sha256": "bd86e7d47d27d74218427cd587b04bf2185ec3d36c8cc7fd41e86fc94826e7bd",
+      "download_url": "https://xstatic.pictureknow.com/snake/e0933f15cf2f445eaf57c0f872ab83ac.png",
+      "retry_reason": "species_review_required_image_saved"
+    },
+    {
+      "uniqueId": "61d1d3b1878636bd2759d54fdc9e85fe",
+      "createTime": 1796541561000,
+      "img": "https://xstatic.pictureknow.com/snake/b52c5e6dd9434ff7b855d00a182199dc.png",
+      "snakeId": "cd820a6915c645c2bf593edc50c4d468",
+      "sciName": "Chrysopelea ornata",
+      "cnName": "金花蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [],
+      "saved_path": "review_photos/7438019dc301d4dc7a89e63b4e68ef1f4fc84bdbbaedf71a1508a1a05461bfd5.jpg",
+      "saved_sha256": "7438019dc301d4dc7a89e63b4e68ef1f4fc84bdbbaedf71a1508a1a05461bfd5",
+      "download_url": "https://xstatic.pictureknow.com/snake/b52c5e6dd9434ff7b855d00a182199dc.png",
+      "retry_reason": "species_review_required_image_saved"
+    },
+    {
+      "uniqueId": "0a7755faa915b0159348e98def41916c",
+      "createTime": 1796497523000,
+      "img": "https://xstatic.pictureknow.com/snake/f83b4d6d803f405d9a1e7170cfc35103.png",
+      "snakeId": "b641bc17c0c54d03aba8940a338385f2",
+      "sciName": "Gloydius halys",
+      "cnName": "西伯利亚蝮",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/f83b4d6d803f405d9a1e7170cfc35103.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/f83b4d6d803f405d9a1e7170cfc35103.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "ac68234db0313f93c565bcce6281be71",
+      "createTime": 1796475657000,
+      "img": "https://xstatic.pictureknow.com/snake/540b158c6ca84ddfb3acae2b025dce13.png",
+      "snakeId": "7b46829464004f078cfe2ea1fb07b82f",
+      "sciName": "Elaphe anomala",
+      "cnName": "赤峰锦蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/540b158c6ca84ddfb3acae2b025dce13.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/540b158c6ca84ddfb3acae2b025dce13.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "b2615bbcc4a2365a131b2d8bed91e6c3",
+      "createTime": 1796451059000,
+      "img": "https://xstatic.pictureknow.com/snake/b3e137e8bada4e94a32a398f53305840.png",
+      "snakeId": "41852fbf9e9740a980801e82dc8fbdbd",
+      "sciName": "Boiga cyanea",
+      "cnName": "绿林蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/b3e137e8bada4e94a32a398f53305840.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/b3e137e8bada4e94a32a398f53305840.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "7f2fbb951de71341382974fddf217750",
+      "createTime": 1796450937000,
+      "img": "https://xstatic.pictureknow.com/snake/6bb8a30a741046a2a7d9b68fc99807c5.png",
+      "snakeId": "021a13b9c06b49fca86751f3d04eb049",
+      "sciName": "Rhabdophis helleri",
+      "cnName": "海勒颈槽蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/6bb8a30a741046a2a7d9b68fc99807c5.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/6bb8a30a741046a2a7d9b68fc99807c5.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "43855ebb2b9be0424aa3f977d74ed18c",
+      "createTime": 1796450854000,
+      "img": "https://xstatic.pictureknow.com/snake/13411e00a09240cdb43887e5bdc8e03a.png",
+      "snakeId": "021a13b9c06b49fca86751f3d04eb049",
+      "sciName": "Rhabdophis helleri",
+      "cnName": "海勒颈槽蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/13411e00a09240cdb43887e5bdc8e03a.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/13411e00a09240cdb43887e5bdc8e03a.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "c68b7bd6db2aac090b0b27c531555757",
+      "createTime": 1796449849000,
+      "img": "https://xstatic.pictureknow.com/snake/81b0e63f23274a56a171d9b73dc076ff.png",
+      "snakeId": "9261b12833644f2db101881bc5966c42",
+      "sciName": "Ptyas dhumnades",
+      "cnName": "乌梢蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/81b0e63f23274a56a171d9b73dc076ff.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/81b0e63f23274a56a171d9b73dc076ff.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "3547ce6237ae6f71ae68b27cdfa8fd1e",
+      "createTime": 1796449815000,
+      "img": "https://xstatic.pictureknow.com/snake/65b85d34d2d7448fbc27917cdc3ff88a.png",
+      "snakeId": "5fb41fd525ac4728b0eb77010f52d3dc",
+      "sciName": "Lycodon aulicus",
+      "cnName": "白环蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/65b85d34d2d7448fbc27917cdc3ff88a.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/65b85d34d2d7448fbc27917cdc3ff88a.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "883228524ac09f469b3894beb010d0b4",
+      "createTime": 1796380664000,
+      "img": "https://xstatic.pictureknow.com/snake/84a47f6eaa714a7ebe54f1b15615df74.png",
+      "snakeId": "f75d122546494092a6a2f67279972d82",
+      "sciName": "Fowlea flavipunctatus",
+      "cnName": "黄斑渔游蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/84a47f6eaa714a7ebe54f1b15615df74.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/84a47f6eaa714a7ebe54f1b15615df74.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "1603db8975de24c48b6402287a66aee0",
+      "createTime": 1796378253000,
+      "img": "https://xstatic.pictureknow.com/snake/f475c03e191e4d448d4dadd5c41633a5.png",
+      "snakeId": "",
+      "sciName": "",
+      "cnName": "创可贴",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/f475c03e191e4d448d4dadd5c41633a5.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/f475c03e191e4d448d4dadd5c41633a5.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "074836ef7f2e2820114fa5e459e988cb",
+      "createTime": 1796354022000,
+      "img": "https://xstatic.pictureknow.com/snake/aef204733fe146a6a1fc6489a66f3126.png",
+      "snakeId": "9d984d7bed484e1e814449f03ef2d9ba",
+      "sciName": "Trimerodytes percarinatus",
+      "cnName": "乌华游蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/aef204733fe146a6a1fc6489a66f3126.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/aef204733fe146a6a1fc6489a66f3126.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "4943c81a0be8d9acb212c927b71d53d3",
+      "createTime": 1796353934000,
+      "img": "https://xstatic.pictureknow.com/snake/7329255491f84ad6a6ccbbf03a1934fb.png",
+      "snakeId": "cd820a6915c645c2bf593edc50c4d468",
+      "sciName": "Chrysopelea ornata",
+      "cnName": "金花蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/7329255491f84ad6a6ccbbf03a1934fb.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/7329255491f84ad6a6ccbbf03a1934fb.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "7a2b4af391d1be3ddde9b55d0a15f0f0",
+      "createTime": 1796353888000,
+      "img": "https://xstatic.pictureknow.com/snake/68109e19b38846abb1e9d4406995a76c.png",
+      "snakeId": "8264c64646c24a08a8e2cb60209c2641",
+      "sciName": "Ptyas mucosa",
+      "cnName": "滑鼠蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/68109e19b38846abb1e9d4406995a76c.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/68109e19b38846abb1e9d4406995a76c.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "6efd2a9ad568b0423a876398bfd497f1",
+      "createTime": 1796353872000,
+      "img": "https://xstatic.pictureknow.com/snake/904650137383408b9af70d441b6f89a3.png",
+      "snakeId": "e06f9f366d73423b94951b6047a9e7b6",
+      "sciName": "Hebius vibakari",
+      "cnName": "东亚腹链蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/904650137383408b9af70d441b6f89a3.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/904650137383408b9af70d441b6f89a3.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "1b963b3b29980913470ae037dc3defea",
+      "createTime": 1796353854000,
+      "img": "https://xstatic.pictureknow.com/snake/bc46323f619e458e9404bf435360232c.png",
+      "snakeId": "ee3e7d89f26e4c7c97db034cd44df358",
+      "sciName": "Oligodon formosanus",
+      "cnName": "台湾小头蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/bc46323f619e458e9404bf435360232c.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/bc46323f619e458e9404bf435360232c.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "cde5b5a7bb0ed7cabd5ddd8067374902",
+      "createTime": 1796353837000,
+      "img": "https://xstatic.pictureknow.com/snake/264a47a6816e495da632cd9b40d7f772.png",
+      "snakeId": "0a449ff24dda4db39bb5e43e7bd38469",
+      "sciName": "Naja kaouthia",
+      "cnName": "孟加拉眼镜蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/264a47a6816e495da632cd9b40d7f772.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/264a47a6816e495da632cd9b40d7f772.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "c93159c0f95a4c7149a1b3d3c6cfeb63",
+      "createTime": 1796353378000,
+      "img": "https://xstatic.pictureknow.com/snake/0e9af81fa92e46a7a503d70d36892cae.png",
+      "snakeId": "ef158005c94d4eeebedba0300beec5ac",
+      "sciName": "Boiga multomaculata",
+      "cnName": "繁花林蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/0e9af81fa92e46a7a503d70d36892cae.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/0e9af81fa92e46a7a503d70d36892cae.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "9200133c4c7935c8eb3257882002cbc4",
+      "createTime": 1796353344000,
+      "img": "https://xstatic.pictureknow.com/snake/896dec6173a9416a9d716fc96c95c85b.png",
+      "snakeId": "e77d5a0814f14aa79e208ed5c49d93e2",
+      "sciName": "Hemorrhois ravergieri",
+      "cnName": "花脊游蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/896dec6173a9416a9d716fc96c95c85b.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/896dec6173a9416a9d716fc96c95c85b.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "e6078acdf84d3d8c96afa37507b8f73c",
+      "createTime": 1796353294000,
+      "img": "https://xstatic.pictureknow.com/snake/541448eb18f54408b82db0b99a104604.png",
+      "snakeId": "cd820a6915c645c2bf593edc50c4d468",
+      "sciName": "Chrysopelea ornata",
+      "cnName": "金花蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/541448eb18f54408b82db0b99a104604.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/541448eb18f54408b82db0b99a104604.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "e642f8ceee078913383971ed3d39b2fc",
+      "createTime": 1796353274000,
+      "img": "https://xstatic.pictureknow.com/snake/c4ee7915834a475ab4a3a1874912e2ed.png",
+      "snakeId": "9261b12833644f2db101881bc5966c42",
+      "sciName": "Ptyas dhumnades",
+      "cnName": "乌梢蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/c4ee7915834a475ab4a3a1874912e2ed.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/c4ee7915834a475ab4a3a1874912e2ed.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "291226043329ecf336a4f9d5cca12a4d",
+      "createTime": 1796353222000,
+      "img": "https://xstatic.pictureknow.com/snake/b2c233298b3246a39c8e598304230dcf.png",
+      "snakeId": "0a449ff24dda4db39bb5e43e7bd38469",
+      "sciName": "Naja kaouthia",
+      "cnName": "孟加拉眼镜蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/b2c233298b3246a39c8e598304230dcf.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/b2c233298b3246a39c8e598304230dcf.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "2384d1a240a646a21436d23afa961cee",
+      "createTime": 1796352014000,
+      "img": "https://xstatic.pictureknow.com/snake/5f9cb24a03f94f33b1d59c3fc1a064df.png",
+      "snakeId": "e06f9f366d73423b94951b6047a9e7b6",
+      "sciName": "Hebius vibakari",
+      "cnName": "东亚腹链蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/5f9cb24a03f94f33b1d59c3fc1a064df.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/5f9cb24a03f94f33b1d59c3fc1a064df.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "81a7ee1616b03ec4482a46247e0ddec3",
+      "createTime": 1796351895000,
+      "img": "https://xstatic.pictureknow.com/snake/a43f00478da7453e932dc37ff7dcf4cc.png",
+      "snakeId": "4dea85d9da714ceda8a4f8d248051c98",
+      "sciName": "Elaphe carinata",
+      "cnName": "王锦蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/a43f00478da7453e932dc37ff7dcf4cc.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/a43f00478da7453e932dc37ff7dcf4cc.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "b415662bdc96f7853ec1516c8e7e48c5",
+      "createTime": 1796351863000,
+      "img": "https://xstatic.pictureknow.com/snake/8e8c8b9726e74da0b728618783d4f938.png",
+      "snakeId": "4dea85d9da714ceda8a4f8d248051c98",
+      "sciName": "Elaphe carinata",
+      "cnName": "王锦蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/8e8c8b9726e74da0b728618783d4f938.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/8e8c8b9726e74da0b728618783d4f938.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "c192e8c620db7046f53ca4210c660f32",
+      "createTime": 1796351833000,
+      "img": "https://xstatic.pictureknow.com/snake/3def8d880fdc44adb14e5c58baee765e.png",
+      "snakeId": "122d2a1998b847af83f0e9d6fdfa1985",
+      "sciName": "Platyceps rhodorachis",
+      "cnName": "红脊扁头蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/3def8d880fdc44adb14e5c58baee765e.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/3def8d880fdc44adb14e5c58baee765e.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "0822a236f3b1f3a18a4041f354569af8",
+      "createTime": 1796351809000,
+      "img": "https://xstatic.pictureknow.com/snake/56db1203e64a4ded90aa7e442fc1aac2.png",
+      "snakeId": "4dea85d9da714ceda8a4f8d248051c98",
+      "sciName": "Elaphe carinata",
+      "cnName": "王锦蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/56db1203e64a4ded90aa7e442fc1aac2.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/56db1203e64a4ded90aa7e442fc1aac2.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "479d0813385dc91731cb26af429328f2",
+      "createTime": 1796351790000,
+      "img": "https://xstatic.pictureknow.com/snake/7825e7ada8c94a9fae89e5a98495fba8.png",
+      "snakeId": "4dea85d9da714ceda8a4f8d248051c98",
+      "sciName": "Elaphe carinata",
+      "cnName": "王锦蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/7825e7ada8c94a9fae89e5a98495fba8.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/7825e7ada8c94a9fae89e5a98495fba8.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "dd24d5966bfc0d91ee2766706c3ad4d9",
+      "createTime": 1796351508000,
+      "img": "https://xstatic.pictureknow.com/snake/53709e75ca9a4317815688de1f5084a5.png",
+      "snakeId": "4dea85d9da714ceda8a4f8d248051c98",
+      "sciName": "Elaphe carinata",
+      "cnName": "王锦蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/53709e75ca9a4317815688de1f5084a5.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/53709e75ca9a4317815688de1f5084a5.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "e35fff410069cfebe1a6dc6bc4aeb4b5",
+      "createTime": 1796351440000,
+      "img": "https://xstatic.pictureknow.com/snake/378d23c5ffba4241a8e1898ddd90268d.png",
+      "snakeId": "f75d122546494092a6a2f67279972d82",
+      "sciName": "Fowlea flavipunctatus",
+      "cnName": "黄斑渔游蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/378d23c5ffba4241a8e1898ddd90268d.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/378d23c5ffba4241a8e1898ddd90268d.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "71059c655572664715ea7aeb9a161f3c",
+      "createTime": 1796351391000,
+      "img": "https://xstatic.pictureknow.com/snake/d90de866801446f3ad0c91a2c2c2126d.png",
+      "snakeId": "f75d122546494092a6a2f67279972d82",
+      "sciName": "Fowlea flavipunctatus",
+      "cnName": "黄斑渔游蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/d90de866801446f3ad0c91a2c2c2126d.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/d90de866801446f3ad0c91a2c2c2126d.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "b144b0c2601148e7e690d774ed111239",
+      "createTime": 1796351316000,
+      "img": "https://xstatic.pictureknow.com/snake/4cb37d471c65487fac287181859ea116.png",
+      "snakeId": "d31d4948c6af4cd590d32feb0077d85a",
+      "sciName": "Pseudoxenodon macrops",
+      "cnName": "大眼斜鳞蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/4cb37d471c65487fac287181859ea116.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/4cb37d471c65487fac287181859ea116.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "90bbcd2363ca079b5bc319d0a6755ff0",
+      "createTime": 1796351294000,
+      "img": "https://xstatic.pictureknow.com/snake/937195411d104f989d52d8cafd2fc7fb.png",
+      "snakeId": "4328ff2e7a344e98b17adc055a7a1060",
+      "sciName": "Rhabdophis tigrinus",
+      "cnName": "虎斑颈槽蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/937195411d104f989d52d8cafd2fc7fb.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/937195411d104f989d52d8cafd2fc7fb.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "5158aeff5cb2d10757ff26ce4e815c34",
+      "createTime": 1796351236000,
+      "img": "https://xstatic.pictureknow.com/snake/33582880e579483cb4e9fde2b019645a.png",
+      "snakeId": "b41672f841be4222a13a09ddd72789c6",
+      "sciName": "Natrix tessellata",
+      "cnName": "棋斑水游蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/33582880e579483cb4e9fde2b019645a.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/33582880e579483cb4e9fde2b019645a.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "bc964e42777a2ef5ba9fabc524d94b5c",
+      "createTime": 1796351221000,
+      "img": "https://xstatic.pictureknow.com/snake/fe413a312a3f41b8aa5eedd5daf52809.png",
+      "snakeId": "9d984d7bed484e1e814449f03ef2d9ba",
+      "sciName": "Trimerodytes percarinatus",
+      "cnName": "乌华游蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/fe413a312a3f41b8aa5eedd5daf52809.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/fe413a312a3f41b8aa5eedd5daf52809.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "7895fd2c88a51be3dac34228936c8254",
+      "createTime": 1796351119000,
+      "img": "https://xstatic.pictureknow.com/snake/38405a99630a40beb59a34250b409ef8.png",
+      "snakeId": "ed94f2c43f754395bcb7e95cc17c6b7a",
+      "sciName": "Elaphe schrenckii",
+      "cnName": "棕黑锦蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/38405a99630a40beb59a34250b409ef8.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/38405a99630a40beb59a34250b409ef8.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "c4f9f79ab29d90c1d6a0f7e4b2b87b54",
+      "createTime": 1796351106000,
+      "img": "https://xstatic.pictureknow.com/snake/a0bc11c2ca9246c48ab076c8054273d4.png",
+      "snakeId": "4328ff2e7a344e98b17adc055a7a1060",
+      "sciName": "Rhabdophis tigrinus",
+      "cnName": "虎斑颈槽蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/a0bc11c2ca9246c48ab076c8054273d4.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/a0bc11c2ca9246c48ab076c8054273d4.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "2961ba99fbc3c332f91bc7309a32ce80",
+      "createTime": 1796351065000,
+      "img": "https://xstatic.pictureknow.com/snake/dd79a0d76a6d449ca9eb69a4ec9d5d5a.png",
+      "snakeId": "4328ff2e7a344e98b17adc055a7a1060",
+      "sciName": "Rhabdophis tigrinus",
+      "cnName": "虎斑颈槽蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/dd79a0d76a6d449ca9eb69a4ec9d5d5a.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/dd79a0d76a6d449ca9eb69a4ec9d5d5a.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "39fd78698bc132d5b86d9a48dabe9a95",
+      "createTime": 1796351040000,
+      "img": "https://xstatic.pictureknow.com/snake/17c3a8d17d984c969a842d886926deda.png",
+      "snakeId": "",
+      "sciName": "",
+      "cnName": "纸巾",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/17c3a8d17d984c969a842d886926deda.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/17c3a8d17d984c969a842d886926deda.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "f1b6e4c761d70afaa21382886f0afac3",
+      "createTime": 1796316060000,
+      "img": "https://xstatic.pictureknow.com/snake/0f74140439234185ae3c5db1f5179c39.png",
+      "snakeId": "4ca82904e79f4ec0b234e052d8a23fa1",
+      "sciName": "Ophiophagus hannah",
+      "cnName": "眼镜王蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/0f74140439234185ae3c5db1f5179c39.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/0f74140439234185ae3c5db1f5179c39.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "0d012a9f3d8107f52bf289d2922971db",
+      "createTime": 1796313499000,
+      "img": "https://xstatic.pictureknow.com/snake/199fe80995494b279c24c5c48f5ffc1b.png",
+      "snakeId": "f75d122546494092a6a2f67279972d82",
+      "sciName": "Fowlea flavipunctatus",
+      "cnName": "黄斑渔游蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/199fe80995494b279c24c5c48f5ffc1b.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/199fe80995494b279c24c5c48f5ffc1b.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "8913b4f12a90ae87c9056a6d1d9ff728",
+      "createTime": 1796313464000,
+      "img": "https://xstatic.pictureknow.com/snake/df463b314d094e73bca19e44f8eb3bba.png",
+      "snakeId": "754cd6ec0ad845718dec8fe2020d47c4",
+      "sciName": "Naja atra",
+      "cnName": "舟山眼镜蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/df463b314d094e73bca19e44f8eb3bba.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/df463b314d094e73bca19e44f8eb3bba.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "4f87ff52acfdb432e1ed0a1e6c9fbdec",
+      "createTime": 1796313326000,
+      "img": "https://xstatic.pictureknow.com/snake/4e56e297a01043d7a5c6be16fa1a0cce.png",
+      "snakeId": "0a449ff24dda4db39bb5e43e7bd38469",
+      "sciName": "Naja kaouthia",
+      "cnName": "孟加拉眼镜蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/4e56e297a01043d7a5c6be16fa1a0cce.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/4e56e297a01043d7a5c6be16fa1a0cce.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "e2827f929875f859d73ec083417cb825",
+      "createTime": 1796297635000,
+      "img": "https://xstatic.pictureknow.com/snake/a79945a379f24ff5a526dc582b7f8ac7.png",
+      "snakeId": "8e9d43644fe243ffb0a72a558b6590b0",
+      "sciName": "Psammodynastes pulverulentus",
+      "cnName": "紫沙蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/a79945a379f24ff5a526dc582b7f8ac7.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/a79945a379f24ff5a526dc582b7f8ac7.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "c20142118bdc8d5e6f1b31dbf694bc0a",
+      "createTime": 1796297541000,
+      "img": "https://xstatic.pictureknow.com/snake/ee32bdea89b447f5829692e6a9172211.png",
+      "snakeId": "1b1a294649244fe39c74be9f692c5e08",
+      "sciName": "Hebius craspedogaster",
+      "cnName": "锈链腹链蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/ee32bdea89b447f5829692e6a9172211.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/ee32bdea89b447f5829692e6a9172211.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "ed3d2735d8491d3d19e659a063fdb52a",
+      "createTime": 1796293617000,
+      "img": "https://xstatic.pictureknow.com/snake/ac5bbcd5b85e4851a83032b68dd91d05.png",
+      "snakeId": "8e9d43644fe243ffb0a72a558b6590b0",
+      "sciName": "Psammodynastes pulverulentus",
+      "cnName": "紫沙蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/ac5bbcd5b85e4851a83032b68dd91d05.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/ac5bbcd5b85e4851a83032b68dd91d05.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "11a9cc7ed46a4dbc00fd61526f7ec2cd",
+      "createTime": 1796293458000,
+      "img": "https://xstatic.pictureknow.com/snake/9c1271ef87ab4875bd7ba7013d18fb6b.png",
+      "snakeId": "8e9d43644fe243ffb0a72a558b6590b0",
+      "sciName": "Psammodynastes pulverulentus",
+      "cnName": "紫沙蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/9c1271ef87ab4875bd7ba7013d18fb6b.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/9c1271ef87ab4875bd7ba7013d18fb6b.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "0883e27f3567727996ca459f009f12a4",
+      "createTime": 1796293406000,
+      "img": "https://xstatic.pictureknow.com/snake/ffc44543b64c47458fe45c1d26f40d67.png",
+      "snakeId": "8e9d43644fe243ffb0a72a558b6590b0",
+      "sciName": "Psammodynastes pulverulentus",
+      "cnName": "紫沙蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/ffc44543b64c47458fe45c1d26f40d67.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/ffc44543b64c47458fe45c1d26f40d67.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "74a0f725743ddb34392c1de348f19a55",
+      "createTime": 1796293354000,
+      "img": "https://xstatic.pictureknow.com/snake/5c4458cdb8d743f599aefd8006a50bc9.png",
+      "snakeId": "8e9d43644fe243ffb0a72a558b6590b0",
+      "sciName": "Psammodynastes pulverulentus",
+      "cnName": "紫沙蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/5c4458cdb8d743f599aefd8006a50bc9.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/5c4458cdb8d743f599aefd8006a50bc9.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "343cf48b59d3479d7015037b59fa36f1",
+      "createTime": 1796292378000,
+      "img": "https://xstatic.pictureknow.com/snake/09255066dc394b5b9743d3c64096e3c0.png",
+      "snakeId": "49c6623a62e24a8eb37b11fb473e04ff",
+      "sciName": "Amphiesma stolatum",
+      "cnName": "草腹链蛇",
+      "last_attempt_at": "2026-12-07",
+      "last_download_attempts": [
+        {
+          "url": "https://xstatic.pictureknow.com/snake/09255066dc394b5b9743d3c64096e3c0.png",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://xstatic.pictureknow.com/snake/09255066dc394b5b9743d3c64096e3c0.png?x-oss-process=image/format,webp",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "retry_reason": "original_and_fullsize_unavailable"
     }
   ],
   "excluded_topic_ids": [
@@ -10011,35 +11013,35 @@
     "a77455e580ef6c20f2b0d4eb68ba6e5b",
     "ffae5cc3b7b803ea1fd649d566a16c94"
   ],
-  "coverage_note": "Complete ordered unique page of 50 crosses old cutoff. One window original downloaded, visually contains snake, no global SHA duplicate, saved pending species review. All 334 unsaved retry IDs matched today's completed failed download batches, reused without duplicate requests; 92 saved pending items retained. Matching Pages deployment succeeded, new online file SHA-256 verified, browser rendered 93 images. Local mirror verified 1322 usable files plus five pre-existing unreadable repository originals, no download failures.",
+  "coverage_note": "Resumed the same frozen window and completed two-page coverage. 100 unique ordered source IDs; all 56 window records preserved, plus first older boundary in local ledger. Five previously imported partial photos retained without redownload. Remaining 51 attempted: three readable originals visually contain snakes, no global SHA duplicates, saved pending identity review; 48 unavailable originals/fullsize retained without guessing content (source non-snake labels alone do not exclude unreadable records). All 334 historical unsaved URLs were attempted in the earlier same-day batch, no recoveries; reuse preserved. All saved pending images retained. Local mirror 1335 saved: 1330 usable and five pre-existing unreadable repository files. Screenshot saves zero. Matching Pages deployment succeeded; all three added image hashes verified online and browser displayed 101 images.",
   "last_completed_window": {
-    "window_start": "2026-12-03T14:23:51+08:00",
-    "window_end": "2026-12-03T18:02:25.444+08:00",
-    "scanned": 50,
-    "new_topics": 1,
-    "historical_retried": 0,
-    "historical_same_day_results_reused": 334,
-    "historical_saved_review": 92,
-    "download_success": 1,
-    "pending_photos_saved": 1,
-    "added": 0,
-    "new_species": 0,
+    "window_start": "2026-12-03T18:02:25.444+08:00",
+    "window_end": "2026-12-07T22:56:23+08:00",
+    "scanned": 100,
+    "new_topics": 56,
+    "historical_retried": 334,
+    "historical_saved_review": 93,
+    "download_success": 8,
+    "pending_photos_saved": 8,
+    "already_published_partial_photos": 5,
+    "added_this_resume": 3,
     "duplicates": 0,
     "excluded": 0,
+    "new_species": 0,
     "total_species": 152,
     "total_images": 1234,
-    "total_saved_with_pending": 1327,
-    "deferred": 427,
-    "unavailable": 334
+    "total_saved_with_pending": 1335,
+    "deferred": 483,
+    "unavailable": 382
   },
   "last_followup_check": {
-    "checked_until": "2026-12-03T18:02:25.444+08:00",
-    "source_total": 23482,
-    "scanned": 50,
-    "window_topics": 1
+    "checked_until": "2026-12-07T22:56:23+08:00",
+    "source_total": 23538,
+    "scanned": 100,
+    "window_topics": 56
   },
   "online_index_sha256": "74be3430f0edd3db308a8afcba083ed9392b282d74d4b75f9f5cf198084805c9",
-  "last_completed_at": "2026-12-03T10:08:01Z",
+  "last_completed_at": "2026-12-07T15:13:31Z",
   "last_full_review_window": {
     "source": "https://snake.pictureknow.com/topics",
     "coverage": "full-window-browser-api",
@@ -10058,7 +11060,7 @@
     "time": "10:00",
     "local_mirror": "E:\\肥猫识蛇图库照片"
   },
-  "verified_pending_review_image_count": 98,
+  "verified_pending_review_image_count": 101,
   "review_saved_index": "docs/topic_review_saved_index.json",
   "review_gallery": "https://weijintao123.github.io/snake-library/review.html",
   "last_partial_visible_import": {
@@ -10091,21 +11093,27 @@
     "cutoff_advanced": false
   },
   "last_complete_scan": {
-    "fetched": 50,
-    "oldest": 1795682715000,
-    "source_total": 23482,
-    "unique": 50,
+    "fetched": 100,
+    "pages": 2,
+    "unique": 100,
     "ordered": true,
-    "window_topics": 1,
-    "new_downloaded": 1,
-    "new_review": 1,
-    "new_unavailable": 0,
-    "historical_same_day_results_reused": 334,
+    "oldest": 1795755159000,
+    "first_before_cutoff": 1796290358000,
+    "source_total": 23538,
+    "window_topics": 56,
+    "new_downloaded": 8,
+    "new_unavailable": 48,
+    "new_non_snake": 0,
+    "historical_retries": 334,
+    "historical_recovered": 0,
     "login_verified": true,
     "screenshot_saved": 0,
-    "online_hashes_verified": 1,
-    "browser_review_count": 93,
-    "review_index_sha256": "c546692a213bd9a37d65ba1d7c8195f10a4f75cbcf9f69f7e67c3ebaff182006"
+    "local_saved": 1335,
+    "local_usable": 1330,
+    "local_known_unreadable": 5,
+    "online_hashes_verified_this_resume": 3,
+    "browser_review_count": 101,
+    "review_index_sha256": "de9074848cdd9f3850a29287a5da7c3ab7e0896b116add482582eccf4a78028e"
   },
   "excluded_topic_reasons": {
     "a77455e580ef6c20f2b0d4eb68ba6e5b": "visually_confirmed_skin_wound_only_no_snake",

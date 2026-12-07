@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
   "last_successful_cutoff": "2026-12-03T18:02:25.444+08:00",
-  "last_verified_data_commit": "44b563603fd1d9db9314e3d28b410b4cf7ab9a2e",
-  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/47082579180",
+  "last_verified_data_commit": "ded6d9f3e080e390c84e80e60369b7c2dfaac697",
+  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/47848973845",
   "verified_image_count": 1234,
   "retry_topics": [
     {
@@ -9921,6 +9921,71 @@
       "saved_path": "review_photos/4c80bf46b7f4a1359edb160887fddd200e9bc3cb935217117235ec582cdc3334.jpg",
       "saved_sha256": "4c80bf46b7f4a1359edb160887fddd200e9bc3cb935217117235ec582cdc3334",
       "last_attempt_at": "2026-12-03"
+    },
+    {
+      "uniqueId": "627c5d017a1ca383c86c6bbbf2a5b7b8",
+      "createTime": 1796651189000,
+      "img": "https://xstatic.pictureknow.com/snake/19058695f6984ed1bf2cd4d0f075489a.png",
+      "snakeId": "754cd6ec0ad845718dec8fe2020d47c4",
+      "sciName": "Naja atra",
+      "cnName": "舟山眼镜蛇",
+      "saved_path": "review_photos/2eedade37d740182e407755c3205fcc414941eed4ff61a1034e7071e97f0ff2c.jpg",
+      "saved_sha256": "2eedade37d740182e407755c3205fcc414941eed4ff61a1034e7071e97f0ff2c",
+      "download_url": "https://xstatic.pictureknow.com/snake/19058695f6984ed1bf2cd4d0f075489a.png",
+      "retry_reason": "species_review_required_image_saved",
+      "last_attempt_at": "2026-12-07"
+    },
+    {
+      "uniqueId": "6b65d262831e44770cd42ce9f91f4699",
+      "createTime": 1796650927000,
+      "img": "https://xstatic.pictureknow.com/snake/621c7dbc8ed946399e075fbdce103cf1.png",
+      "snakeId": "2cbce1ccac48450bac99070f4f982fce",
+      "sciName": "Oligodon chinensis",
+      "cnName": "中国小头蛇",
+      "saved_path": "review_photos/1cfc695b3c47abfc7a47a2cecf8bf16aaf55d06e6a7bb1594a68f9a9093d0e55.jpg",
+      "saved_sha256": "1cfc695b3c47abfc7a47a2cecf8bf16aaf55d06e6a7bb1594a68f9a9093d0e55",
+      "download_url": "https://xstatic.pictureknow.com/snake/621c7dbc8ed946399e075fbdce103cf1.png",
+      "retry_reason": "species_review_required_image_saved",
+      "last_attempt_at": "2026-12-07"
+    },
+    {
+      "uniqueId": "de937aa28f819c63eb6cd1a4a3046d4c",
+      "createTime": 1796636852000,
+      "img": "https://xstatic.pictureknow.com/snake/0d45af3f168742c3a409a118888e2d04.png",
+      "snakeId": "4ca82904e79f4ec0b234e052d8a23fa1",
+      "sciName": "Ophiophagus hannah",
+      "cnName": "眼镜王蛇",
+      "saved_path": "review_photos/3b95d0c4195c8b3e9cc6040eb4492dcff2ba3e5200ddc6e85351e466d594d6fd.jpg",
+      "saved_sha256": "3b95d0c4195c8b3e9cc6040eb4492dcff2ba3e5200ddc6e85351e466d594d6fd",
+      "download_url": "https://xstatic.pictureknow.com/snake/0d45af3f168742c3a409a118888e2d04.png",
+      "retry_reason": "species_review_required_image_saved",
+      "last_attempt_at": "2026-12-07"
+    },
+    {
+      "uniqueId": "64c8cf73c489f08116b41bc2d08ef2bc",
+      "createTime": 1796636830000,
+      "img": "https://xstatic.pictureknow.com/snake/9911a4d77e2a4841b4924607e1a67880.png",
+      "snakeId": "b2d39d39e3c5413b8dd80ad6d2beabaa",
+      "sciName": "Oligodon fasciolatus",
+      "cnName": "束纹小头蛇",
+      "saved_path": "review_photos/a1c606ecad54918ee253addd02d7cb7960d888da99735fd8bc79206d48209e51.jpg",
+      "saved_sha256": "a1c606ecad54918ee253addd02d7cb7960d888da99735fd8bc79206d48209e51",
+      "download_url": "https://xstatic.pictureknow.com/snake/9911a4d77e2a4841b4924607e1a67880.png",
+      "retry_reason": "species_review_required_image_saved",
+      "last_attempt_at": "2026-12-07"
+    },
+    {
+      "uniqueId": "e56faf38649453e45e6e2d34156258cd",
+      "createTime": 1796603560000,
+      "img": "https://xstatic.pictureknow.com/snake/7023653147804f1bb4f69f7a6aee908e.png",
+      "snakeId": "8e9d43644fe243ffb0a72a558b6590b0",
+      "sciName": "Psammodynastes pulverulentus",
+      "cnName": "紫沙蛇",
+      "saved_path": "review_photos/b9570319c1de83a7d7270359063127df7a74244ddff2a3d3cfdb188171823c2f.jpg",
+      "saved_sha256": "b9570319c1de83a7d7270359063127df7a74244ddff2a3d3cfdb188171823c2f",
+      "download_url": "https://xstatic.pictureknow.com/snake/7023653147804f1bb4f69f7a6aee908e.png",
+      "retry_reason": "species_review_required_image_saved",
+      "last_attempt_at": "2026-12-07"
     }
   ],
   "excluded_topic_ids": [
@@ -9993,19 +10058,28 @@
     "time": "10:00",
     "local_mirror": "E:\\肥猫识蛇图库照片"
   },
-  "verified_pending_review_image_count": 93,
+  "verified_pending_review_image_count": 98,
   "review_saved_index": "docs/topic_review_saved_index.json",
   "review_gallery": "https://weijintao123.github.io/snake-library/review.html",
   "last_partial_visible_import": {
-    "checked_at": "2026-11-06T07:00:05.191070+00:00",
-    "coverage": "browser-visible-only",
-    "new_saved_photos": 5,
-    "data_commit": "8b3d38f472b6f9f3414e8459f36f26accd2f534a",
-    "deployment": "https://github.com/weijintao123/snake-library/actions/runs/42178355128",
-    "online_hashes_verified": 5,
-    "online_review_index_count": 24,
-    "browser_page_verification": "timeout",
-    "cutoff_advanced": false
+    "checked_at": "2026-12-07 15:04:41 UTC",
+    "window_end": "2026-12-07T22:56:23+08:00",
+    "window_complete": false,
+    "source_total": 23538,
+    "scanned_pages": 1,
+    "scanned_topics": 50,
+    "oldest": 1796297635000,
+    "login_verified": true,
+    "new_saved_pending": 5,
+    "online_new_hashes_verified": 5,
+    "browser_review_count": 98,
+    "historical_unsaved_retried": 334,
+    "historical_recovered": 0,
+    "checkpoint_preserved": true,
+    "local_saved": 1332,
+    "local_usable": 1327,
+    "local_known_unreadable": 5,
+    "interruption": "metadata_export_via_auxiliary_editor_rejected; safe_batch_export_required"
   },
   "last_user_verified_integration": {
     "confirmed_at": "2026-11-06T07:36:27.109Z",

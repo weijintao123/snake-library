@@ -1715,6 +1715,60 @@
       "capture_type": "downloaded_source_file",
       "snake_content_verified": true,
       "review_reason": "species_identity_not_reliably_confirmed"
+    },
+    {
+      "uniqueId": "24fa7e74214ac90fccbab355d495485b",
+      "createTime": 1796556131000,
+      "url": "https://xstatic.pictureknow.com/snake/0445a877922d48b593e8f6aaa074b4f7.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/0445a877922d48b593e8f6aaa074b4f7.png",
+      "sha256": "32657c2526fca4b916e3a8c9848592a31f2a58ad01144dd8addff0582bcf31a7",
+      "path": "review_photos/32657c2526fca4b916e3a8c9848592a31f2a58ad01144dd8addff0582bcf31a7.jpg",
+      "bytes": 668467,
+      "source_label": {
+        "site_id": "3b8b110410b74eeab07c56a3d8c0a1dc",
+        "scientific_name": "Hypsiscopus plumbea",
+        "chinese_name": "铅色水蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true,
+      "review_reason": "species_identity_not_reliably_confirmed"
+    },
+    {
+      "uniqueId": "3b90ef76d09e25736f46c3d1a99b01ed",
+      "createTime": 1796556099000,
+      "url": "https://xstatic.pictureknow.com/snake/e0933f15cf2f445eaf57c0f872ab83ac.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/e0933f15cf2f445eaf57c0f872ab83ac.png",
+      "sha256": "bd86e7d47d27d74218427cd587b04bf2185ec3d36c8cc7fd41e86fc94826e7bd",
+      "path": "review_photos/bd86e7d47d27d74218427cd587b04bf2185ec3d36c8cc7fd41e86fc94826e7bd.jpg",
+      "bytes": 557058,
+      "source_label": {
+        "site_id": "3b8b110410b74eeab07c56a3d8c0a1dc",
+        "scientific_name": "Hypsiscopus plumbea",
+        "chinese_name": "铅色水蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true,
+      "review_reason": "species_identity_not_reliably_confirmed"
+    },
+    {
+      "uniqueId": "61d1d3b1878636bd2759d54fdc9e85fe",
+      "createTime": 1796541561000,
+      "url": "https://xstatic.pictureknow.com/snake/b52c5e6dd9434ff7b855d00a182199dc.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/b52c5e6dd9434ff7b855d00a182199dc.png",
+      "sha256": "7438019dc301d4dc7a89e63b4e68ef1f4fc84bdbbaedf71a1508a1a05461bfd5",
+      "path": "review_photos/7438019dc301d4dc7a89e63b4e68ef1f4fc84bdbbaedf71a1508a1a05461bfd5.jpg",
+      "bytes": 616691,
+      "source_label": {
+        "site_id": "cd820a6915c645c2bf593edc50c4d468",
+        "scientific_name": "Chrysopelea ornata",
+        "chinese_name": "金花蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true,
+      "review_reason": "species_identity_not_reliably_confirmed"
     }
   ],
   "integrated_photos": [

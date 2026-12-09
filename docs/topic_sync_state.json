@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "last_successful_cutoff": "2026-12-07T22:56:23+08:00",
-  "last_verified_data_commit": "fc225ad8f1ea3d0eca1141a53c930ce787c3d086",
-  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/48026732886",
+  "last_successful_cutoff": "2026-12-09T10:03:01.163+08:00",
+  "last_verified_data_commit": "717a62240136f7155a777f8c520b37049cf412a3",
+  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/48211336815",
   "verified_image_count": 1234,
   "retry_topics": [
     {
@@ -11592,10 +11592,10 @@
     "6bdebda7d879743848f17b6e79470977",
     "08f099eb98ced413192cab1ebfc94935"
   ],
-  "coverage_note": "2026-12-09 window scanned; five photos committed and saved locally, Pages deployment recovery in progress. Last successful cutoff preserved.",
+  "coverage_note": "2026-12-09 authenticated source page covered entire cutoff window: 50 unique ordered topics, 11 in window. Four new unique snake photos plus one previously local-only original published and verified. Two lizard images excluded and one repeated scene deduplicated. 382 inaccessible historical records and 109 saved species-review records retained. Deployment artifact metadata race fixed with per-attempt names and readiness polling. All five new images verified online and locally; five pre-existing repository files remain unreadable.",
   "last_completed_window": {
     "window_start": "2026-12-07T22:56:23+08:00",
-    "window_end": "2026-12-09T02:03:01.163Z",
+    "window_end": "2026-12-09T10:03:01.163+08:00",
     "scanned": 50,
     "new_topics": 7,
     "already_published_photos": 3,
@@ -11610,16 +11610,18 @@
     "total_images": 1234,
     "total_saved_with_pending": 1343,
     "deferred": 491,
-    "unavailable": 382
+    "unavailable": 382,
+    "publication_complete": true,
+    "online_new_hashes_verified": 5
   },
   "last_followup_check": {
-    "checked_until": "2026-12-09T02:03:01.163Z",
+    "checked_until": "2026-12-09T10:03:01.163+08:00",
     "source_total": 23549,
     "scanned": 50,
     "window_topics": 11
   },
   "online_index_sha256": "74be3430f0edd3db308a8afcba083ed9392b282d74d4b75f9f5cf198084805c9",
-  "last_completed_at": "2026-12-07T15:13:31Z",
+  "last_completed_at": "2026-12-09T02:16:18.842Z",
   "last_full_review_window": {
     "source": "https://snake.pictureknow.com/topics",
     "coverage": "full-window-browser-api",
@@ -11638,7 +11640,7 @@
     "time": "10:00",
     "local_mirror": "E:\\肥猫识蛇图库照片"
   },
-  "verified_pending_review_image_count": 104,
+  "verified_pending_review_image_count": 109,
   "review_saved_index": "docs/topic_review_saved_index.json",
   "review_gallery": "https://weijintao123.github.io/snake-library/review.html",
   "last_partial_visible_import": {
@@ -11646,12 +11648,14 @@
     "window_start": "2026-12-07T22:56:23+08:00",
     "window_end": "2026-12-09T02:03:01.163Z",
     "discovery_complete": true,
-    "publication_complete": false,
+    "publication_complete": true,
     "repository_saved": 5,
     "local_saved": 5,
     "deployment_failure": "Artifact metadata initially unavailable; rerun produced duplicate artifact names. Workflow now waits for unique per-attempt artifact metadata.",
     "failed_run": "https://github.com/weijintao123/snake-library/actions/runs/48210749255",
-    "checkpoint_preserved": true
+    "checkpoint_preserved": false,
+    "resolved_at": "2026-12-09T02:16:18.842Z",
+    "resolved_deployment": "https://github.com/weijintao123/snake-library/actions/runs/48211336815"
   },
   "last_user_verified_integration": {
     "confirmed_at": "2026-11-06T07:36:27.109Z",
@@ -11685,7 +11689,10 @@
     "screenshot_saved": 0,
     "local_saved": 1343,
     "local_usable": 1338,
-    "local_known_unreadable": 5
+    "local_known_unreadable": 5,
+    "browser_review_count": 109,
+    "online_hashes_verified": 5,
+    "review_index_sha256": "e7e5227cab9832526e4aae298e7d859af86db8d6a3646818e672bf55f165abcf"
   },
   "excluded_topic_reasons": {
     "a77455e580ef6c20f2b0d4eb68ba6e5b": "visually_confirmed_skin_wound_only_no_snake",

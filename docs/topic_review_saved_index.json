@@ -1823,6 +1823,96 @@
       "capture_type": "downloaded_source_file",
       "snake_content_verified": true,
       "review_reason": "species_identity_not_reliably_confirmed"
+    },
+    {
+      "uniqueId": "00d85c4d634aba79a28c763fa8c73825",
+      "createTime": 1796769665000,
+      "url": "https://xstatic.pictureknow.com/snake/35d6fe5ac5594e91be1d78cd678c1569.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/35d6fe5ac5594e91be1d78cd678c1569.png",
+      "sha256": "d4a4b49f460d0736544944a1ed160a3187dc07e0346ae523da05cc97e403da0f",
+      "path": "review_photos/d4a4b49f460d0736544944a1ed160a3187dc07e0346ae523da05cc97e403da0f.jpg",
+      "bytes": 675449,
+      "source_label": {
+        "site_id": "9261b12833644f2db101881bc5966c42",
+        "scientific_name": "Ptyas dhumnades",
+        "chinese_name": "乌梢蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true,
+      "review_reason": "species_identity_not_reliably_confirmed"
+    },
+    {
+      "uniqueId": "a990eb9d68e96fdb6e877efc85c459f9",
+      "createTime": 1796752427000,
+      "url": "https://xstatic.pictureknow.com/snake/d9c25eb75668437c8724484c044c46ae.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/d9c25eb75668437c8724484c044c46ae.png",
+      "sha256": "aa71476a3bea68cd8af9a23e0184e859b0c47e49364cd07bbf1681686491f7ae",
+      "path": "review_photos/aa71476a3bea68cd8af9a23e0184e859b0c47e49364cd07bbf1681686491f7ae.jpg",
+      "bytes": 96790,
+      "source_label": {
+        "site_id": "ab139189433b407e9ca3189b72a9b103",
+        "scientific_name": "Trimeresurus albolabris",
+        "chinese_name": "白唇竹叶青蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true,
+      "review_reason": "species_identity_not_reliably_confirmed"
+    },
+    {
+      "uniqueId": "ce6881f494198201ff016affbb36f909",
+      "createTime": 1796734185000,
+      "url": "https://xstatic.pictureknow.com/snake/d90523f9672c4b59a916a62a4b3225a4.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/d90523f9672c4b59a916a62a4b3225a4.png",
+      "sha256": "b0b52487c9149119dbca14229f5ba226949f63d07bbdd99c6e4b989980e3dde5",
+      "path": "review_photos/b0b52487c9149119dbca14229f5ba226949f63d07bbdd99c6e4b989980e3dde5.jpg",
+      "bytes": 296408,
+      "source_label": {
+        "site_id": "f75d122546494092a6a2f67279972d82",
+        "scientific_name": "Fowlea flavipunctatus",
+        "chinese_name": "黄斑渔游蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true,
+      "review_reason": "species_identity_not_reliably_confirmed"
+    },
+    {
+      "uniqueId": "e46f3aea61ca4ee82f3a34002a244f09",
+      "createTime": 1796725193000,
+      "url": "https://xstatic.pictureknow.com/snake/64e378c9ba6b4eee84cfafc1937238ce.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/64e378c9ba6b4eee84cfafc1937238ce.png",
+      "sha256": "f7aa7b2f7ef753fd3e444cd20c6b12a68149daeba610b18d3a617c3028b27a38",
+      "path": "review_photos/f7aa7b2f7ef753fd3e444cd20c6b12a68149daeba610b18d3a617c3028b27a38.jpg",
+      "bytes": 418736,
+      "source_label": {
+        "site_id": "",
+        "scientific_name": "",
+        "chinese_name": "iPod"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true,
+      "review_reason": "species_identity_not_reliably_confirmed"
+    },
+    {
+      "uniqueId": "14aa0cd6ff929831243c75bacb325a8b",
+      "createTime": 1796665201000,
+      "url": "https://xstatic.pictureknow.com/snake/02b36802b98a469c903b5802d85b37e0.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/02b36802b98a469c903b5802d85b37e0.png",
+      "sha256": "6fb065954fc6b22784d68e71ee5237002546f66da72fc4484b160b18338db54b",
+      "path": "review_photos/6fb065954fc6b22784d68e71ee5237002546f66da72fc4484b160b18338db54b.jpg",
+      "bytes": 1864208,
+      "source_label": {
+        "site_id": "74b046ff50044584b80a5e19c612308f",
+        "scientific_name": "Bungarus multicinctus",
+        "chinese_name": "银环蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true,
+      "review_reason": "species_identity_not_reliably_confirmed"
     }
   ],
   "integrated_photos": [
@@ -2312,5 +2402,5 @@
       "confirmed_at": "2026-11-06T07:36:27.109Z"
     }
   ],
-  "updated_at": "2026-11-23T07:43:51Z"
+  "updated_at": "2026-12-09T02:09:04.589Z"
 }

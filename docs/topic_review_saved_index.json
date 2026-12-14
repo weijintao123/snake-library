@@ -1913,6 +1913,176 @@
       "capture_type": "downloaded_source_file",
       "snake_content_verified": true,
       "review_reason": "species_identity_not_reliably_confirmed"
+    },
+    {
+      "uniqueId": "f09e2319f88fdb8955bd6c11b8c8d80b",
+      "createTime": 1797205673000,
+      "url": "https://xstatic.pictureknow.com/snake/f2fe36a1a59a48bbbd0670b338bc9721.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/f2fe36a1a59a48bbbd0670b338bc9721.png",
+      "sha256": "60c8fccf0c154c784186f8dac0f0c2437904230c0af00deaa9b908800cfca2fe",
+      "path": "review_photos/60c8fccf0c154c784186f8dac0f0c2437904230c0af00deaa9b908800cfca2fe.jpg",
+      "bytes": 530331,
+      "source_label": {
+        "site_id": "ab139189433b407e9ca3189b72a9b103",
+        "scientific_name": "Trimeresurus albolabris",
+        "chinese_name": "白唇竹叶青蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "083e49b81e7d7e92f5ca55a8ffb33fa2",
+      "createTime": 1797174050000,
+      "url": "https://xstatic.pictureknow.com/snake/3463bc6c1d464b0a8c0427441f7a31ba.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/3463bc6c1d464b0a8c0427441f7a31ba.png",
+      "sha256": "cd5af5b0fed4c33283860df0c9a1085f91a6bab2da220aba7160c498239fb8d8",
+      "path": "review_photos/cd5af5b0fed4c33283860df0c9a1085f91a6bab2da220aba7160c498239fb8d8.jpg",
+      "bytes": 231953,
+      "source_label": {
+        "site_id": "f75d122546494092a6a2f67279972d82",
+        "scientific_name": "Fowlea flavipunctatus",
+        "chinese_name": "黄斑渔游蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "5f8c077c966f818863cf5e163c759c70",
+      "createTime": 1797155472000,
+      "url": "https://xstatic.pictureknow.com/snake/4479c3cf16244d0f917f454cb7cac346.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/4479c3cf16244d0f917f454cb7cac346.png",
+      "sha256": "8b466b8011b9d7a214d1515c8142449c2de0187738c7a5d9556cf4e59ec9180c",
+      "path": "review_photos/8b466b8011b9d7a214d1515c8142449c2de0187738c7a5d9556cf4e59ec9180c.jpg",
+      "bytes": 349374,
+      "source_label": {
+        "site_id": "754cd6ec0ad845718dec8fe2020d47c4",
+        "scientific_name": "Naja atra",
+        "chinese_name": "舟山眼镜蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "53837fcbedf8626287e7258f00fcc5e5",
+      "createTime": 1797076459000,
+      "url": "https://xstatic.pictureknow.com/snake/efcf8aaa47b54427bc2bb17799021fb8.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/efcf8aaa47b54427bc2bb17799021fb8.png?x-oss-process=image/format,webp",
+      "sha256": "9ac4419a63b74a1c03639d89c1c4bf429029d1b5d524e71afb7d69b1bbad83a2",
+      "path": "review_photos/9ac4419a63b74a1c03639d89c1c4bf429029d1b5d524e71afb7d69b1bbad83a2.webp",
+      "bytes": 347986,
+      "source_label": {
+        "site_id": "ab065bb23c8249d9b7a013551bd3c5d2",
+        "scientific_name": "Elaphe dione",
+        "chinese_name": "白条锦蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "4b7eb582821c3dc3257051c186b9fb40",
+      "createTime": 1797069556000,
+      "url": "https://xstatic.pictureknow.com/snake/bd40448d01bd47c88eac54862be3d6da.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/bd40448d01bd47c88eac54862be3d6da.png?x-oss-process=image/format,webp",
+      "sha256": "a797570fd8288fe0236b495707af212da25e6bd6184239456a347304373c18ea",
+      "path": "review_photos/a797570fd8288fe0236b495707af212da25e6bd6184239456a347304373c18ea.webp",
+      "bytes": 483746,
+      "source_label": {
+        "site_id": "23e609ee68f349fea1cf2346a7826c88",
+        "scientific_name": "Lycodon subcinctus",
+        "chinese_name": "细白环蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "aa494db9cac6c1d00540833701e36aba",
+      "createTime": 1797065036000,
+      "url": "https://xstatic.pictureknow.com/snake/d5da499abec64cef9a055263fd733cb0.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/d5da499abec64cef9a055263fd733cb0.png?x-oss-process=image/format,webp",
+      "sha256": "702b7ca5de88da17bea5f62fb93783ffd835bc44dffbbbfb4ece18528a862206",
+      "path": "review_photos/702b7ca5de88da17bea5f62fb93783ffd835bc44dffbbbfb4ece18528a862206.webp",
+      "bytes": 94938,
+      "source_label": {
+        "site_id": "e9037e2e73d74304adb76b9d7eeab2f7",
+        "scientific_name": "Elaphe taeniura",
+        "chinese_name": "黑眉锦蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "a9af734c61d02bde3e3cf3af7daf08fa",
+      "createTime": 1797057578000,
+      "url": "https://xstatic.pictureknow.com/snake/317ff98632e54a329254eddcfdd0f762.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/317ff98632e54a329254eddcfdd0f762.png?x-oss-process=image/format,webp",
+      "sha256": "76153a166204f318767648cb7bc37794e7aac0b1a6cfb7476d359b1812f29139",
+      "path": "review_photos/76153a166204f318767648cb7bc37794e7aac0b1a6cfb7476d359b1812f29139.webp",
+      "bytes": 22492,
+      "source_label": {
+        "site_id": "28b9dc018252448e966fb872063f4eb1",
+        "scientific_name": "Ahaetulla prasina",
+        "chinese_name": "绿瘦蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "834a567126199bfc34309a269848b08d",
+      "createTime": 1797057558000,
+      "url": "https://xstatic.pictureknow.com/snake/8d64583cf3654ef4bbf715fe1b161a53.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/8d64583cf3654ef4bbf715fe1b161a53.png?x-oss-process=image/format,webp",
+      "sha256": "9c0bd1d934869504d706abf3f363c8e67d7b8a3ee8285104da1bc8549aaf12b4",
+      "path": "review_photos/9c0bd1d934869504d706abf3f363c8e67d7b8a3ee8285104da1bc8549aaf12b4.webp",
+      "bytes": 116598,
+      "source_label": {
+        "site_id": "28b9dc018252448e966fb872063f4eb1",
+        "scientific_name": "Ahaetulla prasina",
+        "chinese_name": "绿瘦蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "e9963b185afe476f80df8baa6c5c8976",
+      "createTime": 1797045324000,
+      "url": "https://xstatic.pictureknow.com/snake/27ec0a0793b3414fa0f5ff1649e096cc.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/27ec0a0793b3414fa0f5ff1649e096cc.png?x-oss-process=image/format,webp",
+      "sha256": "568fa83f7c256c7d779e1bf7db4175533cd0bb0a4697af9cc9a7f98577443bb8",
+      "path": "review_photos/568fa83f7c256c7d779e1bf7db4175533cd0bb0a4697af9cc9a7f98577443bb8.webp",
+      "bytes": 43956,
+      "source_label": {
+        "site_id": "9a6624adeb614396afb72961dc1bdd69",
+        "scientific_name": "Trimeresurus stejnegeri",
+        "chinese_name": "福建竹叶青蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "122f1943be0f694dfbee5bcc290fc905",
+      "createTime": 1797045268000,
+      "url": "https://xstatic.pictureknow.com/snake/cb0712dbee50492fa301c14569cf4fd8.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/cb0712dbee50492fa301c14569cf4fd8.png?x-oss-process=image/format,webp",
+      "sha256": "a6ce1f3131d211daa941cab2fc2336d33d95a145510459b105cd2671bad2a2fa",
+      "path": "review_photos/a6ce1f3131d211daa941cab2fc2336d33d95a145510459b105cd2671bad2a2fa.webp",
+      "bytes": 47112,
+      "source_label": {
+        "site_id": "116ba55d011046ceab0e31f9488a9556",
+        "scientific_name": "Trimeresurus popeiorum",
+        "chinese_name": "坡普竹叶青蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
     }
   ],
   "integrated_photos": [
@@ -2402,5 +2572,5 @@
       "confirmed_at": "2026-11-06T07:36:27.109Z"
     }
   ],
-  "updated_at": "2026-12-09T02:09:04.589Z"
+  "updated_at": "2026-12-14T03:06:06.192Z"
 }

@@ -2083,6 +2083,40 @@
       "status": "species_review_required",
       "capture_type": "downloaded_source_file",
       "snake_content_verified": true
+    },
+    {
+      "uniqueId": "a300bd3bf7e51304207fa3048aaf1742",
+      "createTime": 1797153810000,
+      "url": "https://xstatic.pictureknow.com/snake/e835ea88a7604ecd9b16f9146ed69b24.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/e835ea88a7604ecd9b16f9146ed69b24.png",
+      "sha256": "0bb6a79043666e0e9c59c373257047f4211b52b5964f7076232b2444d071df23",
+      "path": "review_photos/0bb6a79043666e0e9c59c373257047f4211b52b5964f7076232b2444d071df23.jpg",
+      "bytes": 1521326,
+      "source_label": {
+        "site_id": "8e9d43644fe243ffb0a72a558b6590b0",
+        "scientific_name": "Psammodynastes pulverulentus",
+        "chinese_name": "紫沙蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "2e8893a3a768f71797435465b9d3b382",
+      "createTime": 1797235966000,
+      "url": "https://xstatic.pictureknow.com/snake/56a288216e7b4f5b85bc0d4fd2451568.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/56a288216e7b4f5b85bc0d4fd2451568.png",
+      "sha256": "bed3aa58ed79eed6792cd1c0eedf25a546ff11e68387761e35740c46e7cd97c7",
+      "path": "review_photos/bed3aa58ed79eed6792cd1c0eedf25a546ff11e68387761e35740c46e7cd97c7.jpg",
+      "bytes": 1671268,
+      "source_label": {
+        "site_id": "8264c64646c24a08a8e2cb60209c2641",
+        "scientific_name": "Ptyas mucosa",
+        "chinese_name": "滑鼠蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
     }
   ],
   "integrated_photos": [
@@ -2572,5 +2606,5 @@
       "confirmed_at": "2026-11-06T07:36:27.109Z"
     }
   ],
-  "updated_at": "2026-12-14T03:06:06.192Z"
+  "updated_at": "2026-12-15T02:03:05.968Z"
 }

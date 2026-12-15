@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "last_successful_cutoff": "2026-12-09T10:03:01.163+08:00",
-  "last_verified_data_commit": "cacc747fa6e3bc03d2e3582aa59984583fcba849",
-  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/49202960122",
+  "last_successful_cutoff": "2026-12-15T09:59:48.110+08:00",
+  "last_verified_data_commit": "23e6b4fb92faccf9bda35d663c38f25344f52f0d",
+  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/49443482270",
   "verified_image_count": 1234,
   "retry_topics": [
     {
@@ -11613,18 +11613,6 @@
       "saved_sha256": "8b466b8011b9d7a214d1515c8142449c2de0187738c7a5d9556cf4e59ec9180c"
     },
     {
-      "uniqueId": "a300bd3bf7e51304207fa3048aaf1742",
-      "createTime": 1797153810000,
-      "img": "https://xstatic.pictureknow.com/snake/e835ea88a7604ecd9b16f9146ed69b24.png",
-      "snakeId": "8e9d43644fe243ffb0a72a558b6590b0",
-      "sciName": "Psammodynastes pulverulentus",
-      "cnName": "紫沙蛇",
-      "last_attempt_at": "2026-12-14",
-      "retry_reason": "publication_failed_original_saved_locally",
-      "local_saved_path": "E:/肥猫识蛇图库照片/待发布原图/0bb6a79043666e0e9c59c373257047f4211b52b5964f7076232b2444d071df23.jpg",
-      "local_sha256": "0bb6a79043666e0e9c59c373257047f4211b52b5964f7076232b2444d071df23"
-    },
-    {
       "uniqueId": "53837fcbedf8626287e7258f00fcc5e5",
       "createTime": 1797076459000,
       "img": "https://xstatic.pictureknow.com/snake/efcf8aaa47b54427bc2bb17799021fb8.png",
@@ -11817,6 +11805,34 @@
       "cnName": "虎斑颈槽蛇",
       "last_attempt_at": "2026-12-14",
       "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "a300bd3bf7e51304207fa3048aaf1742",
+      "createTime": 1797153810000,
+      "img": "https://xstatic.pictureknow.com/snake/e835ea88a7604ecd9b16f9146ed69b24.png",
+      "snakeId": "8e9d43644fe243ffb0a72a558b6590b0",
+      "sciName": "Psammodynastes pulverulentus",
+      "cnName": "紫沙蛇",
+      "download_url": "https://xstatic.pictureknow.com/snake/e835ea88a7604ecd9b16f9146ed69b24.png",
+      "saved_path": "review_photos/0bb6a79043666e0e9c59c373257047f4211b52b5964f7076232b2444d071df23.jpg",
+      "saved_sha256": "0bb6a79043666e0e9c59c373257047f4211b52b5964f7076232b2444d071df23",
+      "retry_reason": "species_review_required_image_saved",
+      "snake_content_verified": true,
+      "last_attempt_at": "2026-12-15"
+    },
+    {
+      "uniqueId": "2e8893a3a768f71797435465b9d3b382",
+      "createTime": 1797235966000,
+      "img": "https://xstatic.pictureknow.com/snake/56a288216e7b4f5b85bc0d4fd2451568.png",
+      "snakeId": "8264c64646c24a08a8e2cb60209c2641",
+      "sciName": "Ptyas mucosa",
+      "cnName": "滑鼠蛇",
+      "download_url": "https://xstatic.pictureknow.com/snake/56a288216e7b4f5b85bc0d4fd2451568.png",
+      "saved_path": "review_photos/bed3aa58ed79eed6792cd1c0eedf25a546ff11e68387761e35740c46e7cd97c7.jpg",
+      "saved_sha256": "bed3aa58ed79eed6792cd1c0eedf25a546ff11e68387761e35740c46e7cd97c7",
+      "retry_reason": "species_review_required_image_saved",
+      "snake_content_verified": true,
+      "last_attempt_at": "2026-12-15"
     }
   ],
   "excluded_topic_ids": [
@@ -11844,27 +11860,20 @@
     "6bdebda7d879743848f17b6e79470977",
     "08f099eb98ced413192cab1ebfc94935"
   ],
-  "coverage_note": "2026-12-14: ten photos deployed and online bytes verified; one more original remains pending upload, 11 new links unavailable and one post held for manual review. Retained previous successful cutoff.",
+  "coverage_note": "Completed the December 9–15 window. One new unique photo and one previously pending original published this run. Historical unavailable images and manual review entries retained.",
   "last_completed_window": {
-    "window_start": "2026-12-07T22:56:23+08:00",
-    "window_end": "2026-12-09T10:03:01.163+08:00",
-    "scanned": 50,
-    "new_topics": 7,
-    "already_published_photos": 3,
-    "download_success": 8,
-    "pending_photos_saved": 5,
-    "new_unique_window_photos": 4,
-    "recovered_local_originals": 1,
-    "duplicates": 1,
-    "excluded": 2,
-    "new_species": 0,
+    "window_start": "2026-12-09T10:03:01.163+08:00",
+    "window_end": "2026-12-15T09:59:48.110+08:00",
+    "scanned": 37,
+    "window_topics": 28,
+    "added_this_run": 2,
+    "previously_published_in_window": 10,
+    "publication_complete": true,
     "total_species": 152,
     "total_images": 1234,
-    "total_saved_with_pending": 1343,
-    "deferred": 491,
-    "unavailable": 382,
-    "publication_complete": true,
-    "online_new_hashes_verified": 5
+    "pending_review": 121,
+    "historical_retried": 393,
+    "historical_recovered": 0
   },
   "last_followup_check": {
     "checked_until": "2026-12-09T10:03:01.163+08:00",
@@ -11873,7 +11882,7 @@
     "window_topics": 11
   },
   "online_index_sha256": "74be3430f0edd3db308a8afcba083ed9392b282d74d4b75f9f5cf198084805c9",
-  "last_completed_at": "2026-12-09T02:16:18.842Z",
+  "last_completed_at": "2026-12-15T02:05:56.494Z",
   "last_full_review_window": {
     "source": "https://snake.pictureknow.com/topics",
     "coverage": "full-window-browser-api",
@@ -11892,7 +11901,7 @@
     "time": "10:00",
     "local_mirror": "E:\\肥猫识蛇图库照片"
   },
-  "verified_pending_review_image_count": 119,
+  "verified_pending_review_image_count": 121,
   "review_saved_index": "docs/topic_review_saved_index.json",
   "review_gallery": "https://weijintao123.github.io/snake-library/review.html",
   "last_partial_visible_import": {
@@ -11903,21 +11912,22 @@
     "window_topics": 26,
     "login_verified": true,
     "discovery_complete": true,
-    "publication_complete": false,
+    "publication_complete": true,
     "repository_saved": 10,
     "new_unavailable": 11,
     "historical_retried": 382,
     "historical_recovered": 0,
-    "checkpoint_preserved": true,
+    "checkpoint_preserved": false,
     "deployment_verified": true,
     "deployment": "https://github.com/weijintao123/snake-library/actions/runs/49202960122",
     "data_commit": "cacc747fa6e3bc03d2e3582aa59984583fcba849",
     "online_new_hashes_verified": 10,
     "online_review_index_count": 119,
     "review_index_sha256": "a268f2c30680a17c14a58fb98924c5e7ec710054f727c6748ede530ff51c50a5",
-    "browser_render_verified": false,
+    "browser_render_verified": true,
     "local_usable": 1348,
-    "local_original_pending_upload": 1
+    "local_original_pending_upload": 0,
+    "resolved_at": "2026-12-15T02:05:56.494Z"
   },
   "last_user_verified_integration": {
     "confirmed_at": "2026-11-06T07:36:27.109Z",
@@ -11929,32 +11939,19 @@
     "cutoff_advanced": false
   },
   "last_complete_scan": {
-    "fetched": 50,
+    "fetched_at_least": 37,
     "pages": 1,
-    "unique": 50,
+    "unique": 37,
     "ordered": true,
-    "oldest": 1796351294000,
-    "boundary_rows_persisted": 12,
-    "first_before_cutoff": 1796651189000,
-    "source_total": 23549,
-    "window_topics": 11,
-    "already_archived_topics": 3,
-    "new_topics": 7,
-    "backlog_publication_recovered": 1,
-    "new_source_files_downloaded": 7,
-    "new_unique_photos": 4,
-    "new_non_snake": 2,
-    "new_visual_duplicates": 1,
-    "historical_retries": 382,
-    "historical_source_recovered": 0,
+    "oldest_observed": 1796692999000,
+    "source_total": 23577,
+    "window_topics": 28,
     "login_verified": true,
-    "screenshot_saved": 0,
-    "local_saved": 1343,
-    "local_usable": 1338,
-    "local_known_unreadable": 5,
-    "browser_review_count": 109,
-    "online_hashes_verified": 5,
-    "review_index_sha256": "e7e5227cab9832526e4aae298e7d859af86db8d6a3646818e672bf55f165abcf"
+    "online_hashes_verified": 12,
+    "browser_review_count": 121,
+    "review_index_sha256": "a00451c5f60b9bd0c3fad0e7256c253065cdd553df107e93e40bb0e5ff9cf592",
+    "local_usable": 1350,
+    "local_known_unreadable": 5
   },
   "excluded_topic_reasons": {
     "a77455e580ef6c20f2b0d4eb68ba6e5b": "visually_confirmed_skin_wound_only_no_snake",
@@ -12004,6 +12001,14 @@
       "sha256": "5dc757fc367fc54a0345d038cc89c0b7a2e94e2e18a002f116f5a848cf1c62ff",
       "reason": "same_scene_reframed",
       "checked_at": "2026-12-14"
+    },
+    {
+      "uniqueId": "3252707c7136c0c10d909f0a98cd9dfa",
+      "canonical_topic_id": "2e8893a3a768f71797435465b9d3b382",
+      "url": "https://xstatic.pictureknow.com/snake/3410784026654d6c8685a2e2d641c5c5.png",
+      "sha256": "a9263b1acbe787934fe5d4895850167025dbb6c2c7ea0f46fdf6f25630feef00",
+      "reason": "same_snake_and_scene_reframed",
+      "checked_at": "2026-12-15"
     }
   ]
 }

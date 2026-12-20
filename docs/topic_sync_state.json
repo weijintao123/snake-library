@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
   "last_successful_cutoff": "2026-12-15T09:59:48.110+08:00",
-  "last_verified_data_commit": "23e6b4fb92faccf9bda35d663c38f25344f52f0d",
-  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/49443482270",
+  "last_verified_data_commit": "9d40d328597c9b02ab2fc105b8804b3600f7e479",
+  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/50573064081",
   "verified_image_count": 1234,
   "retry_topics": [
     {
@@ -11833,6 +11833,226 @@
       "retry_reason": "species_review_required_image_saved",
       "snake_content_verified": true,
       "last_attempt_at": "2026-12-15"
+    },
+    {
+      "uniqueId": "293eec9a1b304cd17e8a23d02249c7c2",
+      "img": "https://xstatic.pictureknow.com/snake/9e8c2e91a89b47c38f99b62eee51503f.png",
+      "cnName": "原矛头蝮",
+      "sciName": "Protobothrops mucrosquamatus",
+      "createTime": 1797689954000,
+      "snakeId": "177e11fb1b2345a986e5e0efd2878fd1",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/1dae7a480dcab2c6ddcb59a2126dc2b60408337c4b743c098cbcbfc2372316e6.jpg",
+      "saved_sha256": "1dae7a480dcab2c6ddcb59a2126dc2b60408337c4b743c098cbcbfc2372316e6",
+      "download_url": "https://xstatic.pictureknow.com/snake/9e8c2e91a89b47c38f99b62eee51503f.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "758c406d534d61a751e15be49c03b0e5",
+      "img": "https://xstatic.pictureknow.com/snake/c060a886f51a41f19e59682e9aaac636.png",
+      "cnName": "原矛头蝮",
+      "sciName": "Protobothrops mucrosquamatus",
+      "createTime": 1797689940000,
+      "snakeId": "177e11fb1b2345a986e5e0efd2878fd1",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/af1a8419f93c4f2f596dcf3a170eca7ea4b112d23732bb0ee25a69bdf2e8b8c0.jpg",
+      "saved_sha256": "af1a8419f93c4f2f596dcf3a170eca7ea4b112d23732bb0ee25a69bdf2e8b8c0",
+      "download_url": "https://xstatic.pictureknow.com/snake/c060a886f51a41f19e59682e9aaac636.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "35fdd8d63f8e78368e1a15d217800177",
+      "img": "https://xstatic.pictureknow.com/snake/a6d77ee468c84851a9b01e3b87f6ad09.png",
+      "cnName": "白唇竹叶青蛇",
+      "sciName": "Trimeresurus albolabris",
+      "createTime": 1797680187000,
+      "snakeId": "ab139189433b407e9ca3189b72a9b103",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/a10cbe7c8120b73e57b8583a7053e9ba53c425d4f9d70106268df88155e56f7b.jpg",
+      "saved_sha256": "a10cbe7c8120b73e57b8583a7053e9ba53c425d4f9d70106268df88155e56f7b",
+      "download_url": "https://xstatic.pictureknow.com/snake/a6d77ee468c84851a9b01e3b87f6ad09.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "c0e51474530b752dc3a8bca6b1279adb",
+      "img": "https://xstatic.pictureknow.com/snake/a3e24c7cf4eb45569d162c057af1d29d.png",
+      "cnName": "钝尾两头蛇",
+      "sciName": "Calamaria septentrionalis",
+      "createTime": 1797677670000,
+      "snakeId": "b75cdc3b222c43a2a19690ef7261c6f8",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/a4f1f4942d3f0a275b33516c01c451135e7928cf97af7e2e3b51d0c90d18826e.jpg",
+      "saved_sha256": "a4f1f4942d3f0a275b33516c01c451135e7928cf97af7e2e3b51d0c90d18826e",
+      "download_url": "https://xstatic.pictureknow.com/snake/a3e24c7cf4eb45569d162c057af1d29d.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "57ac6a5c07c0c2a91452a5df94134869",
+      "img": "https://xstatic.pictureknow.com/snake/d86bf58dcf38489d8eba36a9e06f7c8f.png",
+      "cnName": "滑鼠蛇",
+      "sciName": "Ptyas mucosa",
+      "createTime": 1797670194000,
+      "snakeId": "8264c64646c24a08a8e2cb60209c2641",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/53ebe31803791f900f271abb3c1b1bd8ab01eb302754c7a989af597f10e8e98c.jpg",
+      "saved_sha256": "53ebe31803791f900f271abb3c1b1bd8ab01eb302754c7a989af597f10e8e98c",
+      "download_url": "https://xstatic.pictureknow.com/snake/d86bf58dcf38489d8eba36a9e06f7c8f.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "50913509f21a68b43ee88d23e004981e",
+      "img": "https://xstatic.pictureknow.com/snake/5e8e75bae60f4076a577886582d12aab.png",
+      "cnName": "绿林蛇",
+      "sciName": "Boiga cyanea",
+      "createTime": 1797586643000,
+      "snakeId": "41852fbf9e9740a980801e82dc8fbdbd",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "5fadb17029f880105b509a5c57090540",
+      "img": "https://xstatic.pictureknow.com/snake/502ff7e7567e4a3f86735da65aa4278c.png",
+      "cnName": "舟山眼镜蛇",
+      "sciName": "Naja atra",
+      "createTime": 1797517094000,
+      "snakeId": "754cd6ec0ad845718dec8fe2020d47c4",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "4a19d0e6544d5afec9b057a6b1f8da03",
+      "img": "https://xstatic.pictureknow.com/snake/42792afc2be84189855a96dda94cc883.png",
+      "cnName": "舟山眼镜蛇",
+      "sciName": "Naja atra",
+      "createTime": 1797516464000,
+      "snakeId": "754cd6ec0ad845718dec8fe2020d47c4",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "b55219a29838ca41694223946eca1501",
+      "img": "https://xstatic.pictureknow.com/snake/8d12c2f122754aac8ec2f8dda0e9275f.png",
+      "cnName": "海勒颈槽蛇",
+      "sciName": "Rhabdophis helleri",
+      "createTime": 1797503103000,
+      "snakeId": "021a13b9c06b49fca86751f3d04eb049",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "65383715b5f433f2794d5849ef286fba",
+      "img": "https://xstatic.pictureknow.com/snake/b7e548dcd6a54d2d84f42f5e14fcd223.png",
+      "cnName": "原矛头蝮",
+      "sciName": "Protobothrops mucrosquamatus",
+      "createTime": 1797500707000,
+      "snakeId": "177e11fb1b2345a986e5e0efd2878fd1",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "05b97a01486a6211d0c9ee3cf8d7985d",
+      "img": "https://xstatic.pictureknow.com/snake/d13283bbbca24fc6a12267ebef45380f.png",
+      "cnName": "原矛头蝮",
+      "sciName": "Protobothrops mucrosquamatus",
+      "createTime": 1797500619000,
+      "snakeId": "177e11fb1b2345a986e5e0efd2878fd1",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "cb62e134ef5af1b61bd2ecfca6fba181",
+      "img": "https://xstatic.pictureknow.com/snake/4df3eb2ff4394e388cea0e07dbbdf4fb.png",
+      "cnName": "原矛头蝮",
+      "sciName": "Protobothrops mucrosquamatus",
+      "createTime": 1797500582000,
+      "snakeId": "177e11fb1b2345a986e5e0efd2878fd1",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "69552aa87f7be38b160faa13833b9f6b",
+      "img": "https://xstatic.pictureknow.com/snake/5769ff4df72e40ccb312099abbf7c141.png",
+      "cnName": "眼镜王蛇",
+      "sciName": "Ophiophagus hannah",
+      "createTime": 1797424397000,
+      "snakeId": "4ca82904e79f4ec0b234e052d8a23fa1",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "e61ee2ac0971996748852c48ef8898f8",
+      "img": "https://xstatic.pictureknow.com/snake/8b36d6e55bcb44c5ab39eb9b9665c695.png",
+      "cnName": "过树蛇",
+      "sciName": "Dendrelaphis pictus",
+      "createTime": 1797401301000,
+      "snakeId": "0f874538b6cf425082d47a9caddf2619",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "b003fa2f366465d4de15f94451b35260",
+      "img": "https://xstatic.pictureknow.com/snake/1ff47e3cd9b046678a184f2079cc5864.png",
+      "cnName": "山烙铁头蛇",
+      "sciName": "Ovophis monticola",
+      "createTime": 1797397658000,
+      "snakeId": "bccaae38b7294442a78f7bea0ebb7e64",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "fa18944c191a67b715ef11d0eab26c90",
+      "img": "https://xstatic.pictureknow.com/snake/6170a158005e47b1b1f5ed2afab688e9.png",
+      "cnName": "白唇竹叶青蛇",
+      "sciName": "Trimeresurus albolabris",
+      "createTime": 1797328935000,
+      "snakeId": "ab139189433b407e9ca3189b72a9b103",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "592bc125bc000492486540938404c165",
+      "img": "https://xstatic.pictureknow.com/snake/b12ca434e73b45eb925bc845a2282c99.png",
+      "cnName": "西南眼镜蛇",
+      "sciName": "Naja fuxi",
+      "createTime": 1797312885000,
+      "snakeId": "b7c3b494d5a54e9a9b96e473d99d745f",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "6edabf7347057f72a8311f21a882c0c8",
+      "img": "https://xstatic.pictureknow.com/snake/3ac58cb64f1049d7bbd1b1fcd0f95008.png",
+      "cnName": "孟加拉眼镜蛇",
+      "sciName": "Naja kaouthia",
+      "createTime": 1797312827000,
+      "snakeId": "0a449ff24dda4db39bb5e43e7bd38469",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "8a4f947b3d4fc95d8d84a52b45dfd1f6",
+      "img": "https://xstatic.pictureknow.com/snake/e7c90a6c3fa64df997e75267f2467a64.png",
+      "cnName": "红沙蚺",
+      "sciName": "Eryx miliaris",
+      "createTime": 1797312796000,
+      "snakeId": "ed8f69925ffa4536a2e8ec3a355fd698",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "10c9e4e9390e7e7ba435d0493f985047",
+      "img": "https://xstatic.pictureknow.com/snake/0296248c15e149cc85907ca09fd4aed0.png",
+      "cnName": "沙漠鞭尾蜥蜴",
+      "sciName": "",
+      "createTime": 1797312424000,
+      "snakeId": "",
+      "last_attempt_at": "2026-12-20",
+      "retry_reason": "original_and_fullsize_unavailable"
     }
   ],
   "excluded_topic_ids": [
@@ -11860,7 +12080,7 @@
     "6bdebda7d879743848f17b6e79470977",
     "08f099eb98ced413192cab1ebfc94935"
   ],
-  "coverage_note": "Completed the December 9–15 window. One new unique photo and one previously pending original published this run. Historical unavailable images and manual review entries retained.",
+  "coverage_note": "2026-12-20: five unique photos deployed and online hashes verified; page display check interrupted by minimized window; 15 unavailable candidates retained and previous successful cutoff preserved.",
   "last_completed_window": {
     "window_start": "2026-12-09T10:03:01.163+08:00",
     "window_end": "2026-12-15T09:59:48.110+08:00",
@@ -11901,33 +12121,33 @@
     "time": "10:00",
     "local_mirror": "E:\\肥猫识蛇图库照片"
   },
-  "verified_pending_review_image_count": 121,
+  "verified_pending_review_image_count": 126,
   "review_saved_index": "docs/topic_review_saved_index.json",
   "review_gallery": "https://weijintao123.github.io/snake-library/review.html",
   "last_partial_visible_import": {
-    "checked_at": "2026-12-14T03:06:06.192Z",
-    "window_end": "2026-12-14T02:56:04.180Z",
-    "window_start": "2026-12-09T10:03:01.163+08:00",
-    "scanned_topics": 50,
+    "checked_at": "2026-12-20T03:01:03.096Z",
+    "window_start": "2026-12-15T09:59:48.110+08:00",
+    "window_end": "2026-12-20T02:55:39.955Z",
+    "scanned_topics_at_least": 37,
     "window_topics": 26,
     "login_verified": true,
     "discovery_complete": true,
-    "publication_complete": true,
-    "repository_saved": 10,
-    "new_unavailable": 11,
-    "historical_retried": 382,
+    "publication_complete": false,
+    "repository_saved": 5,
+    "new_unavailable": 15,
+    "visual_duplicates": 6,
+    "historical_retried": 393,
     "historical_recovered": 0,
-    "checkpoint_preserved": false,
+    "checkpoint_preserved": true,
     "deployment_verified": true,
-    "deployment": "https://github.com/weijintao123/snake-library/actions/runs/49202960122",
-    "data_commit": "cacc747fa6e3bc03d2e3582aa59984583fcba849",
-    "online_new_hashes_verified": 10,
-    "online_review_index_count": 119,
-    "review_index_sha256": "a268f2c30680a17c14a58fb98924c5e7ec710054f727c6748ede530ff51c50a5",
-    "browser_render_verified": true,
-    "local_usable": 1348,
-    "local_original_pending_upload": 0,
-    "resolved_at": "2026-12-15T02:05:56.494Z"
+    "deployment": "https://github.com/weijintao123/snake-library/actions/runs/50573064081",
+    "data_commit": "9d40d328597c9b02ab2fc105b8804b3600f7e479",
+    "online_new_hashes_verified": 5,
+    "online_review_index_count": 126,
+    "review_index_sha256": "f8329c04742d5f8972d92c5e4150c55846f2825e1db462d4ba7b2f08fbabdb84",
+    "browser_render_verified": false,
+    "local_usable": 1355,
+    "local_known_unreadable": 5
   },
   "last_user_verified_integration": {
     "confirmed_at": "2026-11-06T07:36:27.109Z",
@@ -12009,6 +12229,54 @@
       "sha256": "a9263b1acbe787934fe5d4895850167025dbb6c2c7ea0f46fdf6f25630feef00",
       "reason": "same_snake_and_scene_reframed",
       "checked_at": "2026-12-15"
+    },
+    {
+      "uniqueId": "184b63e0857b34f56163b498e103ee46",
+      "canonical_topic_id": "c0e51474530b752dc3a8bca6b1279adb",
+      "url": "https://xstatic.pictureknow.com/snake/f297a82aa0ca42d08f391b6ec74253e2.png",
+      "sha256": "12512ac623d4dd54f57243d69843ff1b0f657ee4a52be8fb91235ec17f28129a",
+      "reason": "same_scene_reposted",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "uniqueId": "d7b15a8da1a06483664ef8d5851b952f",
+      "canonical_topic_id": "c0e51474530b752dc3a8bca6b1279adb",
+      "url": "https://xstatic.pictureknow.com/snake/5e4676015c7c413a9dcdef742b383af4.png",
+      "sha256": "91532f857935cde6f6f29efe8f37474adaa471cbbc929faeff2b58f1f3b22d41",
+      "reason": "same_scene_reposted",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "uniqueId": "8799b4b169037c6726f94705851f2b43",
+      "canonical_topic_id": "c0e51474530b752dc3a8bca6b1279adb",
+      "url": "https://xstatic.pictureknow.com/snake/ef0b4ddd4c484e338d01ee3af06511b3.png",
+      "sha256": "60f2bc50fea25e1cbe1a5bcd9c18cbca61ceec28998ded2012dca1c57ff2fee6",
+      "reason": "same_scene_reposted",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "uniqueId": "d000b08c24e9515ea166cba5585e28b6",
+      "canonical_topic_id": "c0e51474530b752dc3a8bca6b1279adb",
+      "url": "https://xstatic.pictureknow.com/snake/0d63a71df6b1446284097207ac9bcb59.png",
+      "sha256": "14d7ca23bf0462336dfa710104d27f1991dafa1c34724329981e234cfb20628a",
+      "reason": "same_scene_reposted",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "uniqueId": "4671f6cbc933ef97d111479272cbcd9b",
+      "canonical_topic_id": "c0e51474530b752dc3a8bca6b1279adb",
+      "url": "https://xstatic.pictureknow.com/snake/38af6acb34194bc888db5fdb379211ee.png",
+      "sha256": "52c43908f78257239e6debb4dca014427b313501e20cb85cc211951039804569",
+      "reason": "same_scene_reposted",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "uniqueId": "c3f9715396782b9cb928ab1e1bf2ee11",
+      "canonical_topic_id": "c0e51474530b752dc3a8bca6b1279adb",
+      "url": "https://xstatic.pictureknow.com/snake/da42241cb7574299ba95e878d86be8e0.png",
+      "sha256": "47f8b6d22914b79845ccb9ab4698074510e3e8e0f7270885abace3f70056a328",
+      "reason": "same_scene_reposted",
+      "checked_at": "2026-12-20"
     }
   ]
 }

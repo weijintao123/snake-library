@@ -2117,6 +2117,91 @@
       "status": "species_review_required",
       "capture_type": "downloaded_source_file",
       "snake_content_verified": true
+    },
+    {
+      "uniqueId": "293eec9a1b304cd17e8a23d02249c7c2",
+      "createTime": 1797689954000,
+      "url": "https://xstatic.pictureknow.com/snake/9e8c2e91a89b47c38f99b62eee51503f.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/9e8c2e91a89b47c38f99b62eee51503f.png",
+      "sha256": "1dae7a480dcab2c6ddcb59a2126dc2b60408337c4b743c098cbcbfc2372316e6",
+      "path": "review_photos/1dae7a480dcab2c6ddcb59a2126dc2b60408337c4b743c098cbcbfc2372316e6.jpg",
+      "bytes": 172983,
+      "source_label": {
+        "site_id": "177e11fb1b2345a986e5e0efd2878fd1",
+        "scientific_name": "Protobothrops mucrosquamatus",
+        "chinese_name": "原矛头蝮"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "758c406d534d61a751e15be49c03b0e5",
+      "createTime": 1797689940000,
+      "url": "https://xstatic.pictureknow.com/snake/c060a886f51a41f19e59682e9aaac636.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/c060a886f51a41f19e59682e9aaac636.png",
+      "sha256": "af1a8419f93c4f2f596dcf3a170eca7ea4b112d23732bb0ee25a69bdf2e8b8c0",
+      "path": "review_photos/af1a8419f93c4f2f596dcf3a170eca7ea4b112d23732bb0ee25a69bdf2e8b8c0.jpg",
+      "bytes": 481165,
+      "source_label": {
+        "site_id": "177e11fb1b2345a986e5e0efd2878fd1",
+        "scientific_name": "Protobothrops mucrosquamatus",
+        "chinese_name": "原矛头蝮"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "35fdd8d63f8e78368e1a15d217800177",
+      "createTime": 1797680187000,
+      "url": "https://xstatic.pictureknow.com/snake/a6d77ee468c84851a9b01e3b87f6ad09.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/a6d77ee468c84851a9b01e3b87f6ad09.png",
+      "sha256": "a10cbe7c8120b73e57b8583a7053e9ba53c425d4f9d70106268df88155e56f7b",
+      "path": "review_photos/a10cbe7c8120b73e57b8583a7053e9ba53c425d4f9d70106268df88155e56f7b.jpg",
+      "bytes": 135585,
+      "source_label": {
+        "site_id": "ab139189433b407e9ca3189b72a9b103",
+        "scientific_name": "Trimeresurus albolabris",
+        "chinese_name": "白唇竹叶青蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "c0e51474530b752dc3a8bca6b1279adb",
+      "createTime": 1797677670000,
+      "url": "https://xstatic.pictureknow.com/snake/a3e24c7cf4eb45569d162c057af1d29d.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/a3e24c7cf4eb45569d162c057af1d29d.png",
+      "sha256": "a4f1f4942d3f0a275b33516c01c451135e7928cf97af7e2e3b51d0c90d18826e",
+      "path": "review_photos/a4f1f4942d3f0a275b33516c01c451135e7928cf97af7e2e3b51d0c90d18826e.jpg",
+      "bytes": 486537,
+      "source_label": {
+        "site_id": "b75cdc3b222c43a2a19690ef7261c6f8",
+        "scientific_name": "Calamaria septentrionalis",
+        "chinese_name": "钝尾两头蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "57ac6a5c07c0c2a91452a5df94134869",
+      "createTime": 1797670194000,
+      "url": "https://xstatic.pictureknow.com/snake/d86bf58dcf38489d8eba36a9e06f7c8f.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/d86bf58dcf38489d8eba36a9e06f7c8f.png",
+      "sha256": "53ebe31803791f900f271abb3c1b1bd8ab01eb302754c7a989af597f10e8e98c",
+      "path": "review_photos/53ebe31803791f900f271abb3c1b1bd8ab01eb302754c7a989af597f10e8e98c.jpg",
+      "bytes": 588803,
+      "source_label": {
+        "site_id": "8264c64646c24a08a8e2cb60209c2641",
+        "scientific_name": "Ptyas mucosa",
+        "chinese_name": "滑鼠蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
     }
   ],
   "integrated_photos": [
@@ -2606,5 +2691,5 @@
       "confirmed_at": "2026-11-06T07:36:27.109Z"
     }
   ],
-  "updated_at": "2026-12-15T02:03:05.968Z"
+  "updated_at": "2026-12-20T02:58:06.249Z"
 }

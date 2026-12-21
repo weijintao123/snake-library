@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "last_successful_cutoff": "2026-12-15T09:59:48.110+08:00",
-  "last_verified_data_commit": "9d40d328597c9b02ab2fc105b8804b3600f7e479",
-  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/50573064081",
+  "last_successful_cutoff": "2026-12-21T14:47:01+08:00",
+  "last_verified_data_commit": "8510f3fe7d10f28a9a76d4a97eb58327c1f6c53c",
+  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/50746512077",
   "verified_image_count": 1234,
   "retry_topics": [
     {
@@ -12053,6 +12053,20 @@
       "snakeId": "",
       "last_attempt_at": "2026-12-20",
       "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "b78a85d8c6a72535dfa6f12edb7560ed",
+      "img": "https://xstatic.pictureknow.com/snake/e4b74238ed354b67a918d4291dbe3c50.png",
+      "cnName": "泰国圆斑蝰",
+      "sciName": "Daboia siamensis",
+      "createTime": 1797823934000,
+      "snakeId": "19d66c24e1394b11836c06e1ab5e6e8a",
+      "last_attempt_at": "2026-12-21",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/614b6e4e7457119e76579d6b279561ef976b66eb0b92de42e0b1097b14b5ff7c.jpg",
+      "saved_sha256": "614b6e4e7457119e76579d6b279561ef976b66eb0b92de42e0b1097b14b5ff7c",
+      "download_url": "https://xstatic.pictureknow.com/snake/e4b74238ed354b67a918d4291dbe3c50.png",
+      "snake_content_verified": true
     }
   ],
   "excluded_topic_ids": [
@@ -12080,19 +12094,21 @@
     "6bdebda7d879743848f17b6e79470977",
     "08f099eb98ced413192cab1ebfc94935"
   ],
-  "coverage_note": "2026-12-20: five unique photos deployed and online hashes verified; page display check interrupted by minimized window; 15 unavailable candidates retained and previous successful cutoff preserved.",
+  "coverage_note": "Dec 21: page 1 crossed the previous cutoff. All 27 topics accounted for. Six published files verified online, six visual repeats, fifteen inaccessible retained in retries. No recovery from 409 unsaved retries.",
   "last_completed_window": {
-    "window_start": "2026-12-09T10:03:01.163+08:00",
-    "window_end": "2026-12-15T09:59:48.110+08:00",
+    "window_start": "2026-12-15T09:59:48.110+08:00",
+    "window_end": "2026-12-21T14:47:01+08:00",
     "scanned": 37,
-    "window_topics": 28,
-    "added_this_run": 2,
-    "previously_published_in_window": 10,
+    "window_topics": 27,
+    "added_this_run": 1,
+    "previously_published_in_window": 5,
+    "visual_duplicates": 6,
+    "unavailable_in_window": 15,
     "publication_complete": true,
     "total_species": 152,
     "total_images": 1234,
-    "pending_review": 121,
-    "historical_retried": 393,
+    "pending_review": 127,
+    "historical_retried": 409,
     "historical_recovered": 0
   },
   "last_followup_check": {
@@ -12102,7 +12118,7 @@
     "window_topics": 11
   },
   "online_index_sha256": "74be3430f0edd3db308a8afcba083ed9392b282d74d4b75f9f5cf198084805c9",
-  "last_completed_at": "2026-12-15T02:05:56.494Z",
+  "last_completed_at": "2026-12-21T14:55:01.9440959+08:00",
   "last_full_review_window": {
     "source": "https://snake.pictureknow.com/topics",
     "coverage": "full-window-browser-api",
@@ -12121,7 +12137,7 @@
     "time": "10:00",
     "local_mirror": "E:\\肥猫识蛇图库照片"
   },
-  "verified_pending_review_image_count": 126,
+  "verified_pending_review_image_count": 127,
   "review_saved_index": "docs/topic_review_saved_index.json",
   "review_gallery": "https://weijintao123.github.io/snake-library/review.html",
   "last_partial_visible_import": {
@@ -12163,14 +12179,15 @@
     "pages": 1,
     "unique": 37,
     "ordered": true,
-    "oldest_observed": 1796692999000,
-    "source_total": 23577,
-    "window_topics": 28,
+    "oldest_observed": 1797153810000,
+    "source_total": 23604,
+    "window_topics": 27,
     "login_verified": true,
-    "online_hashes_verified": 12,
-    "browser_review_count": 121,
-    "review_index_sha256": "a00451c5f60b9bd0c3fad0e7256c253065cdd553df107e93e40bb0e5ff9cf592",
-    "local_usable": 1350,
+    "online_hashes_verified": 6,
+    "browser_review_count": 127,
+    "browser_formal_count": 1234,
+    "review_index_sha256": "5d68c678485b5480f8dc4a086cda19bb23a6ce6d99cb8a4919412af601573306",
+    "local_usable": 1356,
     "local_known_unreadable": 5
   },
   "excluded_topic_reasons": {

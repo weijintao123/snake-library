@@ -2202,6 +2202,23 @@
       "status": "species_review_required",
       "capture_type": "downloaded_source_file",
       "snake_content_verified": true
+    },
+    {
+      "uniqueId": "b78a85d8c6a72535dfa6f12edb7560ed",
+      "createTime": 1797823934000,
+      "url": "https://xstatic.pictureknow.com/snake/e4b74238ed354b67a918d4291dbe3c50.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/e4b74238ed354b67a918d4291dbe3c50.png",
+      "sha256": "614b6e4e7457119e76579d6b279561ef976b66eb0b92de42e0b1097b14b5ff7c",
+      "path": "review_photos/614b6e4e7457119e76579d6b279561ef976b66eb0b92de42e0b1097b14b5ff7c.jpg",
+      "bytes": 267400,
+      "source_label": {
+        "site_id": "19d66c24e1394b11836c06e1ab5e6e8a",
+        "scientific_name": "Daboia siamensis",
+        "chinese_name": "泰国圆斑蝰"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
     }
   ],
   "integrated_photos": [
@@ -2691,5 +2708,5 @@
       "confirmed_at": "2026-11-06T07:36:27.109Z"
     }
   ],
-  "updated_at": "2026-12-20T02:58:06.249Z"
+  "updated_at": "2026-12-21T14:47:01+08:00"
 }

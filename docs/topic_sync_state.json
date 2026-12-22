@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_successful_cutoff": "2026-12-22T09:18:17.480+08:00",
+  "last_successful_cutoff": "2026-12-22T10:03:08.177+08:00",
   "last_verified_data_commit": "8510f3fe7d10f28a9a76d4a97eb58327c1f6c53c",
   "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/50746512077",
   "verified_image_count": 1234,
@@ -12094,10 +12094,10 @@
     "6bdebda7d879743848f17b6e79470977",
     "08f099eb98ced413192cab1ebfc94935"
   ],
-  "coverage_note": "Dec 22: newest topic predates cutoff. No new topics. All 409 unsaved retries remain unavailable; 127 saved for species review.",
+  "coverage_note": "Dec 22 10:03: newest topic predates cutoff. No new topics. Reused today's 409 complete failed retry results; 127 saved for species review.",
   "last_completed_window": {
-    "window_start": "2026-12-21T14:47:01+08:00",
-    "window_end": "2026-12-22T09:18:17.480+08:00",
+    "window_start": "2026-12-22T09:18:17.480+08:00",
+    "window_end": "2026-12-22T10:03:08.177+08:00",
     "scanned": 37,
     "window_topics": 0,
     "added_this_run": 0,
@@ -12106,7 +12106,8 @@
     "total_species": 152,
     "total_images": 1234,
     "pending_review": 127,
-    "historical_retried": 409,
+    "historical_retried": 0,
+    "historical_retry_results_reused": 409,
     "historical_recovered": 0
   },
   "last_followup_check": {
@@ -12116,7 +12117,7 @@
     "window_topics": 11
   },
   "online_index_sha256": "74be3430f0edd3db308a8afcba083ed9392b282d74d4b75f9f5cf198084805c9",
-  "last_completed_at": "2026-12-22T09:22:21.9010731+08:00",
+  "last_completed_at": "2026-12-22T10:05:26.7265548+08:00",
   "last_full_review_window": {
     "source": "https://snake.pictureknow.com/topics",
     "coverage": "full-window-browser-api",
@@ -12187,8 +12188,8 @@
     "review_index_sha256": "5d68c678485b5480f8dc4a086cda19bb23a6ce6d99cb8a4919412af601573306",
     "local_usable": 1356,
     "local_known_unreadable": 5,
-    "local_note": "Five rate-limited files independently matched GitHub blob IDs.",
-    "deployment_checked": 50746841293
+    "local_failed": 0,
+    "deployment_checked": 50943975480
   },
   "excluded_topic_reasons": {
     "a77455e580ef6c20f2b0d4eb68ba6e5b": "visually_confirmed_skin_wound_only_no_snake",

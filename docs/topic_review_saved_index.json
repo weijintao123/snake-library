@@ -2219,6 +2219,23 @@
       "status": "species_review_required",
       "capture_type": "downloaded_source_file",
       "snake_content_verified": true
+    },
+    {
+      "uniqueId": "c5e035d0354443c1558e540ef11f144a",
+      "createTime": 1798080456000,
+      "url": "https://xstatic.pictureknow.com/snake/8fe76ef4ef3c418a9a49524065c7acb1.png",
+      "download_url": "https://xstatic.pictureknow.com/snake/8fe76ef4ef3c418a9a49524065c7acb1.png",
+      "sha256": "dd3760bc4d29c67c6fc54eda19301b9b9db82aa20622474d21ef50c0bf8447b4",
+      "path": "review_photos/dd3760bc4d29c67c6fc54eda19301b9b9db82aa20622474d21ef50c0bf8447b4.jpg",
+      "bytes": 269383,
+      "source_label": {
+        "site_id": "ab139189433b407e9ca3189b72a9b103",
+        "scientific_name": "Trimeresurus albolabris",
+        "chinese_name": "白唇竹叶青蛇"
+      },
+      "status": "species_review_required",
+      "capture_type": "downloaded_source_file",
+      "snake_content_verified": true
     }
   ],
   "integrated_photos": [
@@ -2708,5 +2725,5 @@
       "confirmed_at": "2026-11-06T07:36:27.109Z"
     }
   ],
-  "updated_at": "2026-12-21T14:47:01+08:00"
+  "updated_at": "2026-12-25T14:46:53.968+08:00"
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "last_successful_cutoff": "2026-12-22T10:03:08.177+08:00",
-  "last_verified_data_commit": "8510f3fe7d10f28a9a76d4a97eb58327c1f6c53c",
-  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/50746512077",
+  "last_successful_cutoff": "2026-12-25T14:46:53.968+08:00",
+  "last_verified_data_commit": "b6d7f360b8d5518adf424a05823af3b7691d9048",
+  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/51742642080",
   "verified_image_count": 1234,
   "retry_topics": [
     {
@@ -12067,6 +12067,121 @@
       "saved_sha256": "614b6e4e7457119e76579d6b279561ef976b66eb0b92de42e0b1097b14b5ff7c",
       "download_url": "https://xstatic.pictureknow.com/snake/e4b74238ed354b67a918d4291dbe3c50.png",
       "snake_content_verified": true
+    },
+    {
+      "uniqueId": "84aeea10019cef015a76261a3599263f",
+      "img": "https://xstatic.pictureknow.com/snake/7948f9d8b9784aa79fefa10f8687a5f5.png",
+      "cnName": "八莫过树蛇",
+      "sciName": "Dendrelaphis subocularis",
+      "createTime": 1798109522000,
+      "snakeId": "3dfae54be1c44000b09db84c2074bb62",
+      "last_attempt_at": "2026-12-25",
+      "retry_reason": "snake_content_and_species_uncertain",
+      "local_source_sha256": "1060605ad79d626c112a251308151c1c9fccf421ae128570a8ed45fba1c22eea"
+    },
+    {
+      "uniqueId": "c5e035d0354443c1558e540ef11f144a",
+      "img": "https://xstatic.pictureknow.com/snake/8fe76ef4ef3c418a9a49524065c7acb1.png",
+      "cnName": "白唇竹叶青蛇",
+      "sciName": "Trimeresurus albolabris",
+      "createTime": 1798080456000,
+      "snakeId": "ab139189433b407e9ca3189b72a9b103",
+      "last_attempt_at": "2026-12-25",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/dd3760bc4d29c67c6fc54eda19301b9b9db82aa20622474d21ef50c0bf8447b4.jpg",
+      "saved_sha256": "dd3760bc4d29c67c6fc54eda19301b9b9db82aa20622474d21ef50c0bf8447b4",
+      "download_url": "https://xstatic.pictureknow.com/snake/8fe76ef4ef3c418a9a49524065c7acb1.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "cf06ba4e6f9930337a5b5fd2b295fba4",
+      "img": "https://xstatic.pictureknow.com/snake/72251a739d8e4762ba73e36a5a43efa8.png",
+      "cnName": "银环蛇",
+      "sciName": "Bungarus multicinctus",
+      "createTime": 1798028880000,
+      "snakeId": "74b046ff50044584b80a5e19c612308f",
+      "last_attempt_at": "2026-12-25",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "2e9d17e0ea7774d1d1c62556c718c3a5",
+      "img": "https://xstatic.pictureknow.com/snake/e5bb3465cc404956b0e8c25efa030d99.png",
+      "cnName": "眼镜王蛇",
+      "sciName": "Ophiophagus hannah",
+      "createTime": 1798028817000,
+      "snakeId": "4ca82904e79f4ec0b234e052d8a23fa1",
+      "last_attempt_at": "2026-12-25",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "1b4ef9b46c8a2c0a111e3776bc400a6e",
+      "img": "https://xstatic.pictureknow.com/snake/4d37f4e3aa1b4404b1c6e35fb0cca5ba.png",
+      "cnName": "西南眼镜蛇",
+      "sciName": "Naja fuxi",
+      "createTime": 1798026452000,
+      "snakeId": "b7c3b494d5a54e9a9b96e473d99d745f",
+      "last_attempt_at": "2026-12-25",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "ce75c4a5e9bc620146b198c14a7f62a1",
+      "img": "https://xstatic.pictureknow.com/snake/12a05abf74174fc5878e777bcb8b5e70.png",
+      "cnName": "黄斑渔游蛇",
+      "sciName": "Fowlea flavipunctatus",
+      "createTime": 1798024905000,
+      "snakeId": "f75d122546494092a6a2f67279972d82",
+      "last_attempt_at": "2026-12-25",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "e164173a8a7e374643c21252a26692bf",
+      "img": "https://xstatic.pictureknow.com/snake/4e75fc023baf445d856dbc6c7287425c.png",
+      "cnName": "西南眼镜蛇",
+      "sciName": "Naja fuxi",
+      "createTime": 1798024314000,
+      "snakeId": "b7c3b494d5a54e9a9b96e473d99d745f",
+      "last_attempt_at": "2026-12-25",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "bb8b6efd2bca0822ac9bf3a533fb2166",
+      "img": "https://xstatic.pictureknow.com/snake/46fb1a9c3e5a4460bae993ad9422d299.png",
+      "cnName": "眼镜王蛇",
+      "sciName": "Ophiophagus hannah",
+      "createTime": 1797932946000,
+      "snakeId": "4ca82904e79f4ec0b234e052d8a23fa1",
+      "last_attempt_at": "2026-12-25",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "9de12e722b07860e5676cc09c44ea04d",
+      "img": "https://xstatic.pictureknow.com/snake/749aa7b0b6044ca1a649b5fa3052fe29.png",
+      "cnName": "乌华游蛇",
+      "sciName": "Trimerodytes percarinatus",
+      "createTime": 1797917526000,
+      "snakeId": "9d984d7bed484e1e814449f03ef2d9ba",
+      "last_attempt_at": "2026-12-25",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "31881fcc394a82ad97839ef8457fff6f",
+      "img": "https://xstatic.pictureknow.com/snake/e080c0d121144ddeaae8cd0b845b1e4c.png",
+      "cnName": "乌华游蛇",
+      "sciName": "Trimerodytes percarinatus",
+      "createTime": 1797917100000,
+      "snakeId": "9d984d7bed484e1e814449f03ef2d9ba",
+      "last_attempt_at": "2026-12-25",
+      "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "1a661694d4f6fb82ea78b9d8711ccf5b",
+      "img": "https://xstatic.pictureknow.com/snake/3a27952bd3d54d968fefc1817384a3e4.png",
+      "cnName": "金花蛇",
+      "sciName": "Chrysopelea ornata",
+      "createTime": 1797915252000,
+      "snakeId": "cd820a6915c645c2bf593edc50c4d468",
+      "last_attempt_at": "2026-12-25",
+      "retry_reason": "original_and_fullsize_unavailable"
     }
   ],
   "excluded_topic_ids": [
@@ -12094,20 +12209,21 @@
     "6bdebda7d879743848f17b6e79470977",
     "08f099eb98ced413192cab1ebfc94935"
   ],
-  "coverage_note": "Dec 22 10:03: newest topic predates cutoff. No new topics. Reused today's 409 complete failed retry results; 127 saved for species review.",
+  "coverage_note": "Dec 25: page 1 crossed cutoff. 11 new topics: one verified snake saved for species review, one locally retained for content review, nine unavailable. All 409 historical unsaved links retried without recovery.",
   "last_completed_window": {
-    "window_start": "2026-12-22T09:18:17.480+08:00",
-    "window_end": "2026-12-22T10:03:08.177+08:00",
-    "scanned": 37,
-    "window_topics": 0,
-    "added_this_run": 0,
+    "window_start": "2026-12-22T10:03:08.177+08:00",
+    "window_end": "2026-12-25T14:46:53.968+08:00",
+    "scanned": 50,
+    "window_topics": 11,
+    "added_this_run": 1,
     "previously_published_in_window": 0,
+    "content_uncertain": 1,
+    "unavailable_in_window": 9,
     "publication_complete": true,
     "total_species": 152,
     "total_images": 1234,
-    "pending_review": 127,
-    "historical_retried": 0,
-    "historical_retry_results_reused": 409,
+    "pending_review": 128,
+    "historical_retried": 409,
     "historical_recovered": 0
   },
   "last_followup_check": {
@@ -12117,7 +12233,7 @@
     "window_topics": 11
   },
   "online_index_sha256": "74be3430f0edd3db308a8afcba083ed9392b282d74d4b75f9f5cf198084805c9",
-  "last_completed_at": "2026-12-22T10:05:26.7265548+08:00",
+  "last_completed_at": "2026-12-25T14:53:10.6193840+08:00",
   "last_full_review_window": {
     "source": "https://snake.pictureknow.com/topics",
     "coverage": "full-window-browser-api",
@@ -12136,7 +12252,7 @@
     "time": "10:00",
     "local_mirror": "E:\\肥猫识蛇图库照片"
   },
-  "verified_pending_review_image_count": 127,
+  "verified_pending_review_image_count": 128,
   "review_saved_index": "docs/topic_review_saved_index.json",
   "review_gallery": "https://weijintao123.github.io/snake-library/review.html",
   "last_partial_visible_import": {
@@ -12174,22 +12290,22 @@
     "cutoff_advanced": false
   },
   "last_complete_scan": {
-    "fetched_at_least": 37,
+    "fetched_at_least": 50,
     "pages": 1,
-    "unique": 37,
+    "unique": 50,
     "ordered": true,
-    "oldest_observed": 1797153810000,
-    "source_total": 23604,
-    "window_topics": 0,
+    "oldest_observed": 1797069556000,
+    "source_total": 23615,
+    "window_topics": 11,
     "login_verified": true,
-    "online_hashes_verified": 6,
-    "browser_review_count": 127,
+    "online_hashes_verified": 1,
+    "browser_review_count": 128,
     "browser_formal_count": 1234,
-    "review_index_sha256": "5d68c678485b5480f8dc4a086cda19bb23a6ce6d99cb8a4919412af601573306",
-    "local_usable": 1356,
+    "review_index_sha256": "c9c9a95cb7792f80814671c68ea54508ebd65e57402fcba8b812229696899a24",
+    "local_usable": 1357,
     "local_known_unreadable": 5,
     "local_failed": 0,
-    "deployment_checked": 50943975480
+    "deployment_checked": 51742642080
   },
   "excluded_topic_reasons": {
     "a77455e580ef6c20f2b0d4eb68ba6e5b": "visually_confirmed_skin_wound_only_no_snake",

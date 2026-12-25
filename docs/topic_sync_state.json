@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_successful_cutoff": "2026-12-25T14:54:25.818+08:00",
+  "last_successful_cutoff": "2026-12-25T16:01:18.427+08:00",
   "last_verified_data_commit": "b6d7f360b8d5518adf424a05823af3b7691d9048",
   "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/51742642080",
   "verified_image_count": 1234,
@@ -12209,10 +12209,10 @@
     "6bdebda7d879743848f17b6e79470977",
     "08f099eb98ced413192cab1ebfc94935"
   ],
-  "coverage_note": "Dec 25 14:54: all 50 IDs and times match previous scan. No new topics. Retained 418 failed downloads, one local content review and 128 saved species reviews.",
+  "coverage_note": "Dec 25 16:01: first page of 50 unique ordered records crosses prior cutoff. No new topics. Reused 418 failed downloads from today; retained one local content review and 128 saved species reviews.",
   "last_completed_window": {
-    "window_start": "2026-12-25T14:46:53.968+08:00",
-    "window_end": "2026-12-25T14:54:25.818+08:00",
+    "window_start": "2026-12-25T14:54:25.818+08:00",
+    "window_end": "2026-12-25T16:01:18.427+08:00",
     "scanned": 50,
     "window_topics": 0,
     "added_this_run": 0,
@@ -12232,7 +12232,7 @@
     "window_topics": 11
   },
   "online_index_sha256": "74be3430f0edd3db308a8afcba083ed9392b282d74d4b75f9f5cf198084805c9",
-  "last_completed_at": "2026-12-25T14:56:26.3904043+08:00",
+  "last_completed_at": "2026-12-25T16:04:21.7084977+08:00",
   "last_full_review_window": {
     "source": "https://snake.pictureknow.com/topics",
     "coverage": "full-window-browser-api",
@@ -12303,8 +12303,9 @@
     "review_index_sha256": "c9c9a95cb7792f80814671c68ea54508ebd65e57402fcba8b812229696899a24",
     "local_usable": 1357,
     "local_known_unreadable": 5,
-    "local_failed": 0,
-    "deployment_checked": 51742927126
+    "local_failed": 5,
+    "deployment_checked": 51743345532,
+    "local_note": "503 during mirror. Separately confirmed all five archived unreadable files match the pinned repository blob IDs."
   },
   "excluded_topic_reasons": {
     "a77455e580ef6c20f2b0d4eb68ba6e5b": "visually_confirmed_skin_wound_only_no_snake",

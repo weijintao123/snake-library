@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "last_successful_cutoff": "2026-12-25T16:01:18.427+08:00",
-  "last_verified_data_commit": "b6d7f360b8d5518adf424a05823af3b7691d9048",
-  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/51742642080",
+  "last_successful_cutoff": "2026-12-26T10:02:53.969+08:00",
+  "last_verified_data_commit": "6aab1d7d20f88f6028efd50d6d75eca9d2ab30df",
+  "last_verified_deployment": "https://github.com/weijintao123/snake-library/actions/runs/51881738687",
   "verified_image_count": 1234,
   "retry_topics": [
     {
@@ -12182,6 +12182,160 @@
       "snakeId": "cd820a6915c645c2bf593edc50c4d468",
       "last_attempt_at": "2026-12-25",
       "retry_reason": "original_and_fullsize_unavailable"
+    },
+    {
+      "uniqueId": "957de1b56d3ea943c2824fe4bc47f4bc",
+      "img": "https://xstatic.pictureknow.com/snake/fb2f131143c54177b8e812c703b4b820.png",
+      "createTime": 1798214239000,
+      "cnName": "乌梢蛇",
+      "sciName": "Ptyas dhumnades",
+      "snakeId": "9261b12833644f2db101881bc5966c42",
+      "last_attempt_at": "2026-12-26",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/f269edec5cf319d18b7c074cb21abce4c9f9d6f79f57bdb81627d022f3a4d2a1.jpg",
+      "saved_sha256": "f269edec5cf319d18b7c074cb21abce4c9f9d6f79f57bdb81627d022f3a4d2a1",
+      "download_url": "https://xstatic.pictureknow.com/snake/fb2f131143c54177b8e812c703b4b820.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "1d0715b2b71edc9da95d1fe8c0d95612",
+      "img": "https://xstatic.pictureknow.com/snake/049cb54c34194003a3fe2940641251e9.png",
+      "createTime": 1798213969000,
+      "cnName": "乌梢蛇",
+      "sciName": "Ptyas dhumnades",
+      "snakeId": "9261b12833644f2db101881bc5966c42",
+      "last_attempt_at": "2026-12-26",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/f634518c6a6ef3db6e75f4862253c282be38248b4aabb3beca0c1555a81016da.jpg",
+      "saved_sha256": "f634518c6a6ef3db6e75f4862253c282be38248b4aabb3beca0c1555a81016da",
+      "download_url": "https://xstatic.pictureknow.com/snake/049cb54c34194003a3fe2940641251e9.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "fc2c16d08ac5d38b53bf7e537acb6725",
+      "img": "https://xstatic.pictureknow.com/snake/4f0c9491f8d344af8942065ff574619c.png",
+      "createTime": 1798206983000,
+      "cnName": "乌梢蛇",
+      "sciName": "Ptyas dhumnades",
+      "snakeId": "9261b12833644f2db101881bc5966c42",
+      "last_attempt_at": "2026-12-26",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/c26989ecd35b1540a59a1d3c60deec40b4965eb59e3a230a91a2122533c1e037.jpg",
+      "saved_sha256": "c26989ecd35b1540a59a1d3c60deec40b4965eb59e3a230a91a2122533c1e037",
+      "download_url": "https://xstatic.pictureknow.com/snake/4f0c9491f8d344af8942065ff574619c.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "93e69bdac81fcfdf3dffd2f9b0c1c238",
+      "img": "https://xstatic.pictureknow.com/snake/214402bf9c6d405fa47aa9f96c895a77.png",
+      "createTime": 1798206668000,
+      "cnName": "眼镜王蛇",
+      "sciName": "Ophiophagus hannah",
+      "snakeId": "4ca82904e79f4ec0b234e052d8a23fa1",
+      "last_attempt_at": "2026-12-26",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/a2dad29575c25df62e43049e32b2cd699b9f2de8039d1a0cdc721358d0f19417.jpg",
+      "saved_sha256": "a2dad29575c25df62e43049e32b2cd699b9f2de8039d1a0cdc721358d0f19417",
+      "download_url": "https://xstatic.pictureknow.com/snake/214402bf9c6d405fa47aa9f96c895a77.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "6a2e0210d1b1027de2a6b1f68397af1c",
+      "img": "https://xstatic.pictureknow.com/snake/a7bbe6059a9e484daab2bf728c0c48d2.png",
+      "createTime": 1798205151000,
+      "cnName": "黑背白环蛇",
+      "sciName": "Lycodon ruhstrati",
+      "snakeId": "f99a930d1a7d411f9bc2082a9c832311",
+      "last_attempt_at": "2026-12-26",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/758eaa0a143d376efe66c5f5b63c44084e180c402979b804f4e1f38774d0c445.png",
+      "saved_sha256": "758eaa0a143d376efe66c5f5b63c44084e180c402979b804f4e1f38774d0c445",
+      "download_url": "https://xstatic.pictureknow.com/snake/a7bbe6059a9e484daab2bf728c0c48d2.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "26e58eb22ef8eda7ff530f5998bd081e",
+      "img": "https://xstatic.pictureknow.com/snake/849f819283314de799043806f1d11e9a.png",
+      "createTime": 1798202731000,
+      "cnName": "王锦蛇",
+      "sciName": "Elaphe carinata",
+      "snakeId": "4dea85d9da714ceda8a4f8d248051c98",
+      "last_attempt_at": "2026-12-26",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/cb6be7ea56a48113c770408996cf8b3392aad31a450f7ab0c99843745ce28266.jpg",
+      "saved_sha256": "cb6be7ea56a48113c770408996cf8b3392aad31a450f7ab0c99843745ce28266",
+      "download_url": "https://xstatic.pictureknow.com/snake/849f819283314de799043806f1d11e9a.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "95ac713b930b6cf8c032af5fe0404a4a",
+      "img": "https://xstatic.pictureknow.com/snake/d67dbe9a327e47caaff43c40585d3733.png",
+      "createTime": 1798202253000,
+      "cnName": "原矛头蝮",
+      "sciName": "Protobothrops mucrosquamatus",
+      "snakeId": "177e11fb1b2345a986e5e0efd2878fd1",
+      "last_attempt_at": "2026-12-26",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/0cc54f1e18e0799ca415675e9dbcefa2db7a6ca166a2aef38f9d23b28b95c63a.jpg",
+      "saved_sha256": "0cc54f1e18e0799ca415675e9dbcefa2db7a6ca166a2aef38f9d23b28b95c63a",
+      "download_url": "https://xstatic.pictureknow.com/snake/d67dbe9a327e47caaff43c40585d3733.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "68d26476922e4a72503735ffe9090ebc",
+      "img": "https://xstatic.pictureknow.com/snake/64fdaeeeda254c9aa68c9360af76cefd.png",
+      "createTime": 1798202237000,
+      "cnName": "短尾蝮",
+      "sciName": "Gloydius brevicauda",
+      "snakeId": "7006f0e7bee74033aa680d413cd63e8e",
+      "last_attempt_at": "2026-12-26",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/9b9018071231625d5f8bfe494fdb1ec7d659cdeb6fb2ed8ceb5d313b3fede982.jpg",
+      "saved_sha256": "9b9018071231625d5f8bfe494fdb1ec7d659cdeb6fb2ed8ceb5d313b3fede982",
+      "download_url": "https://xstatic.pictureknow.com/snake/64fdaeeeda254c9aa68c9360af76cefd.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "41e08d0daf383acb13ddc89c362c1e6d",
+      "img": "https://xstatic.pictureknow.com/snake/6451121676194582a55486fa5e3b816f.png",
+      "createTime": 1798202062000,
+      "cnName": "赤链华游蛇",
+      "sciName": "Trimerodytes annularis",
+      "snakeId": "9c9901f4d99a4142aea4b4ca12d68512",
+      "last_attempt_at": "2026-12-26",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/0787409b9f4a43e458ac636ebe5570a4ea5fca280028f7671e825c8a76b4ce64.jpg",
+      "saved_sha256": "0787409b9f4a43e458ac636ebe5570a4ea5fca280028f7671e825c8a76b4ce64",
+      "download_url": "https://xstatic.pictureknow.com/snake/6451121676194582a55486fa5e3b816f.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "7cba90eb27d409ae62876a36a83c59f9",
+      "img": "https://xstatic.pictureknow.com/snake/c3cf15f08fe045218a73a974bb6b38e1.png",
+      "createTime": 1798201825000,
+      "cnName": "百花锦蛇",
+      "sciName": "Elaphe moellendorffi",
+      "snakeId": "17a2657dec68432cbffabe36925f19fc",
+      "last_attempt_at": "2026-12-26",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/6d78f0baf2cd735dca0cc9e6035c7186a8a09b2ebf6418289370f450c0ae0b1b.jpg",
+      "saved_sha256": "6d78f0baf2cd735dca0cc9e6035c7186a8a09b2ebf6418289370f450c0ae0b1b",
+      "download_url": "https://xstatic.pictureknow.com/snake/c3cf15f08fe045218a73a974bb6b38e1.png",
+      "snake_content_verified": true
+    },
+    {
+      "uniqueId": "2b8a7d737bc1a509563a956ca9f73ba9",
+      "img": "https://xstatic.pictureknow.com/snake/d4efcc9b3c7c419d89bc5f4a87a16a36.png",
+      "createTime": 1798189409000,
+      "cnName": "银环蛇",
+      "sciName": "Bungarus multicinctus",
+      "snakeId": "74b046ff50044584b80a5e19c612308f",
+      "last_attempt_at": "2026-12-26",
+      "retry_reason": "species_review_required_image_saved",
+      "saved_path": "review_photos/7bed89aa508119e82e56fcfcc7b4ff954e7ca99c2fe4c3984b31d969dd1a78e2.jpg",
+      "saved_sha256": "7bed89aa508119e82e56fcfcc7b4ff954e7ca99c2fe4c3984b31d969dd1a78e2",
+      "download_url": "https://xstatic.pictureknow.com/snake/d4efcc9b3c7c419d89bc5f4a87a16a36.png",
+      "snake_content_verified": true
     }
   ],
   "excluded_topic_ids": [
@@ -12209,21 +12363,23 @@
     "6bdebda7d879743848f17b6e79470977",
     "08f099eb98ced413192cab1ebfc94935"
   ],
-  "coverage_note": "Dec 25 16:01: first page of 50 unique ordered records crosses prior cutoff. No new topics. Reused 418 failed downloads from today; retained one local content review and 128 saved species reviews.",
+  "coverage_note": "Dec 26: page 1 crossed cutoff. 12 new topics inspected, 11 distinct snake images saved for species review, one duplicate frame. 418 historical retries unavailable; one locally held content review retained.",
   "last_completed_window": {
-    "window_start": "2026-12-25T14:54:25.818+08:00",
-    "window_end": "2026-12-25T16:01:18.427+08:00",
+    "window_start": "2026-12-25T16:01:18.427+08:00",
+    "window_end": "2026-12-26T10:02:53.969+08:00",
     "scanned": 50,
-    "window_topics": 0,
-    "added_this_run": 0,
+    "window_topics": 12,
+    "added_this_run": 11,
+    "previously_published_in_window": 0,
+    "visual_duplicates": 1,
+    "unavailable_in_window": 0,
     "publication_complete": true,
     "total_species": 152,
     "total_images": 1234,
-    "pending_review": 128,
-    "historical_retried": 0,
-    "historical_retry_results_reused": 418,
-    "local_content_review": 1,
-    "historical_recovered": 0
+    "pending_review": 139,
+    "historical_retried": 418,
+    "historical_recovered": 0,
+    "local_content_review": 1
   },
   "last_followup_check": {
     "checked_until": "2026-12-09T10:03:01.163+08:00",
@@ -12232,7 +12388,7 @@
     "window_topics": 11
   },
   "online_index_sha256": "74be3430f0edd3db308a8afcba083ed9392b282d74d4b75f9f5cf198084805c9",
-  "last_completed_at": "2026-12-25T16:04:21.7084977+08:00",
+  "last_completed_at": "2026-12-26T10:09:51.1824336+08:00",
   "last_full_review_window": {
     "source": "https://snake.pictureknow.com/topics",
     "coverage": "full-window-browser-api",
@@ -12251,7 +12407,7 @@
     "time": "10:00",
     "local_mirror": "E:\\肥猫识蛇图库照片"
   },
-  "verified_pending_review_image_count": 128,
+  "verified_pending_review_image_count": 139,
   "review_saved_index": "docs/topic_review_saved_index.json",
   "review_gallery": "https://weijintao123.github.io/snake-library/review.html",
   "last_partial_visible_import": {
@@ -12293,19 +12449,18 @@
     "pages": 1,
     "unique": 50,
     "ordered": true,
-    "oldest_observed": 1797069556000,
-    "source_total": 23615,
-    "window_topics": 0,
+    "oldest_observed": 1797312424000,
+    "source_total": 23627,
+    "window_topics": 12,
     "login_verified": true,
-    "online_hashes_verified": 0,
-    "browser_review_count": 128,
+    "online_hashes_verified": 11,
+    "browser_review_count": 139,
     "browser_formal_count": 1234,
-    "review_index_sha256": "c9c9a95cb7792f80814671c68ea54508ebd65e57402fcba8b812229696899a24",
-    "local_usable": 1357,
+    "review_index_sha256": "d848b8544214d85bf31d69bbceffa255c34390fc7bfff141cb9bfcd4d65aabf0",
+    "local_usable": 1368,
     "local_known_unreadable": 5,
-    "local_failed": 5,
-    "deployment_checked": 51743345532,
-    "local_note": "503 during mirror. Separately confirmed all five archived unreadable files match the pinned repository blob IDs."
+    "local_failed": 0,
+    "deployment_checked": 51881738687
   },
   "excluded_topic_reasons": {
     "a77455e580ef6c20f2b0d4eb68ba6e5b": "visually_confirmed_skin_wound_only_no_snake",
@@ -12411,6 +12566,14 @@
       "sha256": "47f8b6d22914b79845ccb9ab4698074510e3e8e0f7270885abace3f70056a328",
       "reason": "same_scene_reposted",
       "checked_at": "2026-12-20"
+    },
+    {
+      "uniqueId": "8aa790f617b334b16d3b59c1502f1ed6",
+      "canonical_topic_id": "1d0715b2b71edc9da95d1fe8c0d95612",
+      "url": "https://xstatic.pictureknow.com/snake/8ae2f960f24c4ddca99f2cdcc9aba401.png",
+      "sha256": "fbb7762d9ea06727bdbd117008055d35a827fff709f5ffd66c5f06480ed1afe5",
+      "reason": "same_frame_reposted_with_video_controls",
+      "checked_at": "2026-12-26"
     }
   ]
 }
